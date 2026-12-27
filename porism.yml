@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: keynes-treatise-probability-1921
+scan: {provider: internet-archive, provider_id: "atreatiseonproba00keynuoft", sha256: a0d23785d26ae06b08ca016556f33aa0767bb207e8534a0b7b1b479b417403f9}
