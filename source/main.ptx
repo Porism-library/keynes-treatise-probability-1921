@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: John Maynard Keynes, A treatise on probability, London, Macmillan and Co., 1921. -->
+<!-- Catalog record: books/keynes-treatise-probability-1921.yml.  Scan: internet-archive atreatiseonproba00keynuoft. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-keynes-treatise-probability-1921">
+        <title>A treatise on probability</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Preface, printed pages v-vi -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Fundamental ideas -->
+        <part xml:id="part1">
+            <title>Fundamental ideas</title>
+            <!-- Original: I. The meaning of probability, printed pages 3-9 -->
+            <xi:include href="entries/ch1.ptx"/>
+            <!-- Original: II. Probability in relation to the theory of knowledge, printed pages 10-19 -->
+            <xi:include href="entries/ch2.ptx"/>
+            <!-- Original: III. The measurement of probabilities, printed pages 20-40 -->
+            <xi:include href="entries/ch3.ptx"/>
+            <!-- Original: IV. The principle of indifference, printed pages 41-64 -->
+            <xi:include href="entries/ch4.ptx"/>
+            <!-- Original: V. Other methods of determining probabilities, printed pages 65-70 -->
+            <xi:include href="entries/ch5.ptx"/>
+            <!-- Original: VI. The weight of arguments, printed pages 71-78 -->
+            <xi:include href="entries/ch6.ptx"/>
+            <!-- Original: VII. Historical retrospect, printed pages 79-91 -->
+            <xi:include href="entries/ch7.ptx"/>
+            <!-- Original: VIII. The frequency theory of probability, printed pages 92-110 -->
+            <xi:include href="entries/ch8.ptx"/>
+            <!-- Original: IX. The constructive theory of Part I. summarised, printed pages 111-112 -->
+            <xi:include href="entries/ch9.ptx"/>
+        </part>
+        <!-- Original: II. Fundamental theorems -->
+        <part xml:id="part2">
+            <title>Fundamental theorems</title>
+            <!-- Original: X. Introductory, printed pages 115-122 -->
+            <xi:include href="entries/ch10.ptx"/>
+            <!-- Original: XI. The theory of groups, with special reference to logical consistence, inference, and logical priority, printed pages 123-132 -->
+            <xi:include href="entries/ch11.ptx"/>
+            <!-- Original: XII. The definitions and axioms of inference and probability, printed pages 133-138 -->
+            <xi:include href="entries/ch12.ptx"/>
+            <!-- Original: XIII. The fundamental theorems of necessary inference, printed pages 139-143 -->
+            <xi:include href="entries/ch13.ptx"/>
+            <!-- Original: XIV. The fundamental theorems of probable inference, printed pages 144-157 -->
+            <xi:include href="entries/ch14.ptx"/>
+            <!-- Original: XV. Numerical measurement and approximation of probabilities, printed pages 158-163 -->
+            <xi:include href="entries/ch15.ptx"/>
+            <!-- Original: XVI. Observations on the theorems of Chapter XIV. and their developments, including testimony, printed pages 164-185 -->
+            <xi:include href="entries/ch16.ptx"/>
+            <!-- Original: XVII. Some problems in inverse probability, including averages, printed pages 186-214 -->
+            <xi:include href="entries/ch17.ptx"/>
+        </part>
+        <!-- Original: III. Induction and analogy -->
+        <part xml:id="part3">
+            <title>Induction and analogy</title>
+            <!-- Original: XVIII. Introduction, printed pages 217-221 -->
+            <xi:include href="entries/ch18.ptx"/>
+            <!-- Original: XIX. The nature of argument by analogy, printed pages 222-232 -->
+            <xi:include href="entries/ch19.ptx"/>
+            <!-- Original: XX. The value of multiplication of instances, or pure induction, printed pages 233-241 -->
+            <xi:include href="entries/ch20.ptx"/>
+            <!-- Original: XXI. The nature of inductive argument continued, printed pages 242-250 -->
+            <xi:include href="entries/ch21.ptx"/>
+            <!-- Original: XXII. The justification of these methods, printed pages 251-264 -->
+            <xi:include href="entries/ch22.ptx"/>
+            <!-- Original: XXIII. Some historical notes on induction, printed pages 265-273 -->
+            <xi:include href="entries/ch23.ptx"/>
+            <!-- Original: Notes on Part III, printed pages 274-277 -->
+            <xi:include href="entries/notes-part3.ptx"/>
+        </part>
+        <!-- Original: IV. Some philosophical applications of probability -->
+        <part xml:id="part4">
+            <title>Some philosophical applications of probability</title>
+            <!-- Original: XXIV. The meanings of objective chance, and of randomness, printed pages 281-292 -->
+            <xi:include href="entries/ch24.ptx"/>
+            <!-- Original: XXV. Some problems arising out of the discussion of chance, printed pages 293-306 -->
+            <xi:include href="entries/ch25.ptx"/>
+            <!-- Original: XXVI. The application of probability to conduct, printed pages 307-323 -->
+            <xi:include href="entries/ch26.ptx"/>
+        </part>
+        <!-- Original: V. The foundations of statistical inference -->
+        <part xml:id="part5">
+            <title>The foundations of statistical inference</title>
+            <!-- Original: XXVII. The nature of statistical inference, printed pages 327-331 -->
+            <xi:include href="entries/ch27.ptx"/>
+            <!-- Original: XXVIII. The law of great numbers, printed pages 332-336 -->
+            <xi:include href="entries/ch28.ptx"/>
+            <!-- Original: XXIX. The use of à priori probabilities for the prediction of statistical frequency—the theorems of Bernoulli, Poisson, and Tchebycheff, printed pages 337-366 -->
+            <xi:include href="entries/ch29.ptx"/>
+            <!-- Original: XXX. The mathematical use of statistical frequencies for the determination of probability à posteriori—the methods of Laplace, printed pages 367-383 -->
+            <xi:include href="entries/ch30.ptx"/>
+            <!-- Original: XXXI. The inversion of Bernoulli's theorem, printed pages 384-390 -->
+            <xi:include href="entries/ch31.ptx"/>
+            <!-- Original: XXXII. The inductive use of statistical frequencies for the determination of probability à posteriori—the methods of Lexis, printed pages 391-405 -->
+            <xi:include href="entries/ch32.ptx"/>
+            <!-- Original: XXXIII. Outline of a constructive theory, printed pages 406-428 -->
+            <xi:include href="entries/ch33.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: Bibliography, printed pages 429-458 -->
+            <xi:include href="entries/bibliography.ptx"/>
+            <!-- Original: Index, printed pages 459-466 -->
+            <xi:include href="entries/index.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
