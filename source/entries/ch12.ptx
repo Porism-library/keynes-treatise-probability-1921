@@ -233,7 +233,7 @@
             </statement>
         </axiom>
         <p>
-            This is the <term>Axiom of Equivalence</term>.
+            This is the <term>Axiom of Equivalence</term>.<fn xml:id="ch12-reading-1">The first line of axiom (iii.) is printed as <m>(a+b\equiv\bar{a}\bar{b})/h=1</m>, which as it stands makes <m>a+b</m> equivalent to <q>neither <m>a</m> nor <m>b</m></q>. The sense requires a further bar, either over the pair, <m>(a+b\equiv\overline{\bar{a}\bar{b}})/h=1</m>, or over <m>a+b</m>, <m>(\overline{a+b}\equiv\bar{a}\bar{b})/h=1</m>. The original appears to omit it, and we keep the line as printed. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/15" visual="the question on GitHub">See the question on GitHub</url></fn>
         </p>
         <!-- Original: (iii.) -->
         <axiom xml:id="ch12-ax-iii">

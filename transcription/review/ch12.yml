@@ -1,0 +1,25 @@
+entry: ch12
+decisions:
+  - pdf_page: 153
+    where: "§ 1, second paragraph: \"termed the Laws of Thought\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Italic on the page; it is emphasis on an established name used by others, not a term this book defines, so em is right and term would be wrong."
+  - pdf_page: 155
+    where: "§ 5, axiom (iii.), first line of the display: the bar over b"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "At 300 dpi (the largest zoom) a short horizontal stroke stands at the top of the b, to the right of its ascender, at the height of the bar over the a; an italic b has no such stroke. The page prints b̄, so \\bar{b} stays. The missing long bar is the next decision."
+  - pdf_page: 155
+    where: "§ 5, axiom (iii.), first line of the display: no bar over the whole of āb̄"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The archive's full-size photograph (zooms p155-iii-line1-centred, p155-iii-lines3-4, p155-iii-line4, p155-abbar-text4) settles what is printed: the first line reads plainly (a + b≡āb̄)/h = 1, with every sign sharp, a short bar over the a and over the b, and clean paper above them, so there is no long bar over āb̄. Bars come out clearly in this photograph: the double bar over a in the third line, the bar over a in the fourth, and the b̄ in 'ab̄/h' in the text below (the same short stroke at the top right of the ascender as in the first line). So no bar was lost in this copy, and the transcription matches the page. The original omits a bar: that rests on the photograph. That the line is false as printed (a+b would be equivalent to 'neither a nor b') rests on the mathematics, and the mathematics allows two corrections: a bar over āb̄, giving (a+b ≡ \\overline{\\bar{a}\\bar{b}})/h=1, or a bar over a+b, giving (\\overline{a+b} ≡ \\bar{a}\\bar{b})/h=1. Both are De Morgan's law. Because more than one correction works, this is not a certain misprint. A person must decide whether to correct it, and how (perhaps from another edition or Keynes's own errata). The text keeps what the page prints, and the reader note stays (READING 1)."
+    reading: 1
+    reader_note: 'The first line of axiom (iii.) is printed as $(a+b\equiv\bar{a}\bar{b})/h=1$, which as it stands makes $a+b$ equivalent to "neither $a$ nor $b$". The sense requires a further bar, either over the pair, $(a+b\equiv\overline{\bar{a}\bar{b}})/h=1$, or over $a+b$, $(\overline{a+b}\equiv\bar{a}\bar{b})/h=1$. The original appears to omit it, and we keep the line as printed.'
+summary: "Three findings on one reviewer's list: the em on 'Laws of Thought' is right, and the bar over b in axiom (iii.) is on the page. The archive's full-size photograph shows plainly that the original prints (a+b≡āb̄)/h=1 with no long bar. The line is false as printed, but either of two bars would set it right, so it stays a question with its reader note (READING 1)."
