@@ -2,7 +2,1082 @@
 <!-- Original: XVI. Observations on the theorems of Chapter XIV. and their developments, including testimony -->
 <chapter xml:id="ch16" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Observations on the theorems of Chapter XIV. and their developments, including testimony</title>
-    <p>
-        Not yet transcribed (printed pages 164-185).
-    </p>
+    <!-- The printed heading is in capitals: "OBSERVATIONS ON THE THEOREMS OF CHAPTER XIV. AND
+         THEIR DEVELOPMENTS, INCLUDING TESTIMONY". Much of the mathematics on PDF 191, 197, 201
+         and 203 is printed very faint; where a sign or a subscript is not visible it is
+         supplied from the visible pattern and the sense, and a comment says so. The printed
+         dot " . " between probabilities (product, or a separator inside a premiss) is written
+         \cdot throughout, as in Chapter XIV. -->
+
+    <!-- page 164 (PDF 184) -->
+    <!-- Original: 1. -->
+    <section xml:id="ch16-art-1">
+        <title/>
+        <p>
+            In <xref ref="ch12-def-XIII" text="custom">Definition XIII.</xref> of
+            <xref ref="ch12" text="custom">Chapter XII.</xref> a meaning was given to the
+            statement that <m>a_1/h</m> and <m>a_2/h</m> are independent arguments.
+            In <xref ref="ch14-thm-33" text="custom">Theorem (33)</xref> of
+            <xref ref="ch14" text="custom">Chapter XIV.</xref> it was shown that, if
+            <m>a_1/h</m> and <m>a_2/h</m> are independent,
+            <m>a_1a_2/h=a_1/h\cdot a_2/h</m>.
+            Thus where on given evidence there is independence between <m>a_1</m> and
+            <m>a_2</m>, the probability on this evidence of <m>a_1a_2</m> jointly is the
+            product of the probabilities of <m>a_1</m> and <m>a_2</m> separately.
+            It is difficult to apply mathematical reasoning to the Calculus of Probabilities
+            unless this condition is fulfilled; and the fulfilment of the condition has often
+            been assumed too lightly.
+            A good many of the most misleading fallacies in the theory of Probability have
+            been due to a use of the Multiplication Theorem in its simplified form in cases
+            where this is illegitimate.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch16-art-2">
+        <title/>
+        <p>
+            These fallacies have been partly due to the absence of a clear understanding as to
+            what is meant by <em>Independence</em>.
+            Students of Probability have thought of the independence of events, rather than of
+            the independence of arguments or propositions.
+            The one phraseology is, perhaps, as legitimate as the other; but when we speak of
+            the dependence of events, we are led to believe that the question is one of direct
+            causal dependence, two events being dependent if the occurrence of one is a part
+            cause or a possible part cause of the occurrence of the other.
+            In this sense the result of tossing a coin is dependent on the existence of bias in
+            the coin or in the method of tossing it, but it is independent of the actual
+            results of other tosses; immunity from smallpox is dependent on vaccination, but
+            is independent of statistical returns relating to immunity; while the testimonies
+            of two witnesses about the same occurrence are independent, so long as there is no
+            collusion between them.
+        </p>
+        <!-- page 165 (PDF 185) -->
+        <p>
+            This sense, which it is not easy to define quite precisely, is at any rate not the
+            sense with which we are concerned when we deal with independent probabilities.
+            We are concerned, not with direct causation of the kind described above, but with
+            <sq><term>dependence for knowledge</term>,</sq> with the question whether the
+            <em>knowledge</em> of one fact or event affords any rational ground for expecting
+            the existence of the other.
+            The dependence for knowledge of two events usually arises, no doubt, out of causal
+            connection, or what we term such, of <em>some</em> kind.
+            But two events are not independent for knowledge merely because there is an
+            absence of direct causal connection between them; nor, on the other hand, are they
+            necessarily dependent because there is in fact a causal train which brings them into
+            an indirect connection.
+            The question is whether there is any <em>known</em> probable connection, direct or
+            indirect.
+            A knowledge of the results of other tossings of a coin may be hardly less relevant
+            than a knowledge of the bias of the coin; for a knowledge of these results may be a
+            ground for a probable knowledge of the bias.
+            There is a similar connection between the statistics of immunity from smallpox and
+            the causal relations between vaccination and smallpox.
+            The truthful testimonies of two witnesses about the same occurrence have a common
+            cause, namely the occurrence, however independent (in the legal sense of the absence
+            of collusion) the witnesses may be.
+            For the purposes of probability two facts are only independent if the existence of
+            one is no <em>indication</em> of anything which might be a part cause of the other.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch16-art-3">
+        <title/>
+        <p>
+            While dependence and independence may be thus connected with the conception of
+            causality, it is not convenient to found our definition of independence upon this
+            connection.
+            A partial or possible cause involves ideas which are still obscure, and I have
+            preferred to define independence by reference to the conception of relevance, which
+            has been already discussed.
+            Whether there really are material external causal laws, how far causal connection
+            is distinct from logical connection, and other such questions, are profoundly
+            associated with the ultimate problems of logic and probability and with many of the
+            topics, especially those of <xref ref="part3" text="custom">Part III.</xref>, of
+            this treatise.
+            But I have nothing useful to say about them.
+            Nearly everything with which I deal can be expressed in terms of logical relevance.
+            And the relations between logical relevance and material cause must be left
+            doubtful.
+        </p>
+    </section>
+
+    <!-- page 166 (PDF 186) -->
+    <!-- Original: 4. -->
+    <section xml:id="ch16-art-4">
+        <title/>
+        <p>
+            It will be useful to give a few examples out of writers who, as I conceive, have
+            been led into mistakes through misapprehending the significance of Independence.
+        </p>
+        <p>
+            Cournot,<!-- Original: footnote 1, page 166 --><fn xml:id="ch16-fn-166-1">For some account of Cournot, see <xref ref="ch24" text="custom">Chapter XXIV.</xref> § 3<!-- XREF: ch24, § 3 -->.</fn>
+            in his work on Probability, which after a long period of neglect has come into high
+            favour with a modern school of thought in France, distinguishes between
+            <sq><term>subjective probability</term></sq> based on ignorance and
+            <sq><term>objective probability</term></sq> based on the calculation of
+            <sq>objective possibilities,</sq> an <sq><term>objective possibility</term></sq>
+            being a chance event brought about by the combination or convergence of phenomena
+            belonging to <em>independent</em> series.
+            The existence of objectively chance events depends on his doctrine that, as there
+            are series of phenomena causally dependent, so there are others between the causal
+            developments of which there is independence.
+            These objective possibilities of Cournot's, whether they be real or fantastic, can
+            have, however, small importance for the theory of probability.
+            For it is not known to us what series of phenomena are thus independent.
+            If we had to wait until we knew phenomena to be independent in this sense before we
+            could use the simplified multiplication theorem, most mathematical applications of
+            probability would remain hypothetical.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch16-art-5">
+        <title/>
+        <p>
+            Cournot's <sq>objective probability,</sq> depending wholly on objective fact, bears
+            some resemblances to the conception in the minds of those who adopt the frequency
+            theory of probability.
+            The proper definition of independence on this theory has been given most clearly by
+            Mr. Yule<!-- Original: footnote 2, page 166 --><fn xml:id="ch16-fn-166-2"><q>Notes on the Theory of Association of Attributes in Statistics,</q> <pubtitle>Biometrika</pubtitle>, vol. ii. p. 125.</fn>
+            as follows:
+        </p>
+        <p>
+            <q>Two attributes A and B are usually defined to be <term>independent</term>,
+            within any given field of observation or <sq>universe,</sq> when the chance of
+            finding them together is the product of the chances of finding either of them
+            separately.
+            The physical meaning of the definition seems rather clearer in a different form of
+            statement, viz. if we define A and B to be independent <em>when the proportion of
+            A's amongst the B's of the given universe is the same as in that universe at
+            large</em>.
+            If, for instance, the question were put, <sq>What is the test for independence of
+            smallpox attack and vaccination?</sq> the natural reply would be, <sq>The
+            percentage of vaccinated amongst the attacked should be the same as in the general
+            population.</sq> .<nbsp/>.<nbsp/>.</q>
+        </p>
+        <!-- page 167 (PDF 187) -->
+        <p>
+            This definition is consistent with the rest of the theory to which it belongs, but
+            is, at the same time, open to the general objections to
+            it.<!-- Original: footnote 1, page 167 --><fn xml:id="ch16-fn-167-1">See <xref ref="ch8" text="custom">Chapter VIII.</xref></fn>
+            Mr. Yule admits that A and B may be independent in the world at large but not in
+            the world of C's.
+            The question therefore arises as to what world given evidence specifies, and
+            whether any step forward is possible when, as is generally the case, we do not know
+            for certain what the proportions in a given world actually are.
+            As in the case of Cournot's independent series, it is in general impossible that we
+            should know whether A and B are or are not independent in this sense.
+            The logical independence for knowledge which justifies our reasoning in a certain
+            way must be something different from either of these objective forms of
+            independence.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch16-art-6">
+        <title/>
+        <p>
+            I come now to Boole's treatment of this subject.
+            The central error in his system of probability arises out of his giving two
+            inconsistent definitions of
+            <sq>independence.</sq><!-- Original: footnote 2, page 167 --><fn xml:id="ch16-fn-167-2">Boole's mistake was pointed out, accurately though somewhat obscurely, by H. Wilbraham in his review <q>On the Theory of Chances developed in Professor Boole's <pubtitle>Laws of Thought</pubtitle></q> (<pubtitle>Phil. Mag.</pubtitle> 4th series, vol. vii., 1854). Boole failed to understand the point of Wilbraham's criticism, and replied hotly, challenging him to impugn any individual results (<q>Reply to some Observations published by Mr. Wilbraham,</q> <pubtitle>Phil. Mag.</pubtitle> 4th series, vol. viii., 1854). He returned to the same question in a paper entitled <q>On a General Method in the Theory of Probabilities,</q> <pubtitle>Phil. Mag.</pubtitle> 4th series, vol. viii., 1854, where he endeavours to support his theory by an appeal to the Principle of Indifference. McColl, in his <q>Sixth Paper on Calculus of Equivalent Statements,</q> saw that Boole's fallacy turned on his definition of Independence; but I do not think he understood, at least he does not explain, where precisely Boole's mistake lay.</fn>
+            He first wins the reader's acquiescence by giving a perfectly correct definition:
+            <q>Two events are said to be <term>independent</term> when the probability of the
+            happening of either of them is unaffected by our <em>expectation</em> of the
+            occurrence or failure of the
+            other.</q><!-- Original: footnote 3, page 167 --><fn xml:id="ch16-fn-167-3"><pubtitle>Laws of Thought</pubtitle>, p. 255. The italics in this quotation are mine.</fn>
+            But a moment later he interprets the term in quite a different sense; for,
+            according to Boole's second definition, we must regard the events as independent
+            unless we are told either that they <em>must</em> concur or that they
+            <em>cannot</em> concur.
+            That is to say, they are independent unless we know for certain that there is, in
+            fact, an invariable connection between them.
+            <q>The simple events, <m>x</m>, <m>y</m>, <m>z</m>, will be said to be
+            <term>conditioned</term> when they are not free to occur in every possible
+            combination; in other words, when some compound event depending upon them is
+            precluded from occurring.
+            <!-- page 168 (PDF 188) -->
+            .<nbsp/>.<nbsp/>. Simple unconditioned events are by definition
+            independent.</q><!-- Original: footnote 1, page 168 --><fn xml:id="ch16-fn-168-1"><foreign xml:lang="la">Op. cit.</foreign> p. 258.</fn>
+            In fact as long as <m>xz</m> is <em>possible</em>, <m>x</m> and <m>z</m> are
+            independent.
+            This is plainly inconsistent with Boole's first definition, with which he makes no
+            attempt to reconcile it.
+            The consequences of his employing the term independence in a double sense are
+            far-reaching.
+            For he uses a method of reduction which is only valid when the arguments to which
+            it is applied are independent in the first sense, and assumes that it is valid if
+            they are independent in the second sense.
+            While his theorems are true if all the propositions or events involved are
+            independent in the first sense, they are not true, as he supposes them to be, if
+            the events are independent only in the second sense.
+            In some cases this mistake involves him in results so paradoxical that they might
+            have led him to detect his fundamental
+            error.<!-- Original: footnote 2, page 168 --><fn xml:id="ch16-fn-168-2">There is an excellent instance of this, <pubtitle>Laws of Thought</pubtitle>, p. 286. Boole discusses the problem: Given the probability <m>p</m> of the disjunction <sq>either Y is true, or X and Y are false,</sq> required the probability of the conditional proposition, <sq>If X is true, Y is true.</sq> The two propositions are formally equivalent; but Boole, through the error pointed out above, arrives at the result <m>\dfrac{cp}{1-p+cp}</m>, where <m>c</m> is the probability of <sq>If either Y is true, or X and Y false, X is true.</sq> His explanation of the paradox amounts to an assertion that, so long as two propositions, which are formally equivalent when true, are only probable, they are not necessarily equivalent.</fn>
+            Boole was almost certainly led into this error through supposing that the
+            <em>data</em> of a problem can be of the form, <q>Prob. <m>x=p</m>,</q>
+            <em>i.e.</em> that it is sufficient to state that the probability of a proposition
+            is such and such, without stating to what premisses this probability is
+            referred.<!-- Original: footnote 3, page 168 --><fn xml:id="ch16-fn-168-3">In studying and criticising Boole's work on Probability, it is very important to take into account the various articles which he contributed to the <pubtitle>Philosophical Magazine</pubtitle> during 1854, in which the methods of <pubtitle>The Laws of Thought</pubtitle> are considerably improved and modified. His last and most considered contribution to Probability is his paper <q>On the application of the Theory of Probabilities to the question of the combination of testimonies or judgments,</q> to be found in the <pubtitle>Edin. Phil. Trans.</pubtitle> vol. xxi., 1857. This memoir contains a simplification and general summary of the method originally proposed in <pubtitle>The Laws of Thought</pubtitle>, and should be regarded as superseding the exposition of that book. In spite of the error already alluded to, which vitiates many of his conclusions, the memoir is as full as are his other writings of genius and originality.</fn>
+        </p>
+        <p>
+            It is interesting that De Morgan should have given, incidentally, a definition of
+            independence almost identical with Boole's second definition: <q>Two events are
+            <term>independent</term> if the latter might have existed without the former, or
+            the
+            <!-- page 169 (PDF 189) -->
+            former without the latter, for anything that we know to the
+            contrary.</q><!-- Original: footnote 1, page 169 --><fn xml:id="ch16-fn-169-1"><q>Essay on Probabilities</q> in the <pubtitle>Cabinet Encyclopædia</pubtitle>, p. 26. De Morgan is not very consistent with himself in his various distinct treatises on this subject, and other definitions may be found elsewhere. Boole's second definition of Independence is also adopted by Macfarlane, <pubtitle>Algebra of Logic</pubtitle>, p. 21.</fn>
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch16-art-7">
+        <title/>
+        <p>
+            In many other cases errors have arisen, not through a misapprehension of the meaning
+            of independence, but merely through careless assumptions of it, or through
+            enunciating the Theorem of Multiplication without its qualifying condition.
+            Mathematicians have been too eager to assume the legitimacy of those complicated
+            processes of multiplying probabilities, for which the greater part of the
+            mathematics of probability is engaged in supplying simplifications and approximate
+            solutions.
+            Even De Morgan was careless enough in one of his
+            writings<!-- Original: footnote 2, page 169 --><fn xml:id="ch16-fn-169-2"><q>Theory of Probabilities</q> in the <pubtitle>Encyclopædia Metropolitana</pubtitle>.</fn>
+            to enunciate the Multiplication Theorem in the following form: <q>The probability
+            of the happening of two, three, or more events is the product of the probabilities
+            of their happening separately (p. 398).<nbsp/>.<nbsp/>.<nbsp/>. Knowing the
+            probability of a compound event, and that of one of its components, we find the
+            probability of the other by dividing the first by the second.
+            This is a mathematical result of the last too obvious to require further proof
+            (p. 401).</q>
+            <!-- The closing quotation mark after "(p. 401)." is faint and looks single; the
+                 quotation opens with a double mark. -->
+        </p>
+        <p>
+            An excellent and classic instance of the danger of wrongful assumptions of
+            independence is given by the problem of determining the probability of throwing
+            heads twice in two consecutive tosses of a coin.
+            The plain man generally assumes without hesitation that the chance is
+            <m>(\frac{1}{2})^2</m>.
+            For the <foreign xml:lang="la">à priori</foreign> chance of heads at the first toss
+            is <m>\frac{1}{2}</m>, and we might naturally suppose that the two events are
+            independent, since the mere fact of heads having appeared once can have no
+            influence on the next toss.
+            But this is not the case unless we know for certain that the coin is free from
+            bias.
+            If we do not know whether there is bias, or which way the bias lies, then it is
+            reasonable to put the probability somewhat higher than <m>(\frac{1}{2})^2</m>.
+            The <em>fact</em> of heads having appeared at the first toss is not the cause of
+            heads appearing at the second also, but the <em>knowledge</em>, that the coin has
+            fallen heads already, affects our forecast of its falling thus in the future, since
+            heads in the past may have been due to a cause which will favour heads in the
+            future.
+            The possibility of bias in a coin, it may be noticed,
+            <!-- page 170 (PDF 190) -->
+            always favours <sq>runs</sq>; this possibility increases the probability both of
+            <sq>runs</sq> of heads and of <sq>runs</sq> of tails.
+        </p>
+        <p>
+            This point is discussed at some length in <xref ref="ch29" text="custom">Chapter
+            XXIX.</xref> and further examples will be given there.
+            In this chapter, therefore, I will do more than refer to an investigation by
+            Laplace and to one real and one supposed fallacy of Independence of a type with
+            which we shall not be concerned in <xref ref="ch29" text="custom">Chapter
+            XXIX.</xref>
+            <!-- As printed: "I will do more than refer"; the sense wants "I will do no more
+                 than refer". -->
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch16-art-8">
+        <title/>
+        <p>
+            Laplace, in so far as he took account at all of the considerations explained in
+            <xref ref="ch16-art-7" text="custom">§ 7</xref>, discussed them under the heading of
+            <foreign xml:lang="fr">Des inégalités inconnues qui peuvent exister entre les
+            chances que l'on suppose
+            égales</foreign>.<!-- Original: footnote 1, page 170 --><fn xml:id="ch16-fn-170-1"><pubtitle>Essai philosophique</pubtitle>, p. 49. See also <q>Mémoire sur les Probabilités,</q> <pubtitle>Mém. de l'Acad.</pubtitle> p. 228, and cp. D'Alembert, <q>Sur le calcul des probabilités,</q> <pubtitle>Opuscules mathématiques</pubtitle> (1780), vol. vii.</fn>
+            In the case, that is to say, of the coin with unknown bias, he held that the true
+            probability of heads even at the first toss differed from <m>\frac{1}{2}</m> by an
+            amount unknown.
+            But this is not the correct way of looking at the matter.
+            In the supposed circumstances the <em>initial</em> chances for heads and tails
+            respectively at the first toss really are equal.
+            What is not true is that the initial probability of <sq>heads twice</sq> is equal
+            to the probability of <sq>heads once</sq> squared.
+        </p>
+        <p>
+            Let us write <sq>heads at first toss</sq> <m>=h_1</m>; <sq>heads at second
+            toss</sq> <m>=h_2</m>.
+            Then <m>h_1/h=h_2/h=\frac{1}{2}</m>, and <m>h_1h_2/h=h_2/h_1h\cdot h_1/h</m>.
+            Hence <m>h_1h_2/h=\{h_1/h\}^2</m> only if <m>h_2/h_1h=h_2/h</m>, <em>i.e.</em> if
+            the knowledge that heads has fallen at the first toss does not affect in the least
+            the probability of its falling at the second.
+            In general, it is true that <m>h_2/h_1h</m> will not differ greatly from
+            <m>h_2/h</m> (for relative to most hypotheses heads at the first toss will
+            <em>not much</em> influence our expectation of heads at the second), and
+            <m>\frac{1}{4}</m> will, therefore, give a good approximation to the required
+            probability.
+            Laplace suggests an ingenious method by which the divergence may be diminished.
+            If we throw two coins and define <sq>heads</sq> at any toss as the face thrown by
+            the second coin, he discusses the probability of <sq>heads twice running</sq> with
+            the first coin.
+            The solution of this problem involves, of course, particular assumptions, but they
+            are of a kind more likely to be realised in practice than the complete absence of
+            bias.
+            As Laplace does not state them, and as his proof is incomplete, it may be worth
+            while to give a proof in detail.
+        </p>
+        <p>
+            Let <m>h_1</m>, <m>t_1</m>, <m>h_2</m>, <m>t_2</m> denote heads and tails
+            respectively with the first and second coins respectively at the first toss, and
+            <m>h_1'</m>, <m>t_1'</m>, <m>h_2'</m>, <m>t_2'</m> the corresponding events at the
+            second toss, then
+            <!-- page 171 (PDF 191) -->
+            the probability (with the above convention) of <sq>heads twice running,</sq>
+            <em>i.e.</em> agreement between the two coins twice running, is
+            <!-- The mathematics of this page is printed very faint; the equals signs, plus
+                 signs and primes of the displays were read from zooms at 600 dpi and checked
+                 against the parallel lines. -->
+            <md>
+                <mrow>(h_2h_2'+t_2t_2')(h_1h_1'+t_1t_1')/h=(h_2h_2'+t_2t_2')/(h_1h_1'+t_1t_1'\cdot h)</mrow>
+                <mrow>\cdot(h_1h_1'+t_1t_1')/h\text{.}</mrow>
+            </md>
+            Since <m>h_2h_2'/(h_1h_1'+t_1t_1'\cdot h)=t_2t_2'/(h_1h_1'+t_1t_1'\cdot h)</m> by
+            the Principle of Indifference, and <m>h_2h_2't_2t_2'/h=0</m>.
+            <md>
+                <mrow>\therefore (h_2h_2'+t_2t_2')/(h_1h_1'+t_1t_1'\cdot h)=2\cdot h_2h_2'/(h_1h_1'+t_1t_1'\cdot h) \text{ by }<xref ref="ch14-thm-24-1" text="custom">(24.1)</xref>\text{.}</mrow>
+            </md>
+            <md>
+                <mrow>\text{Similarly}\qquad (h_1h_1'+t_1t_1')/h=2h_1h_1'/h\text{.}</mrow>
+            </md>
+        </p>
+        <p>
+            We may assume that <m>h_1/h_1'h=h_1/h</m>, <em>i.e.</em> that heads with one coin is
+            irrelevant to the probability of heads with the other; and
+            <m>h_1/h=h_1'/h=\frac{1}{2}</m> by the Principle of Indifference, so that
+            <md>
+                <mrow>(h_1h_1'+t_1t_1')/h \amp =2(\tfrac{1}{2})^2=\tfrac{1}{2}\text{.}</mrow>
+                <mrow>\therefore (h_2h_2'+t_2t_2')(h_1h_1'+t_1t_1')/h \amp =2h_2h_2'/(h_1h_1'+t_1t_1'\cdot h)\cdot\tfrac{1}{2}</mrow>
+                <mrow>\amp =h_2h_2'/(h_1h_1'+t_1t_1'\cdot h)</mrow>
+                <mrow>\amp =\tfrac{1}{2}h_2/(h_2', h_1h_1'+t_1t_1', h)\text{,}</mrow>
+            </md>
+            <!-- In the last line the separators inside the bracket are too faint to tell a comma
+                 from a dot; commas are written, as in the same expression in the text just below
+                 ("h_2/(h_2', h_1h_1' + t_1t_1', h)"), where they are clear. -->
+            since, <m>(h_1h_1'+t_1t_1')</m> being irrelevant to <m>h'_2/h</m>,
+            <m>h'_2/(h_1h_1'+t_1t_1', h)=h_2'/h=\frac{1}{2}</m>.
+        </p>
+        <p>
+            Now <m>h_2/(h_2', h_1h_1'+t_1t_1', h)</m> is greater than <m>\frac{1}{2}</m>, since
+            the fact of the coins having agreed once may be <em>some</em> reason for supposing
+            they will agree again.
+            But it is less than <m>h_2/h_1h</m>: for we may assume that
+            <m>h_2/(h_2', h_1h_1'+t_1t_1', h)</m> is less than <m>h_2/(h_2', h_1h_1', h)</m>,
+            and also that <m>h_2/(h_2', h_1h_1', h)=h_2/h_1h</m>, <em>i.e.</em> that heads twice
+            running with one coin does not increase the probability of heads twice running with
+            a different coin.
+            Laplace's method of tossing, therefore, yields with these assumptions, more or less
+            legitimate according to the content of <m>h</m>, a probability nearer to
+            <m>\frac{1}{4}</m> than is <m>h_1h_2/h</m>.
+            If <m>h_2/(h_2', h_1h_1'+t_1t_1', h)=\frac{1}{2}</m>, then the probability is
+            exactly <m>\frac{1}{4}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="ch16-art-9">
+        <title/>
+        <p>
+            Two other examples will complete this rather discursive commentary.
+            It has been supposed that by the Principle of Indifference the probability of the
+            existence of iron upon Sirius is <m>\frac{1}{2}</m>, and that similarly the
+            probability of the existence there of any other element is also <m>\frac{1}{2}</m>.
+            The probability, therefore, that not one of the 68 terrestrial elements will be
+            found on Sirius is <m>(\frac{1}{2})^{68}</m>, and that at least one will be found
+            there is <m>1-(\frac{1}{2})^{68}</m> or approximately certain.
+            This argument, or a similar one, has been seriously advanced.
+            It would seem to prove also, amongst
+            <!-- page 172 (PDF 192) -->
+            many other things, that at least one college exactly resembling some college at
+            either Oxford or Cambridge will almost certainly be found on Sirius.
+            The fallacy is partly due, as has been pointed out by Von Kries and others, to an
+            illegitimate use of the Principle of Indifference.
+            The probability of iron on Sirius is <em>not</em> <m>\frac{1}{2}</m>.
+            But the result is also due to the fallacy of false independence.
+            It is assumed that the known existence of 67 terrestrial elements on Sirius would not
+            increase the probability of the sixty-eighth's being found there also, and that
+            their known absence would not decrease the sixty-eighth's
+            probability.<!-- Original: footnote 1, page 172 --><fn xml:id="ch16-fn-172-1">See Von Kries, <pubtitle>Die Principien der Wahrscheinlichkeitsrechnung</pubtitle>, p. 10. Stumpf (<pubtitle>Über den Begriff der mathem. Wahrscheinlichkeit</pubtitle>, pp. 71-74) argues that the fallacy results from not taking into account the fact that there might be as many metals as atomic weights, and that therefore the chance of iron is <m>\dfrac{1}{z}</m>, where <m>z</m> is the number of possible atomic weights. A. Nitsche (<pubtitle>Vierteljsch. f. wissensch. Philos.</pubtitle>, 1892) thinks that the real alternatives are 0, or only 1, or only 2 .<nbsp/>.<nbsp/>. or 68 terrestrial elements on Sirius, and that these are equally probable, the chance of each being <m>\dfrac{1}{69}</m>.</fn>
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="ch16-art-10">
+        <title/>
+        <p>
+            The other example is that of Maxwell's classic mistake in the theory of
+            gases.<!-- Original: footnote 2, page 172 --><fn xml:id="ch16-fn-172-2">I take the statement of this from Bertrand's <pubtitle>Calcul des probabilités</pubtitle>, p. 30. Let me here quote a precocious passage on Probability regarded as a branch of Logic, from a letter written by Maxwell in his nineteenth year (1850), before he came up to Cambridge: <q>They say that Understanding ought to work by the rules of right reason. These rules are, or ought to be, contained in Logic; but the actual science of logic is conversant at present only with things either certain, impossible, or entirely doubtful, none of which (fortunately) we have to reason on. Therefore the true logic for this world is the calculus of Probabilities, which takes account of the magnitude of the probability which is, or ought to be, in a reasonable man's mind</q> (<pubtitle>Life</pubtitle>, page 143).</fn>
+            According to this theory molecules of gas move with great velocity in every
+            direction.
+            Both the directions and velocities are unknown, but the probability that a molecule
+            has a given velocity is a function of that velocity and is independent of the
+            direction.
+            The maximum velocity and the mean velocity vary with the temperature.
+            Maxwell seeks to determine, on these conditions alone, the probability that a
+            molecule has a given velocity.
+            His argument is as follows:
+        </p>
+        <p>
+            If <m>\phi(x)</m> represents the probability that the component of velocity parallel
+            to the axis of X is <m>x</m>, the probability that the velocity has components
+            <m>x</m>, <m>y</m>, <m>z</m> parallel to the three axes is
+            <m>\phi(x)\phi(y)\phi(z)</m>.
+            Thus if <m>\mathrm{F}(v)</m> represents the probability of a total velocity
+            <m>v</m>, we have <m>\phi(x)\phi(y)\phi(z)=\mathrm{F}(v)</m>, where
+            <m>v^2=x^2+y^2+z^2</m>.
+            <!-- The letter in F(v) and v^2 here and in V(v), v^2 on page 173 is printed faint and
+                 thin, so that it resembles r; it is read as v, the total velocity, which page
+                 174 prints clearly in V(v)/h. -->
+            It is not difficult to deduce from this (assuming that the
+            <!-- page 173 (PDF 193) -->
+            functions are analytical) that <m>\phi(x)</m> must be of the form
+            <m>Ge</m><!-- UNREADABLE: PDF page 193, the exponent of e in "Ge^..." at the top of the page: traces of three or four small characters, perhaps ending in x with an index 2, but too faint to read. -->.
+        </p>
+        <p>
+            It is generally agreed at the present time that this result is erroneous.
+            But the nature of the error is, I think, quite different from what it is commonly
+            supposed to be.
+        </p>
+        <p>
+            Bertrand,<!-- Original: footnote 1, page 173 --><fn xml:id="ch16-fn-173-1"><pubtitle>Calcul des probabilités</pubtitle>, p. 30.</fn>
+            Poincaré,<!-- Original: footnote 2, page 173 --><fn xml:id="ch16-fn-173-2"><pubtitle>Calcul des probabilités</pubtitle> (2nd ed.), pp. 41-44.<!-- The page numbers are very faint: the first reads 41; the second shows the same two strokes and is read 44. --></fn>
+            and Von Kries,<!-- Original: footnote 3, page 173 --><fn xml:id="ch16-fn-173-3"><pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>, p. 199.<!-- The page number is very faint: a 1 followed by two figures read as 9 9 (the library's OCR reads "100"). --></fn>
+            all cite this argument of Maxwell's as an illustration of the fallacy of
+            Independence; and argue that <m>\phi(x)</m>, <m>\phi(y)</m>, and <m>\phi(z)</m>
+            cannot, as he assumes, represent independent probabilities, if, as he also assumes,
+            the probability of a velocity is a function of that velocity.
+            But it is not in this way that the error in the result really arises.
+            If we do not know <em>what</em> function of the velocity the probability of that
+            velocity is, a knowledge of the velocity parallel to the axes of <m>x</m> and
+            <m>y</m> tells us nothing about the velocity parallel to the axis of <m>z</m>.
+            Maxwell was, I think, quite right to hold that a mere assumption that the
+            probability of a velocity is <em>some</em> function of that velocity, does
+            <em>not</em> interfere with the mutual independence of statements as to the
+            velocity parallel to each of the three axes.
+            Let us denote the proposition, <sq>the velocity parallel to the axis of X is
+            <m>x</m></sq> by <m>\mathrm{X}(x)</m>, the corresponding propositions relative to the
+            axes of Y and Z by <m>\mathrm{Y}(y)</m> and <m>\mathrm{Z}(z)</m>, and the
+            proposition <sq>the total velocity is <m>v</m></sq> by <m>\mathrm{V}(v)</m>; and let
+            <m>h</m> represent our <foreign xml:lang="la">à priori</foreign> data.
+            Then if <m>\mathrm{X}(x)/h=\phi(x)</m> it is a justifiable inference from the
+            Principle of Indifference that <m>\mathrm{Y}(y)/h=\phi(y)</m> and
+            <m>\mathrm{Z}(z)/h=\phi(z)</m>.
+            Maxwell infers from this that
+            <m>\mathrm{X}(x)\mathrm{Y}(y)\mathrm{Z}(z)/h=\phi(x)\phi(y)\phi(z)</m>.
+            That is to say, he assumes that
+            <m>\mathrm{Y}(y)/\mathrm{X}(x)\cdot h=\mathrm{Y}(y)/h</m> and that
+            <m>\mathrm{Z}(z)/\mathrm{Y}(y)\cdot\mathrm{X}(x)\cdot h=\mathrm{Z}(z)/h</m>.
+            I do not agree with the authorities cited above that this is illegitimate.
+            So long as we do not know what function of the total velocity the probability of
+            that velocity is, a knowledge of the velocities parallel to the axes of <m>x</m> and
+            <m>y</m> has no bearing on the probability of a given velocity parallel to the axis
+            of <m>z</m>.
+            But Maxwell goes on to infer that
+            <m>\mathrm{X}(x)\mathrm{Y}(y)\mathrm{Z}(z)/h=\mathrm{V}(v)/h</m>, where
+            <m>v^2=x^2+y^2+z^2</m>.
+            It is here, and in a very elementary way, that the error creeps in.
+            The propositions <m>\mathrm{X}(x)\mathrm{Y}(y)\mathrm{Z}(z)</m> and
+            <m>\mathrm{V}(v)</m> are <em>not</em> equivalent.
+            The latter follows from the former, but the former does not follow from the latter.
+            There is more than one set of values <m>x</m>, <m>y</m>, <m>z</m>,
+            <!-- page 174 (PDF 194) -->
+            which will yield the same value <m>v</m>.
+            Thus the probability <m>\mathrm{V}(v)/h</m> is much greater than the probability
+            <m>\mathrm{X}(x)\mathrm{Y}(y)\mathrm{Z}(z)/h</m>.
+            As we do not know the direction of the total velocity <m>v</m>, there are many ways,
+            not inconsistent with our <em>data</em>, of resolving it into components parallel to
+            the axes.
+            Indeed I think it is a legitimate extension of the preceding argument to put
+            <m>\mathrm{V}(v)/h=\phi(v)</m>; for there is no reason for thinking differently about
+            the direction V from what we think about the direction X.
+        </p>
+        <p>
+            A difficulty analogous to this occurs in discussing the problem of the dispersion of
+            bullets over a target<mdash/>a subject round which, on account of a curiosity which
+            it seems to have raised in the minds of many students of probability, a literature
+            has grown up of a bulk disproportionate to its importance.
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="ch16-art-11">
+        <title/>
+        <p>
+            I now pass to the Principle of Inverse Probability, a theorem of great importance in
+            the history of the subject.
+            With various arguments which have been based upon it I shall deal in
+            <xref ref="ch30" text="custom">Chapter XXX.</xref>
+            But it will be convenient to discuss here the history of the Principle itself and of
+            attempts at proving it.
+        </p>
+        <p>
+            It first makes its appearance somewhat late in the history of the subject.
+            Not until 1763, when Bayes's theorem was communicated to the Royal
+            Society,<!-- Original: footnote 1, page 174 --><fn xml:id="ch16-fn-174-1">Published in the <pubtitle>Phil. Trans.</pubtitle> vol. liii., 1763, pp. 376-398. This Memoir was communicated by Price after Bayes's death; there was a second Memoir in the following year (vol. liv. pp. 298-310), to which Price himself made some contributions. See Todhunter's <pubtitle>History</pubtitle>, pp. 299 <foreign xml:lang="la">et seq.</foreign> Thomas Bayes was a dissenting minister of Tunbridge Wells, who was a Fellow of the Royal Society from 1741 until his death in 1761. A German edition of his contributions to Probability has been edited by Timerding.</fn>
+            was a rule for the determination of inverse probabilities explicitly enunciated.
+            It is true that solutions to inductive problems requiring an implicit and more or
+            less fallacious use of the inverse principle had already been propounded, notably by
+            Daniel Bernoulli in his investigations into the statistical evidence in favour of
+            inoculation.<!-- Original: footnote 2, page 174 --><fn xml:id="ch16-fn-174-2"><q>Essai d'une nouvelle analyse de la mortalité causée par la petite vérole, et des avantages de l'inoculation pour la prévenir,</q> <pubtitle>Hist. de l'Acad.</pubtitle>, Paris, 1760 (published 1766). Bernoulli argued that the recorded results of inoculation rendered it a probable cause of immunity. This is an inverse argument, though Bayes's theorem is not used in the course of it. See also D. Bernoulli's <pubtitle>Memoir on the Inclinations of the Planetary Orbits</pubtitle>.</fn>
+            But the appearance of Bayes's <em>Memoir</em> marks the beginning of a new stage of
+            development.
+            It was followed in 1767 by a contribution from
+            Michell<!-- Original: footnote 3, page 174 --><fn xml:id="ch16-fn-174-3">Michell's argument owes more, perhaps, to Daniel Bernoulli than to Bayes.</fn>
+            to the <pubtitle>Philosophical Transactions</pubtitle> on the distribution
+            <!-- page 175 (PDF 195) -->
+            of the stars, to which further reference will be made in
+            <xref ref="ch25" text="custom">Chapter XXV.</xref>
+            And in 1774 the rule was clearly, though not quite accurately, enunciated by Laplace
+            in his <q>Mémoire sur la probabilité des causes par les évènemens</q>
+            (<pubtitle>Mémoires présentés à l'Académie des Sciences</pubtitle>, vol. vi., 1774).
+            He states the principle as follows (p. 623):
+        </p>
+        <p xml:id="ch16-laplace-principle">
+            <q><foreign xml:lang="fr">Si un évènement peut être produit par un nombre
+            <m>n</m> de causes différentes, les probabilités de l'existence de ces causes prises
+            de l'évènement sont entre elles comme les probabilités de l'évènement prises de ces
+            causes: et la probabilité de l'existence de chacune d'elles est égale à la
+            probabilité de l'évènement prise de cette cause, divisée par la somme de toutes les
+            probabilités de l'évènement prises de chacune de ces causes.</foreign></q>
+        </p>
+        <p>
+            He speaks as if he intended to prove this principle, but he only give explanations
+            and instances without proof.
+            <!-- As printed: "he only give"; "gives" is meant. -->
+            The principle is not strictly true in the form in which he enunciates it, as will be
+            seen on reference to <xref ref="ch14-thm-38" text="custom">theorems (38)</xref> of
+            <xref ref="ch14" text="custom">Chapter XIV.</xref>; and the omission of the
+            necessary qualification has led to a number of fallacious arguments, some of which
+            will be considered in <xref ref="ch30" text="custom">Chapter XXX.</xref>
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="ch16-art-12">
+        <title/>
+        <p>
+            The value and originality of Bayes's <em>Memoir</em> are considerable, and Laplace's
+            method probably owes much more to it than is generally recognised or than was
+            acknowledged by Laplace.
+            The principle, often called by Bayes's name, does not appear in his <em>Memoir</em>
+            in the shape given it by Laplace and usually adopted since; but Bayes's enunciation
+            is strictly correct and his method of arriving at it shows its true logical
+            connection with more fundamental principles, whereas Laplace's enunciation gives it
+            the appearance of a <em>new</em> principle specially introduced for the solution of
+            causal problems.
+            The following
+            passage<!-- Original: footnote 1, page 175 --><fn xml:id="ch16-fn-175-1">Quoted by Todhunter, <foreign xml:lang="la">op. cit.</foreign> p. 296. Todhunter underrates the importance of this passage, which he finds unoriginal, yet obscure.</fn>
+            gives, in my opinion, a right method of approaching the problem: <q>If there be two
+            subsequent events, the probability of the second <m>\dfrac{b}{\mathrm{N}}</m> and the
+            probability of both together <m>\dfrac{\mathrm{P}}{\mathrm{N}}</m>, and it being
+            first discovered that the second event has happened, from hence I guess that the
+            first event has also happened, the probability I am in the right is
+            <m>\dfrac{\mathrm{P}}{b}</m>.</q>
+            If the occurrence of the first event
+            <!-- page 176 (PDF 196) -->
+            is denoted by <m>a</m> and of the second by <m>b</m>, this corresponds to
+            <m>ab/h=a/bh\cdot b/h</m> and therefore <m>a/bh=\dfrac{ab/h}{b/h}</m>; for
+            <m>ab/h=\dfrac{\mathrm{P}}{\mathrm{N}}</m>,
+            <m>b/h=\dfrac{\mathrm{b}}{\mathrm{N}}</m>,
+            <m>a/bh=\dfrac{\mathrm{P}}{b}</m>.
+            <!-- The numerator of b/h = b/N is printed as an upright b, unlike the italic b of the
+                 quotation and of a/bh = P/b; kept as printed. -->
+            The direct and indeed fundamental dependence of the inverse principle on the rule
+            for compound probabilities was not appreciated by Laplace.
+        </p>
+    </section>
+
+    <!-- Original: 13. -->
+    <section xml:id="ch16-art-13">
+        <title/>
+        <p>
+            A number of proofs of the theorem have been attempted since Laplace's time, but most
+            of them are not very satisfactory, and are generally couched in such a form that they
+            do no more than recommend the plausibility of their thesis.
+            Mr. McColl<!-- Original: footnote 1, page 176 --><fn xml:id="ch16-fn-176-1"><q>Sixth Paper on the Calculus of Equivalent Statements,</q> <pubtitle>Proc. Lond. Math. Soc.</pubtitle>, 1897, vol. xxviii. p. 567. See also <xref ref="ch14-appendix" text="custom">p. 155</xref> above.</fn>
+            gave a symbolic proof, closely resembling
+            <xref ref="ch14-thm-38" text="custom">theorem (38)</xref> when differences of
+            symbolism are allowed for; and a very similar proof has also been given by A. A.
+            Markoff.<!-- Original: footnote 2, page 176 --><fn xml:id="ch16-fn-176-2"><pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>, p. 178.</fn>
+            I am not acquainted with any other rigorous discussion of it.
+        </p>
+        <p>
+            Von Kries<!-- Original: footnote 3, page 176 --><fn xml:id="ch16-fn-176-3"><pubtitle>Die Principien der Wahrscheinlichkeitsrechnung</pubtitle>, pp. 117-121. The above account of Von Kries's argument is much condensed.</fn>
+            presents the most interesting and careful example of a type of proof which has been
+            put forward in one shape or another by a number of writers.
+            We have initially, according to this view, a certain number of hypothetical
+            possibilities, all equally probable, some favourable and some unfavourable to our
+            conclusion.
+            Experience, or rather knowledge that the event has happened, rules out a number of
+            these alternatives, and we are left with a field of possibilities narrower than that
+            with which we started.
+            Only part of the original field or <foreign xml:lang="de">Spielraum</foreign> of
+            possibility is now admissible (<foreign xml:lang="de">zulässig</foreign>).
+            Causes have <foreign xml:lang="la">à posteriori</foreign> probabilities which are
+            proportional to the extent of their occurrence in the now restricted field of
+            possibility.
+        </p>
+        <p>
+            There is much in this which seems to be true, but it hardly amounts to a proof.
+            The whole discussion is in reality an appeal to intuition.
+            For how do we know that the possibilities admissible
+            <foreign xml:lang="la">à posteriori</foreign> are still, as they were assumed to be
+            <foreign xml:lang="la">à priori</foreign>, equal possibilities?
+            Von Kries himself notices that there is a difficulty: and I do not see how he is to
+            avoid it, except by the introduction of an axiom.
+        </p>
+        <p>
+            This was in fact the course taken by Professor Donkin in 1851, in an article which
+            aroused some interest in the <pubtitle>Philosophical
+            <!-- page 177 (PDF 197) -->
+            Magazine</pubtitle> at the time, but which has since been forgotten.
+            Donkin's theory is, however, of considerable interest.
+            He laid down as one of the fundamental principles of probability the
+            following:<!-- Original: footnote 1, page 177 --><fn xml:id="ch16-fn-177-1"><q>On certain Questions relating to the Theory of Probabilities,</q> <pubtitle>Phil. Mag.</pubtitle> 4th series, vol. i., 1851.</fn>
+        </p>
+        <p>
+            <q>If there be any number of mutually exclusive hypotheses
+            <m>h_1h_2h_3\ldots</m> of which the probabilities relative to a particular state of
+            information are <m>p_1p_2p_3\ldots</m>, and if new information be gained which
+            changes the probabilities of some of them, suppose of
+            <m>h_r</m><!-- UNREADABLE: PDF page 197, the subscript of h in "suppose of h_r" has vanished; r supplied from the formula below (h_r, p_r). -->
+            and all that follow, without having otherwise any reference to the rest, then the
+            probabilities of these latter have the <em>same ratios</em> to one another,
+            <em>after</em> the new information, that they had
+            before.</q><!-- Original: footnote 2, page 177 --><fn xml:id="ch16-fn-177-2">It is interesting to notice that an axiom, practically equivalent to this, has been laid down more lately by A. A. Markoff (<pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>, p. 8) under the title <sq><term>Unabhängigkeitsaxiom</term>.</sq></fn>
+        </p>
+        <p>
+            Donkin goes on to say that the most important case is where the new information
+            consists in the knowledge that some of the hypotheses must be rejected, without any
+            further information as to those of the original set which are retained.
+            This is the proposition which Von Kries requires.
+        </p>
+        <p>
+            As it stands, the phrase <q>without having otherwise any reference to the rest</q>
+            obviously lacks precision.
+            An interpretation, however, <em>can</em> be put upon it, with which the principle is
+            true.
+            If, given the old information and the truth of one of the hypotheses
+            <m>h_1\ldots h_m</m><!-- UNREADABLE: PDF page 197, the last subscript of "h_1 ... h_" here has vanished; m supplied from the same phrase two lines below, where the subscript is faint but reads m. -->
+            to the exclusion of the rest, the probability of what is conveyed by the new
+            information is the <em>same</em> whichever of the hypotheses <m>h_1\ldots h_m</m>
+            has been taken, then Donkin's principle is valid.
+            For let <m>a</m> be the old information, <m>a'</m> the new, and let
+            <m>h_r/a=p_r</m>, <m>h_r/aa'=p_r'</m>; then
+            <!-- UNREADABLE: PDF page 197, the subscripts of h and p in this line and in the two
+                 formulas below are almost invisible. The r of p_r' in the second formula can be
+                 made out; r is supplied throughout, and s for the second hypothesis, as the
+                 argument requires. The equals signs and the dots are also faint. -->
+            <md>
+                <mrow>p_r'=h_r/aa'=\frac{h_ra'/a}{a'/a}=\frac{a'/h_ra\cdot p_r}{a'/a}\text{.}</mrow>
+            </md>
+            <m>\therefore \dfrac{p_r'}{p_r}=\dfrac{p_s'}{p_s}</m>, etc., if
+            <m>a'/h_ra=a'/h_sa</m>, which is the condition already explained.
+        </p>
+    </section>
+
+    <!-- Original: 14. -->
+    <section xml:id="ch16-art-14">
+        <title/>
+        <p>
+            Difficulties connected with the Inverse Principle have arisen, however, not so much
+            in attempts to <em>prove</em> the principle as in those to <em>enunciate</em>
+            it<mdash/>though it may have been the lack
+            <!-- page 178 (PDF 198) -->
+            of a rigorous proof that has been responsible for the frequent enunciation of an
+            inaccurate principle.
+        </p>
+        <p>
+            It will be noticed that in the formula
+            <xref ref="ch14-thm-38-2" text="custom">(38·2)</xref> the
+            <foreign xml:lang="la">à priori</foreign> probabilities of the hypotheses
+            <m>a_1</m> and <m>a_2</m> drop out if <m>p_1=p_2</m>, and the results can then be
+            expressed in a much simpler shape.
+            This is the shape in which the principle is enunciated by Laplace for the
+            <em>general</em> case,<!-- Original: footnote 1, page 178 --><fn xml:id="ch16-fn-178-1">See the passage quoted above, <xref ref="ch16-laplace-principle" text="custom">p. 175</xref>.</fn>
+            and represents the uninstructed view expressed with great clearness by De
+            Morgan:<!-- Original: footnote 2, page 178 --><fn xml:id="ch16-fn-178-2"><q>Essay on Probabilities,</q> in the <pubtitle>Cabinet Encyclopædia</pubtitle>, p. 27.</fn>
+            <q>Causes are likely or unlikely, just in the same proportion that it is likely or
+            unlikely that observed events should follow from them.
+            The most probable cause is that from which the observed event could most easily have
+            arisen.</q>
+            If this were true the principle of Inverse Probability would certainly be a most
+            powerful weapon of proof, even equal, perhaps, to the heavy burdens which have been
+            laid on it.
+            But the proof given in <xref ref="ch14" text="custom">Chapter XIV.</xref> makes plain
+            the necessity in general of taking into account the
+            <foreign xml:lang="la">à priori</foreign> probabilities of the possible causes.
+            Apart from formal proof this necessity commends itself to careful reflection.
+            If a cause is very improbable in itself, the occurrence of an event, which might very
+            easily follow from it, is not necessarily, so long as there are other possible
+            causes, strong evidence in its favour.
+            Amongst the many writers who, forgetting the theoretic qualification, have been led
+            into actual error, are philosophers as diverse as Laplace, De Morgan, Jevons, and
+            Sigwart, Jevons<!-- Original: footnote 3, page 178 --><fn xml:id="ch16-fn-178-3"><pubtitle>Principles of Science</pubtitle>, vol. i. p. 280.<!-- The e of "Science" is broken in the print ("Sci nce"). --></fn>
+            going so far as to maintain that the fallacious principle he enunciates is <q>that
+            which common sense leads us to adopt almost instinctively.</q>
+        </p>
+    </section>
+
+    <!-- Original: 15. -->
+    <section xml:id="ch16-art-15">
+        <title/>
+        <p>
+            The theory of the combination of premisses dealt with in §§
+            <xref ref="ch14-art-7" text="custom">7</xref>,
+            <xref ref="ch14-art-8" text="custom">8</xref> of
+            <xref ref="ch14" text="custom">Chapter XIV.</xref> has not often been discussed, and
+            the history of it is meagre.
+            Archbishop
+            Whately<!-- Original: footnote 4, page 178; it runs on to page 179 --><fn xml:id="ch16-fn-178-4"><pubtitle>Logic</pubtitle>, 8th ed. p. 211: <q>As in the case of two probable premisses, the conclusion is not established except upon the supposition of their being <em>both</em> true, so in the case of two distinct and independent indications of the truth of some proposition, unless <em>both</em> of them fail, the proposition must be true: we therefore multiply together the fractions indicating the probability of the failure of each<mdash/>the chances against it<mdash/>and, the result being the total chances against the establishment of the conclusion by these arguments, this fraction being deducted from unity, the remainder gives the probability <em>for</em> it. <foreign xml:lang="la">E.g.</foreign> a certain book is conjectured to be by such and such an author, partly, 1st, from its resemblance in style to his known works; partly, 2nd, from its being attri-<!-- page 179 (PDF 199) -->buted to him by some one likely to be pretty well informed. Let the probability of the conclusion, as deduced from one of these arguments by itself, be supposed <m>\frac{2}{5}</m>, and in the other case <m>\frac{3}{7}</m>; then the <em>opposite</em> probabilities will be <m>\frac{3}{5}</m> and <m>\frac{4}{7}</m>, which multiplied together give <m>\frac{12}{35}</m> as the probability against the conclusion. .<nbsp/>.<nbsp/>.</q><!-- The five small fractions are faint; read from zooms at 700 dpi, where the 7 of 3/7 and the 12 over 35 are visible, and checked by the arithmetic (1 - 2/5 = 3/5, 1 - 3/7 = 4/7, 3/5 . 4/7 = 12/35). --> The Archbishop's error, in that a negative can always be turned into an affirmative by a change of verbal expression, was first pointed out by a mere diocesan, Bishop Terrot, in the <pubtitle>Edin. Phil. Trans.</pubtitle> vol. xxi. The mistake is well explained by Boole in the same volume of the <pubtitle>Edin. Phil. Trans.</pubtitle>: <q>A confusion may here be noted between the probability that a conclusion is proved, and the probability in favour of a conclusion furnished by evidence which does not prove it. In the proof and statement of his rule, Archbishop Whately adopts the former view of the nature of the probabilities concerned in the data. In the exemplification of it, he adopts the latter.</q></fn>
+            was led astray
+            <!-- page 179 (PDF 199) -->
+            by a superficial error, and De Morgan, adopting the same mistaken rule, pushed it to
+            the point of absurdity.<!-- Original: footnote 1, page 179 --><fn xml:id="ch16-fn-179-1"><q>Theory of Probabilities,</q> <pubtitle>Encyclopædia Metropolitana</pubtitle>, p. 400. He shows by means of it that <q>if any assertion appear neither likely nor unlikely in itself, then any logical argument in favour of it, however weak the premisses, makes it in some degree more likely than not<mdash/>a theorem which will be readily admitted on its own evidence.</q> He then gives an example: <q><foreign xml:lang="la">à priori</foreign> vegetation on the planets is neither likely nor unlikely; suppose argument from analogy makes it <m>\frac{3}{10}</m>; then the total probability is <m>\frac{1}{2}+\frac{1}{2}\cdot\frac{3}{10}</m> or <m>\frac{13}{20}</m>.</q> De Morgan seems to accept without hesitation the conclusion to be derived from this, that everything which is not impossible is as probable as not.<!-- The fractions and the plus sign are faint; read from zooms and checked by the arithmetic. --></fn>
+            Bishop Terrot<!-- Original: footnote 2, page 179 --><fn xml:id="ch16-fn-179-2"><q>On the Possibility of combining two or more Probabilities of the same Event, so as to form one definite Probability,</q> <pubtitle>Edin. Phil. Trans.</pubtitle>, 1856, vol. xxi.</fn>
+            approached the question more critically.
+            Boole's<!-- Original: footnote 3, page 179 --><fn xml:id="ch16-fn-179-3"><q>On the Application of the Theory of Probabilities to the Question of the Combination of Testimonies or Judgments,</q> <pubtitle>Edin. Phil. Trans.</pubtitle>, 1857, vol. xxi.</fn>
+            last and most considered contribution to the subject of probability dealt with the
+            same topic.
+            I know of no discussion of it during the past sixty years.
+        </p>
+        <p>
+            Boole's treatment is full and detailed.
+            He states the problem as follows: <q>Required the probability of an event <m>z</m>
+            when two circumstances <m>x</m> and <m>y</m> are known to be present, the
+            probability of the event <m>z</m>, when we know only of the existence of the
+            circumstances <m>x</m>, being <m>p</m>, and the probability, when we only know of the
+            existence of <m>y</m>, being
+            <m>q</m>.</q><!-- Original: footnote 4, page 179 --><fn xml:id="ch16-fn-179-4"><foreign xml:lang="la">Loc. cit.</foreign> p. 631. Boole's principle (<foreign xml:lang="la">loc. cit.</foreign> p. 620) that <q>the mean strength of any probabilities of an event which are founded upon different judgments or observations is to be measured by that supposed probability of the event <foreign xml:lang="la">à priori</foreign> which those judgments or observations following thereupon would not tend to alter,</q> is not correct if it means more than that the mean strength of <m>z/x</m> and <m>z/y</m> is to be measured by <m>z/xy</m>.</fn>
+            His solution, however, is vitiated by the fundamental error examined in
+            <xref ref="ch16-art-6" text="custom">§ 6</xref> above.
+            Two of his conclusions may be mentioned for their plausibility, but neither is valid.
+        </p>
+        <p>
+            <q>If the causes in operation, or the testimonies borne,</q> he
+            <!-- page 180 (PDF 200) -->
+            argues, <q>are, separately, such as to leave the mind in a state of equipoise as
+            respects the event whose probability is sought, united they will but produce the
+            same effect.</q>
+            If, that is to say, <m>a/h_1=\frac{1}{2}</m> and <m>a/h_2=\frac{1}{2}</m>, he
+            concludes that <m>a/h_1h_2=\frac{1}{2}</m>.
+            The plausibility of this is superficial.
+            Consider, for example, the following instance: <m>h_1={}</m>A is black and B is black
+            or white, <m>h_2={}</m>B is black and A is black or white, <m>a={}</m>both A and B are
+            black.
+            Boole also concluded without valid reason that <m>a/h_1h_2</m> increases, the
+            greater the <foreign xml:lang="la">à priori</foreign> improbability of the
+            combination <m>h_1h_2</m>.
+        </p>
+    </section>
+
+    <!-- Original: 16. -->
+    <section xml:id="ch16-art-16">
+        <title/>
+        <p>
+            The theory of <q>Testimony</q> itself, the theory, that is to say, of the
+            combination of the evidence of witnesses, has occupied so considerable a space in the
+            traditional treatment of Probability that it will be worth while to examine it
+            briefly.
+            It may, however, be safely said that the principal conclusions on the subject set out
+            by Condorcet, Laplace, Poisson, Cournot, and Boole, are demonstrably false.
+            The interest of the discussion is chiefly due to the memory of these distinguished
+            failures.
+        </p>
+        <p>
+            It seems to have been generally believed by these and other logicians and
+            mathematicians<!-- Original: footnote 1, page 180 --><fn xml:id="ch16-fn-180-1">Perhaps M. Bertrand should be registered as an honourable exception. At least he points out a precisely analogous fallacy in an example where two meteorologists prophesy the weather, <pubtitle>Calcul des Probabilités</pubtitle>, p. 31.</fn>
+            that the probability of two witnesses speaking the truth, who are independent in the
+            sense that there is no collusion between them, is always the product of the
+            probabilities that each of them separately will speak the
+            truth.<!-- Original: footnote 2, page 180 --><fn xml:id="ch16-fn-180-2"><foreign xml:lang="la">E.g.</foreign>, Boole, <pubtitle>Laws of Thought</pubtitle>, p. 279. De Morgan, <pubtitle>Formal Logic</pubtitle>, p. 195. Condorcet, <pubtitle>Essai</pubtitle>, p. 4. Lacroix, <pubtitle>Traité</pubtitle>, p. 248. Cournot, <pubtitle>Exposition</pubtitle>, p. 354. Poisson, <pubtitle>Recherches</pubtitle>, p. 323. This list could be greatly extended.<!-- The six citations are set one under another in the original, and the last sentence on a line of its own; a footnote holds no lines, so they run on here. The T of "This" is broken in the print. --></fn>
+            On this basis conclusions such as the following, for example, are arrived at:
+        </p>
+        <p>
+            X and Y are independent witnesses (<em>i.e.</em> there is no collusion between
+            them).
+            The probability that X will speak the truth is <m>x</m>, that Y will speak the truth
+            is <m>y</m>.
+            X and Y agree in a particular statement.
+            The chance that this statement is true is
+            <md>
+                <mrow>\frac{xy}{xy+(1-x)(1-y)}\text{.}</mrow>
+            </md>
+            For the chance that they both speak the truth is <m>xy</m>, and the chance that they
+            both speak falsely is <m>(1-x)(1-y)</m>.
+            As, in this
+            <!-- page 181 (PDF 201) -->
+            case, our hypothesis is that they agree, these two alternatives are exhaustive:
+            whence the above result, which may be found in almost every discussion of the
+            subject.
+        </p>
+        <p>
+            The fallacy of such reasoning is easily exposed by a more exact statement of the
+            problem.
+            For let <m>a_1</m> stand for <q><m>\mathrm{X}_1</m> asserts <m>a</m>,</q> and let
+            <m>a/a_1h=x_1</m>, where <m>h</m>, our general data, is by itself irrelevant to
+            <m>a</m>, <em>i.e.</em>, <m>x_1</m> is the probability that a statement is true of
+            which we only know that <m>\mathrm{X}_1</m> has asserted it.
+            Similarly let us write <m>b/b_2h=x_2</m>, where <m>b_2</m> stands for
+            <q><m>\mathrm{X}_2</m> asserts <m>b</m>.</q>
+            The above argument then assumes that, if <m>\mathrm{X}_1</m> and <m>\mathrm{X}_2</m>
+            are witnesses who are causally independent in the sense there is no collusion
+            between them direct or indirect, <m>ab/a_1b_2h=a/a_1h\cdot b/b_2h=x_1x_2</m>.
+        </p>
+        <p>
+            But <m>ab/a_1b_2h=a/a_1bb_2h\cdot b/a_1b_2h</m>, and this is not equal to
+            <m>x_1x_2</m> unless <m>a/a_1bb_2h=a/a_1h</m> and <m>b/a_1b_2h=b/b_2h</m>.
+            It is not a sufficient condition for this, as seems usually to be supposed, that
+            <m>\mathrm{X}_1</m> and <m>\mathrm{X}_2</m> should be witnesses causally independent
+            of one another.
+            It is also necessary that <m>a</m> and <m>b</m>, <em>i.e.</em> the propositions
+            asserted by the witnesses, should be irrelevant to one another and also each of them
+            irrelevant to the fact of the assertion of the other by a witness.
+            If a knowledge of <m>a</m> affects the probability either of <m>b</m> or of
+            <m>b_1</m>, it is evident that the formula breaks down.
+            <!-- As printed: "or of b_1" (the subscript is clearly 1 at 1000 dpi); the assertion of
+                 b by the other witness is b_2, so b_2 seems meant. -->
+            In the one extreme case, where the assertions of the two contradict one another,
+            <m>ab/a_1b_2h=0</m>.
+            In the other extreme, where the two agree in the same assertion, <em>i.e.</em> where
+            <m>a\equiv b</m>, <m>a/a_1bb_2h=1</m> and not <m>{}=a/a_1h</m>.
+        </p>
+    </section>
+
+    <!-- Original: 17. -->
+    <section xml:id="ch16-art-17">
+        <title/>
+        <p>
+            The special problem of the agreement of witnesses, who make the same statement, can
+            be best attacked as follows, a certain amount of simplification being introduced.
+            Let the general data <m>h</m> of the problem include the hypothesis that
+            <m>\mathrm{X}_1</m> and <m>\mathrm{X}_2</m> are each asked and reply to a question to
+            which there is <em>only one</em> correct answer.
+            Let <m>a_i={}</m><q><m>\mathrm{X}_i</m> asserts <m>a</m> in reply to the
+            question,</q> and <m>m_i={}</m><q><m>\mathrm{X}_i</m> gives the correct answer to the
+            question.</q>
+            Then
+            <md>
+                <mrow>m_1/a_1h=x_1 \text{ and } m_2/a_2h=x_2\text{,}</mrow>
+            </md>
+            <m>x_1</m> and <m>x_2</m> being, in the conventional language of this problem, the
+            <q><term>credibilities</term></q> of the witnesses.
+            We have, since the witnesses agree and since <m>a</m> follows from <m>m_ia_i</m> and
+            <m>m_i</m> follows from <m>aa_i</m>
+            <!-- The subscripts i in this line and in the display below are faint; the display's
+                 equals signs too. -->
+            <md>
+                <mrow>m_1/a_1a_2h=m_1m_2/a_1a_2h=m_2/a_1a_2h\text{;}</mrow>
+                <mrow>a/a_ih=m_i/a_ih\text{;}</mrow>
+                <mrow>a_i/am_ih=1\text{;}\quad m_i/aa_ih=1\text{.}</mrow>
+            </md>
+            <!-- UNREADABLE: PDF page 201, the second formula of the last line of this display: only
+                 an m, an h and "= 1" can be made out; m_i/aa_ih = 1 is supplied from the sentence
+                 above ("m_i follows from aa_i"). The first formula of that line reads a_i/am_ih,
+                 with a faint subscript after the first a. -->
+            Also, since the witnesses are, in the ordinary sense, <q>independent</q>
+            <!-- page 182 (PDF 202) -->
+            witnesses, <m>a_2/a_1ah=a_2/ah</m> and <m>a_2/a_1\bar{a}h=a_2/\bar{a}h</m>; that is
+            to say, the probability of <m>\mathrm{X}_2</m>'s asserting <m>a</m> is independent of
+            the fact of <m>\mathrm{X}_1</m>'s having asserted <m>a</m>, given we know that
+            <m>a</m> is, in fact, true or false, as the case may be.
+        </p>
+        <p>
+            The probability that, if the witnesses agree, their assertion is true is
+            <md>
+                <mrow>a/a_1a_2h=m_1/a_1a_2h=\frac{m_1a_2/a_1h}{a_2/a_1h}</mrow>
+                <mrow>=\frac{a_2/a_1m_1h\cdot m_1/a_1h}{a_2a/a_1h+a_2\bar{a}/a_1h}=\frac{a_2/a_1ah\cdot x_1}{a_2/a_1ah\cdot x_1+a_2/a_1\bar{a}h\cdot(1-x_2)}\text{.}</mrow>
+            </md>
+            <!-- As printed: "(1 - x_2)" in the last denominator (confirmed at 1200 dpi); since
+                 ā/a_1h = 1 - x_1, "(1 - x_1)" seems meant. -->
+            If this is to be equal to <m>\dfrac{x_1x_2}{x_1x_2+(1-x_1)(1-x_2)}</m>, we must have
+            <md>
+                <mrow>\frac{a_2/a_1ah}{a_2/a_1\bar{a}h}=\frac{x_2}{1-x_2}\text{.}</mrow>
+            </md>
+            Now
+            <md>
+                <mrow>\frac{a_2/a_1ah}{a_2/a_1\bar{a}h} \amp =\frac{a_2/ah}{a_2/\bar{a}h}\quad\text{by the hypothesis of “independence”}</mrow>
+                <mrow>\amp =\frac{aa_2/h}{\bar{a}a_2/h}\cdot\frac{\bar{a}/h}{a/h}=\frac{a/a_2h}{\bar{a}/a_2h}\cdot\frac{\bar{a}/h}{a/h}</mrow>
+                <mrow>\amp =\frac{x_2}{1-x_2}\cdot\frac{\bar{a}/h}{a/h}\text{.}</mrow>
+            </md>
+        </p>
+        <p>
+            This then is the assumption which has tacitly slipped into the conventional
+            formula,<mdash/>that <m>a/h=\bar{a}/h=\frac{1}{2}</m>.
+            It is assumed, that is to say, that any proposition taken at random is as likely as
+            not to be true, so that <em>any</em> answer to a given question is,
+            <foreign xml:lang="la">à priori</foreign>, as likely as not to be correct.
+            Thus the conventional formula ought to be employed only in those cases where the
+            answer which the <q>independent</q> witnesses agree in giving is,
+            <foreign xml:lang="la">à priori</foreign> and apart from their agreement, as likely
+            as not.
+        </p>
+    </section>
+
+    <!-- Original: 18. -->
+    <section xml:id="ch16-art-18">
+        <title/>
+        <p>
+            A somewhat similar confusion has led to the controversy as to whether and in what
+            manner the <foreign xml:lang="la">à priori</foreign> improbability of a statement
+            modifies its credibility in the mouth of a witness whose degree of reliability is
+            known.
+            The fallacy of attaching the same weight to a testimony regardless of the character
+            of what is asserted, is pointed out, of course, by Hume in the <pubtitle>Essay on
+            Miracles</pubtitle>, and his argument, that the great
+            <foreign xml:lang="la">à priori</foreign> improbability of some assertions outweighs
+            the force of testimony otherwise reliable, depends on the avoidance of it.
+            The correct view is also taken by Laplace in his <pubtitle>Essai
+            philosophique</pubtitle> (pp.
+            <!-- page 183 (PDF 203) -->
+            98-102), where he argues that a witness is less to be believed when he asserts an
+            extraordinary fact, declaring the opposite view (taken by Diderot in the article on
+            <q>Certitude</q> in the <pubtitle>Encyclopédie</pubtitle>) to be inconceivable before
+            <q><foreign xml:lang="fr">le simple bon sens</foreign>.</q>
+        </p>
+        <p>
+            The manner in which the resultant probability is affected depends upon the precise
+            meaning we attach to <q>degree of reliability</q> or <q>coefficient of
+            credibility.</q>
+            If a witness's credibility is represented by <m>x</m>, do we mean that, if <m>a</m>
+            is the true answer, the probability of his giving it is <m>x</m>, or do we mean that
+            if he answers <m>a</m> the probability of <m>a</m>'s being true is <m>x</m>?
+            These two things are not equivalent.
+        </p>
+        <p>
+            Let <m>a_1</m> stand for <q><m>a</m> is asserted by the witness</q>; <m>h_1</m> for
+            our evidence bearing on the witness's veracity; and <m>h_2</m> for other evidence
+            bearing on the truth of <m>a</m>.
+            Let <m>a/h_1h_2</m>, <em>i.e.</em> the <foreign xml:lang="la">à priori</foreign>
+            probability of <m>a</m> apart from our knowledge of the fact that the witness has
+            asserted it, be represented by <m>p</m>.
+        </p>
+        <p>
+            Let <m>a/a_1h_1=x_1</m> and <m>a_1/ah_1=x_2</m>; so that
+            <m>x_1=\dfrac{a/h_1}{a_1/h_1}\cdot x_2</m>.
+            In general <m>a/h_1\neq a_1/h_1</m>.
+            <!-- The sign is printed as an equals sign with a vertical stroke through it; written
+                 \neq. -->
+            Do we mean by the witness's credibility <m>x_1</m> or <m>x_2</m>?
+        </p>
+        <p>
+            We require <m>a/a_1h_2h_2</m>.
+            <!-- As printed (faint): "a/a_1h_2h_2", the first subscript of h shaped like a 2; the
+                 display below, a/a_1h_1h_2, seems meant. -->
+        </p>
+        <p>
+            Let <m>a_1/\bar{a}h_1=r</m>, <em>i.e.</em> the probability, apart from our special
+            knowledge concerning <m>a</m>, that, if <m>a</m> is false, the witness will hit on
+            that particular falsehood.
+            <!-- The display below is printed faint; its equals signs, plus signs and dots are
+                 supplied where the pattern requires them. -->
+            <md>
+                <mrow>a/a_1h_1h_2 \amp =\frac{a_1/ah_1h_2\cdot a/h_1h_2}{a_1/h_1h_2}=\frac{x_2p}{a_1a/h_1h_2+a_1\bar{a}/h_1h_2}</mrow>
+                <mrow>\amp =\frac{x_2p}{x_2p+a_1/\bar{a}h_1h_2\cdot(1-p)}=\frac{x_2p}{x_2p+r(1-p)}\text{;}</mrow>
+            </md>
+            for <m>a_1/ah_1h_2=a_1/ah_1</m> and <m>a_1/\bar{a}h_1h_2=a_1/\bar{a}h_1</m>, since,
+            given <em>certain</em> knowledge concerning <m>a</m>, <m>h_2</m> is irrelevant to the
+            probability of <m>a_1</m>.
+        </p>
+    </section>
+
+    <!-- Original: 19. -->
+    <section xml:id="ch16-art-19">
+        <title/>
+        <p>
+            Generally speaking, all problems, in regard to the combination of testimonies or to
+            the combination of evidence derived from testimony with evidence derived from other
+            sources, may be treated as special instances of the general problem of the
+            combination of arguments.
+            Beyond pointing out the above plausible fallacies, there is little to add.
+            Mr. W. E. Johnson, however, has proposed a method of defining credibility, which is
+            sometimes valuable, because it regards the witness's credibility not absolutely, but
+            with reference to a given type of question,
+            <!-- page 184 (PDF 204) -->
+            so that it enables us to measure the force of the witness's testimony under special
+            circumstances.
+            If <m>a</m> represents the fact of A's testimony regarding <m>x</m>, then we may
+            define A's <term>credibility</term> for <m>x</m> as <m>\alpha</m>, where
+            <m>\alpha</m> is given by the equation
+            <md>
+                <mrow>x/ah=x/h+\alpha\sqrt{x/h}\cdot\bar{x}/h\text{;}</mrow>
+            </md>
+            <!-- The radical of the display has no overline; in the same expression in the next
+                 line the overline covers x/h only, and both are written so. A reviewer may judge
+                 whether sqrt{x/h . x̄/h} is meant. -->
+            so that <m>\alpha\sqrt{x/h}\cdot\bar{x}/h</m> measures the amount by which A's
+            assertion of <m>x</m> increases its probability.
+            <!-- The credibility is printed as a letter wider and rounder than the italic a of
+                 "a represents the fact of A's testimony", with no tail, so it is read as alpha
+                 (conventions: a / alpha). -->
+        </p>
+    </section>
+
+    <!-- Original: 20. -->
+    <section xml:id="ch16-art-20">
+        <title/>
+        <p>
+            One of the most ancient problems in probability is concerned with the gradual
+            diminution of the probability of a past event, as the length of the tradition
+            increases by which it is established.
+            Perhaps the most famous solution of it is that propounded by Craig in his
+            <pubtitle>Theologiae Christianae Principia Mathematica</pubtitle>, published in
+            1699.<!-- Original: footnote 1, page 184 --><fn xml:id="ch16-fn-184-1">See Todhunter's <pubtitle>History</pubtitle>, p. 54. It has been suggested that the anonymous essay in the <pubtitle>Phil. Trans.</pubtitle> for 1699 entitled <q>A Calculation of the Credibility of Human Testimony</q> is due to Craig. In this it is argued that, if the credibilities of a set of witnesses are <m>p_1\ldots p_n</m>, then if they are successive the resulting probability is the product <m>p_1p_2\ldots p_n</m>; if they are concurrent, it is: <m>1-(1-p_1)(1-p_2)\ldots(1-p_n)</m>. This last result follows from the supposition that the first witness leaves an amount of doubt represented by <m>1-p_1</m>; of this the second removes the fraction <m>p_2</m>, and so on. See also Lacroix, <pubtitle>Traité élémentaire</pubtitle>, p. 262. The above theory was actually adopted by Bicquilley.<!-- The formula for concurrent witnesses is set apart on the line in the original, and "This last result" begins a new paragraph of the footnote; a footnote holds neither a display nor paragraphs, so both run on here. --></fn>
+            He proves that suspicions of any history vary in the duplicate ratio of the times
+            taken from the beginning of the history in a manner which has been described as a
+            kind of parody of Newton's <pubtitle>Principia</pubtitle>.
+            <q>Craig,</q> says Todhunter, <q>concluded that faith in the Gospel so far as it
+            depended on oral tradition expired about the year 880, and that so far as it
+            depended on written tradition it would expire in the year 3150.
+            Peterson by adopting a different law of diminution concluded that faith would expire
+            in 1789.</q><!-- Original: footnote 2, page 184 --><fn xml:id="ch16-fn-184-2">In the <pubtitle>Budget of Paradoxes</pubtitle> De Morgan quotes Lee, the Cambridge Orientalist, to the effect that Mahometan writers, in reply to the argument that the Koran has not the evidence derived from Christian miracles, contend that, as evidence of Christian miracles is daily weaker, a time must at last arrive when it will fail of affording assurance that they were miracles at all: whence the necessity of another prophet and other miracles.</fn>
+            About the same time Locke raised the matter in chap. xvi. bk. iv. of the
+            <pubtitle>Essay Concerning Human Understanding</pubtitle>: <q>Traditional testimonies
+            the farther removed, the less their proof.<nbsp/>.<nbsp/>.<nbsp/>. No Probability
+            can rise higher than its first original.</q>
+            This is evidently intended to combat the view that the long acceptance by the human
+            race of a reputed fact is an additional argument
+            <!-- page 185 (PDF 205) -->
+            in its favour and that a long tradition increases rather than diminishes the
+            strength of an assertion.
+            <q>This is certain,</q> says Locke, <q>that what in one age was affirmed upon slight
+            grounds, can never after come to be more valid in future ages, by being often
+            repeated.</q>
+            In this connection he calls attention to <q>a rule observed in the law of England,
+            which is, that though the attested copy of a record be good proof, yet the copy of a
+            copy never so well attested, and by never so credible witnesses, will not be admitted
+            as a proof in Judicature.</q>
+            If this is still a good rule of law, it seems to indicate an excessive subservience
+            to the principle of the decay of evidence.
+        </p>
+        <p>
+            But, although Locke affirms sound maxims, he gives no theory that can afford a basis
+            for calculation.
+            Craig, however, was the more typical professor of probability, and in attempting an
+            algebraic formula he was the first of a considerable family.
+            The last grand discussion of the problem took place in the columns of the
+            <pubtitle>Educational Times</pubtitle>.<!-- Original: footnote 1, page 185 --><fn xml:id="ch16-fn-185-1">Reprinted in <pubtitle>Mathematics from the Educational Times</pubtitle>, vol. xxvii.</fn>
+            Macfarlane<!-- Original: footnote 2, page 185 --><fn xml:id="ch16-fn-185-2"><pubtitle>Algebra of Logic</pubtitle>, p. 151. Macfarlane attempts a solution of the general problem without success. Its solution is not difficult, if enough unknowns are introduced, but of very little interest.</fn>
+            mentions that four different solutions have been put forward by mathematicians of the
+            problem: <q>A says that B says that a certain event took place; required the
+            probability that the event did take place, <m>p_1</m> and <m>p_2</m> being A's and
+            B's respective probabilities of speaking the truth.</q>
+            Of these solutions only Cayley's is correct.
+        </p>
+    </section>
 </chapter>
