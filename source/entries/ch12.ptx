@@ -2,7 +2,543 @@
 <!-- Original: XII. The definitions and axioms of inference and probability -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The definitions and axioms of inference and probability</title>
-    <p>
-        Not yet transcribed (printed pages 133-138).
-    </p>
+
+    <!-- page 133 (PDF 153) -->
+    <!-- Original: 1. -->
+    <section xml:id="ch12-art-1">
+        <title/>
+        <p>
+            It is not necessary for the validity of what follows to decide in what manner the
+            set of propositions is determined, which is fundamental to our Universe of
+            Reference, or to make definite assumptions as to what propositions are included in
+            the group which is specified by the <em>data</em>.
+            When we are investigating an empirical problem, it will be natural to include the
+            whole of our logical apparatus, the whole body, that is to say, of formal truths
+            which are known to us, together with that part of our empirical knowledge which is
+            relevant.
+            But in the following formal developments, which are designed to display the logical
+            rules of probability we need only assume that our data always include those logical
+            rules, of which the steps of our proofs are instances, together with the axioms
+            relating to probability which we shall enunciate.
+        </p>
+        <p>
+            The object of this and the chapters immediately following is to show that all the
+            usually assumed conclusions in the fundamental logic of inference and probability
+            follow rigorously from a few axioms, in accordance with the fundamental conceptions
+            expounded in <xref ref="part1" text="custom">Part I.</xref>
+            This body of axioms and theorems corresponds, I think, to what logicians have
+            termed the <em>Laws of Thought</em>, when they have meant by this something narrower
+            than the whole system of formal truth.
+            But it goes beyond what has been usual, in dealing at the same time with the laws of
+            probable, as well as of necessary, inference.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch12-art-2">
+        <title/>
+        <p>
+            This and the following chapters of <xref ref="part2" text="custom">Part II.</xref>
+            are largely independent of many of the more controversial issues raised in the
+            preceding chapters.
+            They do not prejudge the question as
+            <!-- page 134 (PDF 154) -->
+            to whether or not all probabilities are theoretically measurable; and they are not
+            dependent on our theories as to the part played by direct judgment in establishing
+            relations of probability or inference between particular propositions.
+            Their premisses are all <em>hypothetical</em>.
+            <em>Given</em> the existence of certain relations of probability, others are
+            inferred.
+            Of the conclusions of <xref ref="ch3" text="custom">Chapter III.</xref>, of the
+            criteria of equiprobability and of inequality discussed in Chapters
+            <xref ref="ch4" text="custom">IV.</xref> and <xref ref="ch5" text="custom">V.</xref>,
+            and of the criteria of inference discussed in
+            §§ 5, 6<!-- XREF: ch11, §§ 5, 6 --> of
+            <xref ref="ch11" text="custom">Chapter XI.</xref>, they are, I think, wholly
+            independent.
+            They deal with a different part of the subject, not so closely connected with
+            epistemology.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch12-art-3">
+        <title/>
+        <p>
+            In this chapter I confine myself to Definitions and Axioms.
+        </p>
+        <p>
+            Propositions will be denoted by small letters, and relations by capital letters.
+            In accordance with common usage, a disjunctive combination of propositions is
+            represented by the sign of addition, and a conjunctive combination by simple
+            juxtaposition (or, where it is necessary for clearness, by the sign of
+            multiplication): <em>e.g.</em> <sq><m>a</m> or <m>b</m> or <m>c</m></sq> is
+            written <sq><m>a+b+c</m>,</sq> and <sq><m>a</m> and <m>b</m> and <m>c</m></sq>
+            is written <sq><m>abc</m>.</sq>
+            <sq><m>a+b</m></sq> is not so interpreted as to exclude <sq><m>a</m> and
+            <m>b</m>.</sq>
+            The contradictory of <m>a</m> is written <m>\bar{a}</m>.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch12-art-4">
+        <title/>
+        <!-- Each definition is printed as a short paragraph headed by a Roman numeral, with
+             "Def." at the right margin; set as a definition titled with the numeral, and
+             "Def." kept (as a tag on the displays, as the last word of the others). -->
+        <p>
+            <em>Preliminary Definitions</em>:
+        </p>
+        <!-- Original: I. -->
+        <definition xml:id="ch12-def-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    If there exists a relation of probability <m>P</m> between the proposition
+                    <m>a</m> and the premiss <m>h</m>
+                    <md>
+                        <mrow>a/h=P \tag*{Def.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: II. -->
+        <definition xml:id="ch12-def-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    If <m>P</m> is the relation of certainty<!-- Original: footnote 1, page 134; its mark is printed both here and after "impossibility" in III. --><fn xml:id="ch12-fn-134-1">These symbols were first employed by Leibnitz. See p. 155<!-- XREF: ch14, Appendix: On symbolic treatments of probability, page 155 (PDF 175), Leibnitz's use of 0 for impossibility and 1 for certainty --> below.</fn>
+                    <md>
+                        <mrow>P=1 \tag*{Def.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: III. -->
+        <definition xml:id="ch12-def-III">
+            <title>III</title>
+            <statement>
+                <p>
+                    If <m>P</m> is the relation of impossibility<!-- A second footnote mark 1 is printed here; it refers to the same footnote, attached at "certainty" in II. -->
+                    <md>
+                        <mrow>P=0 \tag*{Def.}</mrow>
+                    </md>
+                    <!-- The equals sign is very faint in the scan ("P :0"); read as =. -->
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: IV. -->
+        <definition xml:id="ch12-def-IV">
+            <title>IV</title>
+            <statement>
+                <p>
+                    If <m>P</m> is a relation of probability, but not the relation of certainty
+                    <md>
+                        <mrow>P\lt 1. \tag*{Def.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: V. -->
+        <definition xml:id="ch12-def-V">
+            <title>V</title>
+            <statement>
+                <p>
+                    If <m>P</m> is a relation of probability, but not the relation of
+                    impossibility
+                    <md>
+                        <mrow>P\gt 0. \tag*{Def.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: VI. -->
+        <definition xml:id="ch12-def-VI">
+            <title>VI</title>
+            <statement>
+                <p>
+                    If <m>a/h=0</m>, the conjunction <m>ah</m> is <term>inconsistent</term>.
+                    Def.
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: VII. -->
+        <definition xml:id="ch12-def-VII">
+            <title>VII</title>
+            <statement>
+                <p>
+                    The class of propositions <m>a</m> such that <m>a/h=1</m> is
+                    <term>the group specified by <m>h</m></term> or (for short)
+                    <term>the group <m>h</m></term>.
+                    Def.
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: VIII. -->
+        <definition xml:id="ch12-def-VIII">
+            <title>VIII</title>
+            <statement>
+                <p>
+                    If <m>b/ah=1</m> and <m>a/bh=1</m>, <m>(a\equiv b)/h=1</m>.
+                    Def.
+                    <!-- The three equals signs and the sign between a and b are almost
+                         invisible in the scan; read as = and as the equivalence sign
+                         printed in (ii.) on page 135, as Chapter X prints this definition. -->
+                </p>
+            </statement>
+        </definition>
+        <p>
+            This may be regarded as the definition of <term>Equivalence</term>.
+            Thus we see that equivalence is relative to a premiss <m>h</m>.
+            <m>a</m> is equivalent to <m>b</m>, given <m>h</m>, if <m>b</m> follows from
+            <m>ah</m>, and <m>a</m> from <m>bh</m>.
+        </p>
+    </section>
+
+    <!-- page 135 (PDF 155) -->
+    <!-- Original: 5. -->
+    <section xml:id="ch12-art-5">
+        <title/>
+        <p>
+            <em>Preliminary Axioms</em>:
+        </p>
+        <p>
+            We shall assume that there is included in every premiss with which we are
+            concerned the formal implications which allow us to assert the following axioms:
+        </p>
+        <!-- Original: (i.) -->
+        <axiom xml:id="ch12-ax-i">
+            <title>i</title>
+            <statement>
+                <p>
+                    Provided that <m>a</m> and <m>h</m> are propositions or conjunctions of
+                    propositions or disjunctions of propositions, and that <m>h</m> is not an
+                    inconsistent conjunction, there exists one and only one relation of
+                    probability <m>P</m> between <m>a</m> as conclusion and <m>h</m> as
+                    premiss.
+                    Thus any conclusion <m>a</m> bears to any consistent premiss <m>h</m> one
+                    and only one relation of probability.
+                </p>
+            </statement>
+        </axiom>
+        <!-- Original: (ii.) -->
+        <axiom xml:id="ch12-ax-ii">
+            <title>ii</title>
+            <statement>
+                <p>
+                    If <m>(a\equiv b)/h=1</m>, and <m>x</m> is a proposition,
+                    <m>x/ah=x/bh</m>.
+                </p>
+            </statement>
+        </axiom>
+        <p>
+            This is the <term>Axiom of Equivalence</term>.<fn xml:id="ch12-reading-1">The first line of axiom (iii.) is printed as <m>(a+b\equiv\bar{a}\bar{b})/h=1</m>, which as it stands makes <m>a+b</m> equivalent to <q>neither <m>a</m> nor <m>b</m></q>. The sense requires a further bar, either over the pair, <m>(a+b\equiv\overline{\bar{a}\bar{b}})/h=1</m>, or over <m>a+b</m>, <m>(\overline{a+b}\equiv\bar{a}\bar{b})/h=1</m>. The original appears to omit it, and we keep the line as printed. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/15" visual="the question on GitHub">See the question on GitHub</url></fn>
+        </p>
+        <!-- Original: (iii.) -->
+        <axiom xml:id="ch12-ax-iii">
+            <title>iii</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>(a+b\equiv\bar{a}\bar{b})/h=1</mrow>
+                        <mrow>(aa\equiv a)/h=1</mrow>
+                        <mrow>(\bar{\bar{a}}\equiv a)/h=1</mrow>
+                        <mrow>(ab+\bar{a}b\equiv b)/h=1.</mrow>
+                    </md>
+                    <!-- The page is very faint here. First line: the page shows a bar over
+                         a and a bar over b, and no longer bar over both can be seen (the sense,
+                         a+b equivalent to the contradictory of "not-a and not-b", would want
+                         one); kept as seen. Second line: only "(aa", "a)" and "1" can be
+                         made out; the signs are supplied, as in the lines round it. Third
+                         line: two bars are seen over the a. -->
+                    If <m>a/h=1</m>, <m>ah\equiv h</m>.
+                    <!-- The signs of "If a/h = 1, ah = h" are faint; the second read as the
+                         equivalence sign by its width. -->
+                </p>
+            </statement>
+        </axiom>
+        <p>
+            That is to say, if <m>a</m> is included in the group specified by <m>h</m>,
+            <m>h</m> and <m>ah</m> are equivalent.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch12-art-6">
+        <title/>
+        <p>
+            <em>Addition and Multiplication.</em><mdash/>If we were to assume that
+            probabilities are numbers or ratios, these operations could be given their usual
+            arithmetical signification.
+            In adding or multiplying probabilities we should be simply adding or multiplying
+            numbers.
+            But in the absence of such an assumption, it is necessary to give a meaning by
+            definition to these processes.
+            I shall define the addition and multiplication of relations of probabilities only
+            for certain types of such relations.
+            But it will be shown later that the limitation thus placed on our operations is not
+            of practical importance.
+        </p>
+        <p>
+            We define the <term>sum</term> of the probable relations <m>ab/h</m> and
+            <m>a\bar{b}/h</m> as being the probable relation <m>a/h</m>; and the
+            <term>product</term> of the probable relations <m>a/bh</m> and <m>b/h</m> as being
+            the probable relation <m>ab/h</m>.
+            That is to say:
+        </p>
+        <!-- Original: IX. -->
+        <definition xml:id="ch12-def-IX">
+            <title>IX</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>ab/h+a\bar{b}/h=a/h. \tag*{Def.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: X. -->
+        <definition xml:id="ch12-def-X">
+            <title>X</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>ab/h=a/bh\cdot b/h=b/ah\cdot a/h. \tag*{Def.}</mrow>
+                    </md>
+                    <!-- IX and X are very faint in the scan: the letters and the bar over b
+                         can be made out, the signs + and = hardly at all. Read with the sense
+                         of the sentence before them and with Chapter X, which prints both. The
+                         dot between the factors is set as \cdot. -->
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Before we proceed to the axioms which will make these symbols operative, the
+            definitions may be restated in more familiar language.
+            <xref ref="ch12-def-IX" text="custom">IX.</xref> may be read: <q>The sum of the
+            probabilities of <sq>both <m>a</m> and <m>b</m></sq> and of <sq><m>a</m> but not
+            <m>b</m>,</sq> relative to the same hypothesis, is equal to the probability of
+            <sq><m>a</m></sq> relative to this
+            <!-- page 136 (PDF 156) -->
+            hypothesis.</q>
+            <xref ref="ch12-def-X" text="custom">X.</xref> may be read: <q>The probability of
+            <sq>both <m>a</m> and <m>b</m>,</sq> assuming <m>h</m>, is equal to the product of
+            the probability of <m>b</m>, assuming <m>h</m>, and the probability of <m>a</m>,
+            assuming both <m>b</m> and <m>h</m>.</q>
+            Or in the current terminology<!-- Original: footnote 1, page 136 --><fn xml:id="ch12-fn-136-1"><em>E.g.</em> Bertrand, <pubtitle>Calcul des probabilités</pubtitle>, p. 26.</fn>
+            we should have: <q>The probability that both of two events will occur is equal to
+            the probability of the first multiplied by the probability of the second, assuming
+            the occurrence of the first.</q>
+            It is, in fact, the ordinary rule for the multiplication of the probabilities of
+            events which are not <sq>independent.</sq>
+            It has, however, a much more central position in the development of the theory than
+            has been usually recognised.
+        </p>
+        <p>
+            Subtraction and division are, of course, defined as the inverse operations of
+            addition and multiplication:
+        </p>
+        <!-- Original: XI. -->
+        <definition xml:id="ch12-def-XI">
+            <title>XI</title>
+            <statement>
+                <p>
+                    If <m>PQ=R</m>, <m>P=\dfrac{R}{Q}</m>.
+                    Def.
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: XII. -->
+        <definition xml:id="ch12-def-XII">
+            <title>XII</title>
+            <statement>
+                <p>
+                    If <m>P+Q=R</m>, <m>P=R-Q</m>.
+                    Def.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Thus we have to introduce as definitions what would be axioms if the meaning of
+            addition and multiplication were already defined.
+            In this latter case we should have been able to apply the ordinary processes of
+            addition and multiplication without any further axioms.
+            As it is, we need axioms in order to make these symbols, to which we have given our
+            own meaning, operative.
+            When certain properties are associated, it is often more or less arbitrary which we
+            take as defining properties and which we associate with these by means of axioms.
+            In this case I have found it more convenient, for the purposes of formal
+            development, to reverse the arrangement which would come most natural to
+            commonsense, full of preconceptions as to the meaning of addition and
+            multiplication.
+            I define these processes, for the theory of probability, by reference to a
+            comparatively unfamiliar property, and associate the more familiar properties with
+            this one by means of axioms.
+            These axioms are as follows:
+        </p>
+        <!-- Original: (iv.), with its parts (iv. a), (iv. b), (iv. c) -->
+        <axiom xml:id="ch12-ax-iv">
+            <title>iv</title>
+            <statement>
+                <p>
+                    If <m>P</m>, <m>Q</m>, <m>R</m> are relations of probability such that the
+                    products <m>PQ</m>, <m>PR</m> and the sums <m>P+Q</m>, <m>P+R</m> exist,
+                    then:
+                    <dl>
+                        <li xml:id="ch12-ax-iv-a">
+                            <title>iv. <m>a</m></title>
+                            <p>
+                                If <m>PQ</m> exists, <m>QP</m> exists, and <m>PQ=QP</m>.
+                                If <m>P+Q</m> exists, <m>Q+P</m> exists and <m>P+Q=Q+P</m>.
+                            </p>
+                        </li>
+                        <li xml:id="ch12-ax-iv-b">
+                            <title>iv. <m>b</m></title>
+                            <!-- Printed as two lines, the second set under the first. -->
+                            <p>
+                                <m>PQ\lt P</m> unless <m>Q=1</m> or <m>P=0</m>;
+                                <m>P+Q\gt P</m> unless <m>Q=0</m>.
+                                <m>PQ=P</m> if <m>Q=1</m> or <m>P=0</m>;
+                                <m>P+Q=P</m> if <m>Q=0</m>.
+                            </p>
+                        </li>
+                        <li xml:id="ch12-ax-iv-c">
+                            <title>iv. <m>c</m></title>
+                            <p>
+                                If <m>PQ\lesseqgtr PR</m>, then <m>Q\lesseqgtr R</m> unless
+                                <m>P=0</m>.
+                                If <m>P+Q\lesseqgtr P+R</m>, then <m>Q\lesseqgtr R</m> and
+                                conversely.
+                                <!-- The four relation signs are faint; the one after "P+Q"
+                                     shows less-than over equals over greater-than, and the
+                                     others show parts of the same sign. -->
+                            </p>
+                        </li>
+                    </dl>
+                </p>
+            </statement>
+        </axiom>
+        <!-- page 137 (PDF 157) -->
+        <p>
+            A meaning has not been given, it is important to notice, to the signs of addition
+            and multiplication between probabilities <em>in all cases</em>.
+            According to the definitions we have given, <m>P+Q</m> and <m>PQ</m> have not an
+            interpretation whenever <m>P</m> and <m>Q</m> are relations of probability, but in
+            certain conditions only.
+            Furthermore, if <m>P+Q=R</m> and <m>Q=S+T</m>, it does not follow that
+            <m>P+S+T=R</m>, since no meaning has been assigned to such an expression as
+            <m>P+S+T</m>.
+            The equation must be written <m>P+(S+T)=R</m>, and we cannot infer from the
+            foregoing axioms that <m>(P+S)+T=R</m>.
+            The following axioms allow us to make this and other inferences in cases in which
+            the sum <m>P+S</m> exists, <em>i.e.</em> when <m>P+S=A</m> and <m>A</m> is a
+            relation of probability.
+            <!-- Several signs in this paragraph are faint in the scan (the + of "P+Q and PQ",
+                 the = of "P+S+T=R" and of "(P+S)+T=R"); read by the sense of the sentence. -->
+        </p>
+        <!-- Original: (v.) -->
+        <axiom xml:id="ch12-ax-v">
+            <title>v</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>[\pm P\pm Q]+[\pm R\pm S]=[\pm P\pm R]-[\mp Q\mp S]=[\pm P\pm R]+</mrow>
+                        <mrow>[\pm Q\pm S]=[\pm P\pm Q]-[\mp R\mp S]</mrow>
+                    </md>
+                    <!-- UNREADABLE: PDF page 157, second line of (v.): only the brackets,
+                         the letters Q, S, P, Q, R, S, the = and the - can be made out; the
+                         signs before the letters are lost. Supplied as the first line and the
+                         sense require: [±Q±S], and [∓R∓S] after the minus. -->
+                    in every case in which the probabilities <m>[\pm P\pm Q]</m>,
+                    <m>[\pm R\pm S]</m>, <m>[\pm P\pm R]</m>, etc., exist, <em>i.e.</em>, in
+                    which these sums satisfy the conditions necessary in order that a meaning
+                    may be given to them in the terms of our definition.
+                </p>
+            </statement>
+        </axiom>
+        <!-- Original: (vi.) -->
+        <axiom xml:id="ch12-ax-vi">
+            <title>vi</title>
+            <statement>
+                <p>
+                    <m>P(R\pm S)=PR\pm PS</m>, if the sum <m>R\pm S</m> and the products
+                    <m>PR</m> and <m>PS</m> exist as probabilities.
+                    <!-- The = is not visible in the scan; supplied. -->
+                </p>
+            </statement>
+        </axiom>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch12-art-7">
+        <title/>
+        <p>
+            From these axioms it is possible to derive a number of propositions respecting the
+            addition and multiplication of probabilities.
+            They enable us to prove, for instance, that if <m>P+Q=R+S</m> then
+            <m>P-R=S-Q</m>, provided that the differences <m>P-R</m> and <m>S-Q</m> exist; and
+            that <m>(P+Q)(R+S)=(P+Q)R+(P+Q)S=[PR+QR]+[PS+QS]=[PR+QS]+[QR+PS]</m>, provided
+            that the sums and products in question exist.
+            <!-- These two lines are very faint: the letters, brackets and parentheses can be
+                 read, most of the signs + = - only in part. Read with the library's OCR
+                 ("P + Q - R+8 then P-R=S-Q", "(P + Q)R 4 (P • Q)S = [PR ^ QR ] + [ PS + QS ) =
+                 | PR 4 Q8 ] + | QR + PS |") and the sense; the second factor of
+                 "(P+Q)S" shows a faint dot-like sign, read as +. -->
+            In general any rearrangement which would be legitimate in an equation between
+            arithmetic quantities is also legitimate in an equation between probabilities,
+            provided that our initial equation and the equation which finally results from our
+            symbolic operations can both be expressed in a form which contains only products
+            and sums which have an interpretation as probabilities in accordance with the
+            definitions.
+            If, therefore, this condition is observed, we need not complicate our operations by
+            the insertion of brackets at every stage, and no result can be obtained as a result
+            of leaving them out, if it is of the form prescribed above, which could not be
+            obtained if they had been rigorously inserted throughout.
+            We can only be interested in our final results when they deal with actually
+            existent and intelligible probabilities<mdash/>for our object is,
+            <!-- page 138 (PDF 158) -->
+            always, to compare one probability with another<mdash/>and we are not
+            incommoded, therefore, in our symbolic operations by the circumstance that sums and
+            products do not exist between every pair of probabilities.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch12-art-8">
+        <title/>
+        <p>
+            <em>Independence</em>:
+        </p>
+        <!-- Original: XIII. -->
+        <definition xml:id="ch12-def-XIII">
+            <title>XIII</title>
+            <statement>
+                <p>
+                    If <m>a_1/a_2h=a_1/h</m> and <m>a_2/a_1h=a_2/h</m>, the probabilities
+                    <m>a_1/h</m> and <m>a_2/h</m> are <term>independent</term>.
+                    Def.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Thus the probabilities of two arguments having the same premisses are independent,
+            if the addition to the premisses of the conclusion of either leaves them
+            unaffected.
+        </p>
+        <p>
+            <em>Irrelevance</em>:<!-- Original: footnote 1, page 138 --><fn xml:id="ch12-fn-138-1">This is repeated for convenience of reference from <xref ref="ch4" text="custom">Chapter IV.</xref> § 14<!-- XREF: ch4, § 14 -->. It is only necessary here to take account of <em>irrelevance on the whole</em>, not of the more precise sense.</fn>
+        </p>
+        <!-- Original: XIV. -->
+        <definition xml:id="ch12-def-XIV">
+            <title>XIV</title>
+            <statement>
+                <p>
+                    If <m>a_1/a_2h=a_1/h</m>, <m>a_2</m> is <term>irrelevant on the whole</term>,
+                    or, for short, <term>irrelevant</term> to <m>a_1/h</m>.
+                    Def.
+                </p>
+            </statement>
+        </definition>
+    </section>
 </chapter>
