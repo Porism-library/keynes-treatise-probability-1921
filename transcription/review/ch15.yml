@@ -1,0 +1,24 @@
+entry: ch15
+decisions:
+  - pdf_page: 178
+    where: "§ 1, \"as soon as it hears the names\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the zoom shows a clear \"hears\", which the sense needs (common sense imputes the properties as soon as it hears the names)"
+  - pdf_page: 179
+    where: "§ 4, first paragraph, \"numerically measurable in the sense that ...\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the phrase is not set off on the page and is not introduced here (it was used in Chapter III and earlier in this chapter); the sentence only qualifies it, so no term markup is needed"
+  - pdf_page: 179
+    where: "proof of (50), the line \"then n . P = 1/m = a/f   by (XIX.)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "zoomed at 300 dpi, the zoom tool's limit: the mark after the faint closing bracket has a comma's descending tail, like the comma after \"m terms\" below, and the next line goes on with \"and\"; the comma is kept"
+summary: "All three findings were rejected after zooming: \"hears\" is right, \"numerically measurable\" is not a term being introduced, and the mark after \"(XIX.)\" is a comma. The transcription is unchanged."
