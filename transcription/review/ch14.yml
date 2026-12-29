@@ -1,0 +1,123 @@
+entry: ch14
+decisions:
+  - pdf_page: 164
+    where: "§ 2, proof of (24), first line of the display ('Then ...')"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '(a+b)\bar{a}b/h+(a+b)\bar{a}b/h=(a+b)/h'
+    corrected: '(a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h=(a+b)/h'
+    prints: '$(a+b)\bar{a}b/h+(a+b)\bar{a}b/h$'
+    means: '$(a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h$'
+    reason: 'Writing $\bar{a}b$ for $b$ in IX. puts the contradictory of $\bar{a}b$ in the second term, and the next line, $(a+b)(a+\bar{b})/h$, takes that term as $(a+b)\overline{\bar{a}b}/h$.'
+    note: "zoomed at 300 dpi: both terms print 'āb', with only a speck over the second b and no long bar; IX. with āb for b and the following line both need the long bar. The old 'As printed' comment is taken out. Left as printed: a second reviewer does not read the page so (The full-size photograph shows a long bar over the whole of ā b in the second term, i.e. (a+b)\\overline{\\bar{a}b}/h, the contradictory of āb, as Def. IX needs and as the next line's (a+b)(a+\\bar{b})/h confirms. The print is right; the transcription dropped the outer bar)."
+    reading: 2
+    reader_note: The original prints $(a+b)\bar{a}b/h+(a+b)\bar{a}b/h$, perhaps a misprint for $(a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h$. Writing $\bar{a}b$ for $b$ in IX. puts the contradictory of $\bar{a}b$ in the second term, and the next line, $(a+b)(a+\bar{b})/h$, takes that term as $(a+b)\overline{\bar{a}b}/h$.
+  - pdf_page: 164
+    where: "§ 2, paragraph after (24): 'The argument is valid, since'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the mark after 'valid' shows as a full stop, but this copy loses comma tails often (PDF 176 shows 'Venn's.', 'speak.', 'ellipsis.', 'Laemmel.' where commas are meant); a lower-case 'since' follows. A faint mark that does not change the sense: the comma is kept, and the file's comment already says what the page shows."
+  - pdf_page: 165
+    where: "(24.6), (24.7), (25): limits of the sums"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "zoomed at 300 dpi: only scattered specks show near the top of the Σ, nothing that can be read as a letter; the stroke under it is kept as 1. The range of the sum is fixed by p_1 ... p_n on the left either way, so supplying an upper limit would add something the page does not show."
+  - pdf_page: 166
+    where: "proof of (29.1), first line: 'As in (20)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The full-size photograph (zooms q1-asin20b, q1-20tight) shows '(20)': the second figure is a closed, symmetric oval, the same shape as the 0 in '=0' on the same line, and unlike the 9 in '(29.1)' just above (q1-ex291) and '(29.2)' below (q1-asin20), which has a small upper loop and a tail curving down to the left. So '(20)' is what is printed, beyond doubt. What is left is not a reading of the page but whether the author meant (29). That judgment rests on the mathematics alone, not on anything printed. Ch. XIII's (20) is (a+ā)/h=1, which has nothing to do with this step; the step parallels the proof of (29) just above, so '(29)' is probably meant. But (29)'s proof gives ā(h1+h2)/h1=0, not this line exactly, so the correction isn't certain enough to make. A person should decide whether to correct the reference to (29). The text and its xref keep the printed (20)."
+    reading: 1
+    reader_note: 'The proof of (29.1) begins "As in (20)", as printed. Proposition (20) of Chapter XIII, $(a+\bar{a})/h=1$, does not bear on this step, which follows the pattern of the proof of (29) above; "(29)" was probably meant.'
+  - pdf_page: 169
+    where: "§ 6, last paragraph: 'we deduce the effect; the indirect'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "zoomed: the mark after 'effect' has a dot over a tailed lower mark, a semicolon (the OCR's colon is wrong). Matches the parallel 'the direct in which ...; the indirect ... in which'."
+  - pdf_page: 169
+    where: "§ 7, first paragraph: 'given a/h_1 and a/h_2 we considered the relation of a_1a_2/h'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '<em>conclusions</em>: given <m>a/h_1</m> and <m>a/h_2</m>'
+    corrected: '<em>conclusions</em>: given <m>a_1/h</m> and <m>a_2/h</m>'
+    prints: '$a/h_1$ and $a/h_2$'
+    means: '$a_1/h$ and $a_2/h$'
+    reason: 'The Multiplication Theorems combine conclusions $a_1/h$ and $a_2/h$ into $a_1a_2/h$; $a/h_1$ and $a/h_2$ are the premisses that the next sentence contrasts with them.'
+    note: "zoomed at 300 dpi: the page clearly prints a/h₁ and a/h₂ (subscripts on h). Only a₁/h, a₂/h fit 'combination of conclusions' and a₁a₂/h; the next sentence's a/h₁, a/h₂ (for premisses) shows the contrast meant. The old 'Kept as it appears' comment is taken out."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 172
+    where: "§ 8, 'tacitly assumed that {a^{xh}b^{xh}c...}, {a^{x'h}b^{x'h}c...} ... are all unity'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the mark after the first brace shows as a full stop, but the same list two sentences earlier has a comma, and this copy often loses comma tails (see PDF 176). A faint mark that does not change the sense: the comma is kept, and the existing comment says what the page shows."
+  - pdf_page: 174
+    where: "proof of (49), last display, second fraction in the first product"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\frac{x/bx}{x/h}'
+    corrected: '\frac{x/bh}{x/h}'
+    prints: '$x/bx$'
+    means: '$x/bh$'
+    reason: 'The factor comes from $\frac{bx/h}{x/h}=b/h\cdot\frac{x/bh}{x/h}$ in the line before, as the first factor comes from $\frac{ax/h}{x/h}$, and the matching factor of the second product is $\bar{x}/bh$.'
+    note: "plainly 'x/bx' on the page; x/bh is required both by the step from bx/h and by the parallel x̄/bh. The old 'As printed' comment is taken out."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 175
+    where: "proof of (49.1), end of the display ('+ ... + ...')"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "zoomed at 300 dpi: the line ends in a raised dot over a baseline dot, not a comma; set as a colon, since no semicolon tail is visible (it may be worn away). The file's comment says so."
+  - pdf_page: 176
+    where: "Appendix, 'Untersuchungen über die Ermittlung'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "zoomed: the faint italic shows something like 'r' before 'gen', but the whole line is worn ('über die Ermittlung' has lost strokes too), and losing the right stem of an n explains the shape. The sensible reading 'Untersuchungen' is kept, with the file's existing comment."
+  - pdf_page: 176
+    where: "Appendix, footnote 2 on page 156 (Czuber): 'pp. 43-48'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the book's entries keep printed page ranges with a hyphen (e.g. the bibliography's 'pp. 93-109'), and the page prints a short hyphen here."
+  - pdf_page: 177
+    where: "Appendix, Czuber paragraph: '(F denoting the non-occurrence of F)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "zoomed at 300 dpi: no bar over the first F, while the bar on the subscript F̄ in the line above is visible. The transcription had set \\bar{F} without a note; it now gives the page's F, and the slip is put forward as correction 4 below."
+  - pdf_page: 177
+    where: "Appendix, Czuber paragraph: '(F denoting the non-occurrence of F)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '(<m>F</m>'
+    corrected: '(<m>\bar{F}</m>'
+    prints: '"$F$ denoting the non-occurrence of $F$"'
+    means: '"$\bar{F}$ denoting the non-occurrence of $F$"'
+    reason: 'The parenthesis explains the symbol $\bar{F}$ in $W_{\bar{F}}(E)$ just before it.'
+    note: "the page prints F with no bar, which makes the parenthesis say nothing; only F̄ fits, the symbol used in W_F̄(E) just before. Left as printed: a second reviewer does not read the page so (Zoomed in, the photograph shows a bar over this F, as in the subscript of W_{\\bar F}(E) just above, so the page reads F̄ correctly. The transcription dropped the bar; it should be <m>\\bar{F}</m>)."
+    reading: 3
+    reader_note: The original prints "$F$ denoting the non-occurrence of $F$", perhaps a misprint for "$\bar{F}$ denoting the non-occurrence of $F$". The parenthesis explains the symbol $\bar{F}$ in $W_{\bar{F}}(E)$ just before it.
+summary: "I checked all 12 findings on the page images. Four are slips of the original, each marked for correction with a CORRECTED comment: the doubled term in the proof of (24), a/h₁ and a/h₂ for a₁/h and a₂/h in art. 7, x/bx in (49), and F for F̄ in the Appendix. I fixed two punctuation marks (PDF 169, 175) and the bar the transcription had added over F without a note. Five findings are rejected (worn comma tails, the faint sum limits, the worn 'Untersuchungen', the hyphen in the page range). One question remains: 'As in (20)' in the proof of (29.1) probably means (29); it has a reader note."

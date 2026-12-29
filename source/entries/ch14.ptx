@@ -2,7 +2,1530 @@
 <!-- Original: XIV. The fundamental theorems of probable inference -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The fundamental theorems of probable inference</title>
-    <p>
-        Not yet transcribed (printed pages 144-157).
-    </p>
+    <!-- The propositions continue the numbering of Chapter XIII and are set, as there, as
+         theorem blocks titled with the printed label; the derivations after them are displays
+         whose left-margin words stand in the first column and whose justifications ("by X.")
+         stand in the last. Much of the mathematics is printed very faint in the scan: worst on
+         PDF 165, 171 and 173, and the top of PDF 169. Where a sign or a letter is not visible
+         it is supplied from the visible pattern, the parallel lines and the library's OCR, and
+         a comment says so; the longest reconstructions are marked UNREADABLE. -->
+
+    <!-- page 144 (PDF 164) -->
+    <!-- Original: 1. -->
+    <section xml:id="ch14-art-1">
+        <title/>
+        <p>
+            I shall give proofs in this chapter of most of the fundamental theorems of
+            Probability, with very little comment.
+            The bearing of some of them will be discussed more fully in
+            <xref ref="ch16" text="custom">Chapter XVI.</xref>
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch14-art-2">
+        <title/>
+        <p>
+            <em>The Addition Theorems</em>:
+        </p>
+
+        <!-- Original: (24) -->
+        <theorem xml:id="ch14-thm-24">
+            <title>24</title>
+            <statement>
+                <p>
+                    <m>(a+b)/h=a/h+b/h-ab/h</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            In <xref ref="ch12-def-IX" text="custom">IX.</xref> write <m>(a+b)</m> for
+            <m>a</m>, and <m>\bar{a}b</m> for <m>b</m>.<fn xml:id="ch14-reading-1">The original prints <m>(a+b)\bar{a}b/h+(a+b)\bar{a}b/h</m>, perhaps a misprint for <m>(a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h</m>. Writing <m>\bar{a}b</m> for <m>b</m> in IX. puts the contradictory of <m>\bar{a}b</m> in the second term, and the next line, <m>(a+b)(a+\bar{b})/h</m>, takes that term as <m>(a+b)\overline{\bar{a}b}/h</m>. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/23" visual="the question on GitHub">See the question on GitHub</url></fn>
+            <md>
+                <mrow>\text{Then} \amp (a+b)\bar{a}b/h+(a+b)\bar{a}b/h=(a+b)/h\text{,}</mrow>
+                <mrow>\text{whence} \amp \bar{a}b/h+(a+b)(a+\bar{b})/h=(a+b)/h \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{,}</mrow>
+                <mrow>\amp \bar{a}/bh\cdot b/h+a/h=(a+b)/h \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{ and }<xref ref="ch12-def-IX" text="custom">IX.</xref></mrow>
+            </md>
+            That is to say,
+            <md>
+                <mrow>(a+b)/h \amp =a/h+(1-a/bh)\cdot b/h\text{,}</mrow>
+                <mrow>\amp =a/h+b/h-ab/h\text{.}</mrow>
+            </md>
+        </p>
+        <p>
+            In accordance with the principles of <xref ref="ch12" text="custom">Chapter
+            XII.</xref> <xref ref="ch12-art-6" text="custom">§ 6</xref>, this should be
+            written, strictly, in the form <m>a/h+(b/h-ab/h)</m>, or in the form
+            <m>b/h+(a/h-ab/h)</m>.
+            The argument is valid, since the probability <m>(b/h-ab/h)</m> is equal to
+            <m>\bar{a}b/h</m>, as appears from the preceding proof, and, therefore, exists.
+            This important theorem gives the probability of <sq><m>a</m> or <m>b</m></sq>
+            relative to a given hypothesis in terms of the probabilities of
+            <sq><m>a</m>,</sq> <sq><m>b</m>,</sq> and <sq><m>a</m> and <m>b</m></sq> relative
+            to the same hypothesis.
+            <!-- "valid, since": the mark after "valid" looks like a full stop, its tail
+                 perhaps worn; read as a comma, as the lower-case word after it requires. -->
+        </p>
+
+        <!-- Original: (24.1) -->
+        <theorem xml:id="ch14-thm-24-1">
+            <title>24.1</title>
+            <statement>
+                <p>
+                    If <m>ab/h=0</m>, <em>i.e.</em> if <m>a</m> and <m>b</m> are exclusive
+                    alternatives relative to the hypothesis, then
+                    <md>
+                        <mrow>(a+b)/h=a/h+b/h\text{.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This is the ordinary rule for the addition of the probabilities of exclusive
+            alternatives.
+        </p>
+
+        <!-- Original: (24.2) -->
+        <theorem xml:id="ch14-thm-24-2">
+            <title>24.2</title>
+            <statement>
+                <p>
+                    <m>ab/h+\bar{a}b/h=b/h</m>,
+                    <!-- The = is not visible; supplied. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{since} \amp ab+\bar{a}b\equiv b \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{,}</mrow>
+                <mrow>\text{and} \amp a\bar{a}b/h=0 \amp\amp \text{by }<xref ref="ch13-thm-19" text="custom">(19)</xref>\text{ and }<xref ref="ch13-thm-8" text="custom">(8)</xref>\text{.}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: (24.3) -->
+        <theorem xml:id="ch14-thm-24-3">
+            <title>24.3</title>
+            <statement>
+                <p>
+                    <m>(a+b)/h=a/h+b\bar{a}/h</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows from <xref ref="ch14-thm-24" text="custom">(24)</xref> and
+            <xref ref="ch14-thm-24-2" text="custom">(24.2)</xref>.
+        </p>
+
+        <!-- page 145 (PDF 165) -->
+        <!-- PDF 165 is printed so faint that most of its mathematics shows only as broken
+             strokes. The words can be read; the formulas below are read from fragments with
+             the library's OCR, and what is supplied is said in a comment at each. -->
+        <!-- Original: (24.4) -->
+        <theorem xml:id="ch14-thm-24-4">
+            <title>24.4</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>(a+b+c)/h \amp =(a+b)/h+c/h-(ac+bc)/h</mrow>
+                        <mrow>\amp =a/h+b/h+c/h-ab/h-bc/h-ca/h+abc/h\text{.}</mrow>
+                    </md>
+                    <!-- Very faint: the letters, the brackets and "- ca/h" and "abc/h." are
+                         seen; the other signs are supplied, with the library's OCR
+                         ("(a+b+c.)//i = (a + l)j I, + ,•/// - (<ic + /*•)///."). -->
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (24.5) -->
+        <theorem xml:id="ch14-thm-24-5">
+            <title>24.5</title>
+            <statement>
+                <p>
+                    And in general
+                    <md>
+                        <mrow>(p_1+p_2+\dots+p_n)/h \amp =\sum p_r/h-\sum p_rp_s/h+\sum p_rp_sp_t/h\dots</mrow>
+                        <mrow>\amp \qquad +(-1)^{n-1}p_1p_2\dots p_n/h\text{.}</mrow>
+                    </md>
+                    <!-- UNREADABLE: PDF page 165, (24.5): the brackets, the three sigmas, the
+                         minus after the first sum, "(-1)", "p1 p2 ... p" and "h." are seen;
+                         the subscripts under the sums (r, s, t), the sign before the third
+                         sum and the exponent of (-1) are not visible and are supplied. -->
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (24.6) -->
+        <theorem xml:id="ch14-thm-24-6">
+            <title>24.6</title>
+            <statement>
+                <p>
+                    If <m>p_sp_t/h=0</m> for all pairs of values of <m>s</m> and <m>t</m>, it
+                    follows by repeated application of <xref ref="ch12-def-X" text="custom">X.</xref>
+                    that
+                    <md>
+                        <mrow>(p_1+p_2+\dots+p_n)/h=\sum_1 p_r/h\text{.}</mrow>
+                    </md>
+                    <!-- Faint: the = of "p_s p_t/h = 0" and of the display are supplied; the
+                         subscript of p under the sum is not visible (supplied r). Under the
+                         sigma a short upright stroke is seen, read as 1; no upper limit is
+                         visible. -->
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (24.7) -->
+        <theorem xml:id="ch14-thm-24-7">
+            <title>24.7</title>
+            <statement>
+                <p>
+                    If <m>p_1p_2/h=0</m>, etc., and <m>(p_1+p_2+\dots+p_n)/h=1</m>,
+                    <em>i.e.</em> if <m>p_1p_2\dots p_n</m> form, relatively to <m>h</m>, a set
+                    of exclusive and exhaustive alternatives, then
+                    <md>
+                        <mrow>\sum_1 p_r/h=1\text{.}</mrow>
+                    </md>
+                    <!-- Very faint: "If", "0, etc., and", "1, i.e." and the letters of the
+                         words can be read; the formulas are read from fragments, their signs
+                         and subscripts supplied. Under the sigma the same stroke as in (24.6)
+                         (read 1). -->
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (25) -->
+        <theorem xml:id="ch14-thm-25">
+            <title>25</title>
+            <statement>
+                <p>
+                    If <m>p_1p_2\dots p_n</m> form, relative to <m>h</m>, a set of exclusive and
+                    exhaustive alternatives,
+                    <md>
+                        <mrow>a/h=\sum_1 p_ra/h\text{.}</mrow>
+                    </md>
+                    <!-- Faint: the last subscript "n" of the statement and the display's
+                         signs and subscripts are supplied; the display is read with the last
+                         line of the proof. Under the sigma the stroke read 1. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Since <m>(p_1+p_2+\dots+p_n)/h=1</m> by hypothesis,
+            <m>\therefore</m> <m>(p_1+p_2+\dots+p_n)/ah=1</m> by
+            <xref ref="ch13-thm-9" text="custom">(9)</xref> if <m>ah</m> is not inconsistent;
+            and since <m>p_rp_s/h=0</m> by hypothesis,
+            <m>\therefore</m> <m>p_rp_s/ah=0</m> by
+            <xref ref="ch13-thm-9" text="custom">(9)</xref>, if <m>ah</m> is not inconsistent.
+            <!-- Faint: the formulas of these four lines are read from fragments; the signs
+                 and subscripts are supplied. The second reference reads like "(9)", as in
+                 the line above; the step (a zero probability stays zero) is theorem (8),
+                 so "(8)" may be what is printed, its lower loop lost. -->
+            <md>
+                <mrow>\text{Hence} \amp \sum p_r/ah=(p_1+p_2+\dots+p_n)/ah \amp\amp \text{by }<xref ref="ch14-thm-24-6" text="custom">(24.6)</xref></mrow>
+                <mrow>\amp =1\text{.}</mrow>
+                <mrow>\text{Also} \amp p_ra/h=p_r/ah\cdot a/h\text{.}</mrow>
+                <mrow>\text{Summing} \amp \sum p_ra/h=a/h\cdot\sum p_r/ah\text{.}</mrow>
+                <mrow>\amp \therefore a/h=\sum p_ra/h\text{, if } ah \text{ is not inconsistent.}</mrow>
+            </md>
+            <!-- Faint: the letters are read from fragments; signs and subscripts supplied.
+                 No limits are visible on these sums. -->
+        </p>
+        <p>
+            If <m>ah</m> is inconsistent, <em>i.e.</em> if <m>a/h=0</m> (for <m>h</m> is by
+            hypothesis consistent), the result follows at once by
+            <xref ref="ch13-thm-8" text="custom">(8)</xref>.
+        </p>
+
+        <!-- Original: (25.1) -->
+        <theorem xml:id="ch14-thm-25-1">
+            <title>25.1</title>
+            <statement>
+                <p>
+                    If <m>p_ra/h=X_r</m>, the above may be written
+                    <md>
+                        <mrow>p_r/ah=\frac{X_r}{\sum X_r}\text{.}</mrow>
+                    </md>
+                    <!-- Faint: "If p a/h", "X", "p /ah", "X" over "ΣX" are seen; the
+                         subscripts and the = signs are supplied. A faint mark under the
+                         sigma may be a lower limit. -->
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 146 (PDF 166) -->
+        <!-- Original: (26) -->
+        <theorem xml:id="ch14-thm-26">
+            <title>26</title>
+            <statement>
+                <p>
+                    <m>a/h=(a+\bar{h})/h</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp (a+\bar{h})/h=a/h+\bar{h}/h-a\bar{h}/h \amp\amp \text{by }<xref ref="ch14-thm-24" text="custom">(24)</xref>\text{,}</mrow>
+                <mrow>\amp =a/h \amp\amp \text{by }<xref ref="ch13-thm-13-1" text="custom">(13.1)</xref>\text{ and }<xref ref="ch13-thm-8" text="custom">(8)</xref>\text{.}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: (26.1) -->
+        <theorem xml:id="ch14-thm-26-1">
+            <title>26.1</title>
+            <statement>
+                <p>
+                    This may be written
+                    <md>
+                        <mrow>a/h=(h\supset a)/h\text{.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (27) -->
+        <theorem xml:id="ch14-thm-27">
+            <title>27</title>
+            <statement>
+                <p>
+                    If <m>(a+b)/h=0</m>, <m>a/h=0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp a/h+[b/h-ab/h]=0\text{, by }<xref ref="ch14-thm-24" text="custom">(24)</xref>\text{ and hypothesis}</mrow>
+                <mrow>\amp \therefore a/h=0 \amp\amp \text{by }<xref ref="ch12-ax-v" text="custom">(v.)</xref>\text{.}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: (27.1) -->
+        <theorem xml:id="ch14-thm-27-1">
+            <title>27.1</title>
+            <statement>
+                <p>
+                    If <m>a/h=0</m> and <m>b/h=0</m>, <m>(a+b)/h=0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows from <xref ref="ch14-thm-24" text="custom">(24)</xref>.
+        </p>
+
+        <!-- Original: (28) -->
+        <theorem xml:id="ch14-thm-28">
+            <title>28</title>
+            <statement>
+                <p>
+                    If <m>a/h=1</m>, <m>(a+\bar{b})/h=1</m>,
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp (a+\bar{b})/h=a/h+\bar{b}\bar{a}/h \amp\amp \text{by }<xref ref="ch14-thm-24-3" text="custom">(24.3)</xref>\text{,}</mrow>
+            </md>
+            whence <m>(a+\bar{b})/h=a/h=1</m> by <xref ref="ch13-thm-1-1" text="custom">(1.1)</xref>
+            and <xref ref="ch13-thm-8" text="custom">(8)</xref>, together with the hypothesis.
+            That is to say, a certain proposition is implied by every proposition.
+        </p>
+
+        <!-- Original: (28.1) -->
+        <theorem xml:id="ch14-thm-28-1">
+            <title>28.1</title>
+            <statement>
+                <p>
+                    If <m>a/h=0</m>, <m>(\bar{a}+b)/h=1</m>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            by substituting <m>\bar{a}</m> for <m>a</m> and <m>b</m> for <m>\bar{b}</m> in
+            <xref ref="ch14-thm-28" text="custom">(28)</xref>.
+            That is to say, a certainly false proposition implies every proposition.
+        </p>
+
+        <!-- Original: (29) -->
+        <theorem xml:id="ch14-thm-29">
+            <title>29</title>
+            <statement>
+                <p>
+                    If <m>a/(h_1+h_2)=1</m>, <m>a/h_1=1</m>,
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp \bar{a}/(h_1+h_2)=0\text{,}</mrow>
+                <mrow>\text{and} \amp \therefore \bar{a}(h_1+h_2)/h_1=0 \amp\amp \text{by }<xref ref="ch13-thm-15" text="custom">(15)</xref>\text{.}</mrow>
+                <mrow>\text{Hence} \amp \bar{a}h_1/h_1=0 \amp\amp \text{by }<xref ref="ch14-thm-27" text="custom">(27)</xref>\text{,}</mrow>
+            </md>
+            whence the result.
+        </p>
+
+        <!-- Original: (29.1) -->
+        <theorem xml:id="ch14-thm-29-1">
+            <title>29.1</title>
+            <statement>
+                <p>
+                    If <m>a/h_1=1</m> and <m>a/h_2=1</m>, <m>a/(h_1+h_2)=1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{As in }<xref ref="ch13-thm-20" text="custom">(20)</xref> \amp \bar{a}h_1/(h_1+h_2)=0 \text{ and } \bar{a}h_2/(h_1+h_2)=0\text{.}</mrow>
+                <mrow>\text{Hence} \amp \bar{a}(h_1+h_2)/(h_1+h_2)=0 \amp\amp \text{by }<xref ref="ch14-thm-27-1" text="custom">(27.1)</xref>\text{,}</mrow>
+            </md>
+            <!-- As printed: "As in (20)", clearly; the step repeats the first two lines of
+                 the proof of (29), so "As in (29)" would be expected. The xref follows the
+                 printed number. -->
+            whence the result.<fn xml:id="ch14-reading-2">The proof of (29.1) begins <q>As in (20)</q>, as printed. Proposition (20) of Chapter XIII, <m>(a+\bar{a})/h=1</m>, does not bear on this step, which follows the pattern of the proof of (29) above; <q>(29)</q> was probably meant. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/23" visual="the question on GitHub">See the question on GitHub</url></fn>
+        </p>
+
+        <!-- Original: (29.2) -->
+        <theorem xml:id="ch14-thm-29-2">
+            <title>29.2</title>
+            <statement>
+                <p>
+                    If <m>a/(h_1+h_2)=0</m>, <m>a/h_1=0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows from <xref ref="ch14-thm-29" text="custom">(29)</xref>.
+        </p>
+
+        <!-- Original: (29.3) -->
+        <theorem xml:id="ch14-thm-29-3">
+            <title>29.3</title>
+            <statement>
+                <p>
+                    If <m>a/h_1=0</m> and <m>a/h_2=0</m>, <m>a/(h_1+h_2)=0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows from <xref ref="ch14-thm-29-1" text="custom">(29.1)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch14-art-3">
+        <title/>
+        <p>
+            <em>Irrelevance and Independence</em>:
+        </p>
+
+        <!-- Original: (30) -->
+        <theorem xml:id="ch14-thm-30">
+            <title>30</title>
+            <statement>
+                <p>
+                    If <m>a/h_1h_2=a/h_1</m>, then <m>a/h_1\bar{h}_2=a/h_1</m>, if
+                    <m>h_1\bar{h}_2</m> is not inconsistent.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>a/h_1 \amp =ah_2/h_1+a\bar{h}_2/h_1 \amp\amp \text{by }<xref ref="ch14-thm-24-2" text="custom">(24.2)</xref>\text{.}</mrow>
+                <mrow>\amp =a/h_1h_2\cdot h_2/h_1+a/h_1\bar{h}_2\cdot\bar{h}_2/h_1\text{,}</mrow>
+                <mrow>\amp =a/h_1\cdot h_2/h_1+a/h_1\bar{h}_2\cdot\bar{h}_2/h_1\text{,}</mrow>
+                <mrow>\amp \therefore a/h_1\cdot\bar{h}_2/h_1=a/h_1\bar{h}_2\cdot\bar{h}_2/h_1\text{,}</mrow>
+            </md>
+            <!-- Faint: the + of the third line and the = of the fourth are supplied. -->
+            whence <m>a/h_1=a/h_1\bar{h}_2</m>, unless <m>\bar{h}_2/h_1=0</m>, <em>i.e.</em>
+            if <m>h_1\bar{h}_2</m> is not inconsistent.
+        </p>
+        <!-- page 147 (PDF 167) -->
+        <p>
+            Thus, if a proposition is irrelevant to an argument, then the contradictory of the
+            proposition is also irrelevant.
+        </p>
+
+        <!-- Original: (31) -->
+        <theorem xml:id="ch14-thm-31">
+            <title>31</title>
+            <statement>
+                <p>
+                    If <m>a_2/a_1h=a_2/h</m> and <m>a_2h</m> is not inconsistent,
+                    <m>a_1/a_2h=a_1/h</m>.
+                    <!-- Faint: the two = signs supplied. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows by <xref ref="ch12-ax-iv-c" text="custom">(iv. <m>c</m>)</xref>, since
+            <m>a_2/a_1h\cdot a_1/h=a_1/a_2h\cdot a_2/h</m> by
+            <xref ref="ch12-def-X" text="custom">X.</xref>
+            If, that is to say, <m>a_1</m> is irrelevant to the argument <m>a_2/h</m> (see
+            <xref ref="ch12-def-XIV" text="custom">XIV.</xref>), and <m>a_2</m> is not
+            inconsistent with <m>h</m>: then <m>a_2</m> is irrelevant to the argument
+            <m>a_1/h</m>; and <m>a_1/h</m> and <m>a_2/h</m> are independent (see
+            <xref ref="ch12-def-XIII" text="custom">XIII.</xref>).
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch14-art-4">
+        <title/>
+        <p>
+            <em>Theorems of Relevance</em>:
+        </p>
+
+        <!-- Original: (32) -->
+        <theorem xml:id="ch14-thm-32">
+            <title>32</title>
+            <statement>
+                <p>
+                    If <m>a/hh_1\gt a/h</m>, <m>h_1/ah\gt h_1/h</m>.
+                    <!-- Faint: both signs show only as dots; supplied as >, as in the last
+                         line of the proof (printed clearly) and the library's OCR. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <m>ah</m> is consistent since, otherwise, <m>a/hh_1=a/h=0</m>.
+            <md>
+                <mrow>\text{Therefore} \amp a/h\cdot h_1/ah=a/hh_1\cdot h_1/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref>\text{,}</mrow>
+                <mrow>\amp \gt a/h\cdot h_1/h \amp\amp \text{by hypothesis:}</mrow>
+                <mrow>\text{so that} \amp h_1/ah\gt h_1/h\text{.}</mrow>
+            </md>
+            <!-- Faint: the = signs of "a/hh1 = a/h = 0" and of the first line, and the > of
+                 the second, are supplied. -->
+        </p>
+        <p>
+            Thus if <m>h_1</m> is favourably relevant to the argument <m>a/h</m>, <m>a</m> is
+            favourably relevant to the argument <m>h_1/h</m>.
+        </p>
+        <p>
+            This constitutes a formal demonstration of the generally accepted principle that
+            if a hypothesis helps to explain a phenomenon, the fact of the phenomenon supports
+            the reality of the hypothesis.
+        </p>
+        <p>
+            In the following theorems <m>p</m> will be said to be
+            <term>more favourable</term> to <m>a/h</m>, than <m>q</m> is to <m>b/h</m>, if
+            <m>\dfrac{a/ph}{a/h}\gt\dfrac{b/qh}{b/h}</m>, <em>i.e.</em> if, in the language
+            of <xref ref="ch14-art-8" text="custom">§ 8</xref> below, the coefficient of
+            influence of <m>p</m> on <m>a/h</m> is greater than the coefficient of influence
+            of <m>q</m> on <m>b/h</m>.
+        </p>
+
+        <!-- Original: (33) -->
+        <theorem xml:id="ch14-thm-33">
+            <title>33</title>
+            <statement>
+                <p>
+                    If <m>x</m> is favourable to <m>a/h</m>, and <m>h_1</m> is not less
+                    favourable to <m>a/hx</m> than <m>x</m> is to <m>a/hh_1</m>, then
+                    <m>h_1</m> is favourable to <m>a/h</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For
+            <m>a/hh_1=a/h\cdot\dfrac{a/hx}{a/h}\cdot\dfrac{a/hh_1x}{a/hx}\cdot\dfrac{a/hh_1}{a/hh_1x}</m>;
+            and by hypothesis the second term on the right is greater than unity and the
+            product of the third and fourth terms is greater than or equal to unity.
+        </p>
+
+        <!-- Original: (33.1) -->
+        <theorem xml:id="ch14-thm-33-1">
+            <title>33.1</title>
+            <statement>
+                <p>
+                    <foreign xml:lang="la">A fortiori</foreign>, if <m>x</m> is favourable to
+                    <m>a/h</m> and not favourable to <m>a/hh_1</m>, and if <m>h_1</m> is not
+                    unfavourable to <m>a/hx</m>, then <m>h_1</m> is favourable to <m>a/h</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (34) -->
+        <theorem xml:id="ch14-thm-34">
+            <title>34</title>
+            <statement>
+                <p>
+                    If <m>x</m> is favourable to <m>a/h</m>, and <m>h_1</m> is not less
+                    favourable to <m>x/ha</m> than <m>x</m> is to <m>h_1/ha</m>, then
+                    <m>h_1</m> is favourable to <m>a/h</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows by the same reasoning as
+            <xref ref="ch14-thm-33" text="custom">(33)</xref>, since by an application of the
+            Multiplication Theorem
+            <!-- page 148 (PDF 168) -->
+            <md>
+                <mrow>\frac{a/hh_1x}{a/hx}\cdot\frac{a/hh_1}{a/hh_1x}=\frac{x/hh_1a}{x/ha}\cdot\frac{h_1/ha}{h_1/hax}\text{.}</mrow>
+            </md>
+            <!-- Faint: the = is barely visible. -->
+        </p>
+
+        <!-- Original: (35) -->
+        <theorem xml:id="ch14-thm-35">
+            <title>35</title>
+            <statement>
+                <p>
+                    If <m>x</m> is favourable to <m>a/h</m>, but not more favourable to it than
+                    <m>h_1x</m> is, and not less favourable to it than to <m>a/hh_1</m>, then
+                    <m>h_1</m> is favourable to <m>a/h</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp a/hh_1=a/h\cdot\left\{\frac{a/h}{a/hx}\cdot\frac{a/hh_1x}{a/h}\right\}\cdot\left\{\frac{a/hx}{a/h}\cdot\frac{a/hh_1}{a/hh_1x}\right\}\text{.}</mrow>
+            </md>
+            <!-- The brackets are faint; read as braces (the closing ones are clear). -->
+        </p>
+        <p>
+            This result is a little more substantial than the two preceding.
+            By judging the influence of <m>x</m> and <m>h_1x</m> on the arguments <m>a/h</m>
+            and <m>a/hh_1</m>, we can infer the influence of <m>h_1</m> by itself on the
+            argument <m>a/h</m>.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch14-art-5">
+        <title/>
+        <p>
+            <em>The Multiplication Theorems</em>:
+        </p>
+
+        <!-- Original: (36) -->
+        <theorem xml:id="ch14-thm-36">
+            <title>36</title>
+            <statement>
+                <p>
+                    If <m>a_1/h</m> and <m>a_2/h</m> are independent,
+                    <m>a_1a_2/h=a_1/h\cdot a_2/h</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp a_1a_2/h=a_1/a_2h\cdot a_2/h=a_2/a_1h\cdot a_1/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref>\text{,}</mrow>
+            </md>
+            and since <m>a_1/h</m> and <m>a_2/h</m> are independent,
+            <md>
+                <mrow>\amp a_1/a_2h=a_1/h \text{ and } a_2/a_1h=a_2/h \amp\amp \text{by }<xref ref="ch12-def-XIII" text="custom">XIII.</xref></mrow>
+                <mrow>\text{Therefore} \amp a_1a_2/h=a_1/h\cdot a_2/h\text{.}</mrow>
+            </md>
+            <!-- Faint: the = signs of the second display are barely visible. -->
+            Hence, when <m>a_1/h</m> and <m>a_2/h</m> are independent, we can arrive at the
+            probability of <m>a_1</m> and <m>a_2</m> jointly on the same hypothesis by simple
+            multiplication of the probabilities <m>a_1/h</m> and <m>a_2/h</m> taken
+            separately.
+        </p>
+
+        <!-- Original: (37) -->
+        <theorem xml:id="ch14-thm-37">
+            <title>37</title>
+            <statement>
+                <p>
+                    If
+                    <md>
+                        <mrow>p_1/h=p_2/p_1h=p_3/p_1p_2h=\dots\text{,}</mrow>
+                        <mrow>p_1p_2p_3\dots p_n/h=\{p_1/h\}^n\text{.}</mrow>
+                    </md>
+                    <!-- The exponent is a faint mark after the brace; read n. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            For <m>p_1p_2p_3\dots/h=p_1/h\cdot p_2/p_1h\cdot p_3/p_1p_2h\dots</m> by repeated
+            applications of <xref ref="ch12-def-X" text="custom">X.</xref>
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch14-art-6">
+        <title/>
+        <p>
+            <em>The Inverse Principle</em>:
+        </p>
+
+        <!-- Original: (38) -->
+        <theorem xml:id="ch14-thm-38">
+            <title>38</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\frac{a_1/bh}{a_2/bh}=\frac{b/a_1h}{b/a_2h}\cdot\frac{a_1/h}{a_2/h}\text{,}</mrow>
+                    </md>
+                    provided <m>bh</m>, <m>a_1h</m>, and <m>a_2h</m> are each consistent.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp a_1/bh\cdot b/h=b/a_1h\cdot a_1/h\text{,}</mrow>
+                <mrow>\text{and} \amp a_2/bh\cdot b/h=b/a_2h\cdot a_2/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref>\text{,}</mrow>
+            </md>
+            <!-- Faint: the = signs are supplied. -->
+            whence the result follows, since <m>b/h\neq 0</m>, unless <m>bh</m> is
+            inconsistent.
+            <!-- The sign is the old not-equal, = with a slanted stroke; set as \neq. -->
+        </p>
+
+        <!-- Original: (38.1) -->
+        <theorem xml:id="ch14-thm-38-1">
+            <title>38.1</title>
+            <statement>
+                <p>
+                    If <m>a_1/h=p_1</m>, <m>a_2/h=p_2</m>, <m>b/a_1h=q_1</m>,
+                    <m>b/a_2h=q_2</m>, and <m>a_1/bh+a_2/bh=1</m>, then it easily follows that
+                    <md>
+                        <mrow>a_1/bh \amp =\frac{p_1q_1}{p_1q_1+p_2q_2}\text{,}</mrow>
+                        <!-- page 149 (PDF 169) -->
+                        <mrow>\text{and} \quad a_2/bh \amp =\frac{p_2q_2}{p_1q_1+p_2q_2}\text{.}</mrow>
+                    </md>
+                    <!-- Faint: the signs of the statement and the + of the second
+                         denominator are supplied. -->
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (38.2) -->
+        <theorem xml:id="ch14-thm-38-2">
+            <title>38.2</title>
+            <statement>
+                <p>
+                    If <m>a_1/h=a_2/h</m>, the above reduces to
+                    <md>
+                        <mrow>a_1/bh \amp =\frac{q_1}{q_1+q_2}\text{,}</mrow>
+                        <mrow>\text{and} \quad a_2/bh \amp =\frac{q_2}{q_1+q_2}\text{,}</mrow>
+                    </md>
+                    since <m>a_1/h\neq 0</m>, unless <m>a_1h</m> is inconsistent.
+                    <!-- Very faint (top of PDF 169): the statement shows "If a1 ... a2"; the
+                         displays show their fractions; the last line "since a1 /h ≠ 0, unless
+                         a1h is inconsistent" is read from fragments, the sign as a not-equal
+                         with the library's OCR ("it ^ /i 3=0"). -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The proposition is easily extended to the cases in which the number of
+            <m>a</m>'s is greater than two.
+        </p>
+        <p>
+            It will be worth while to translate this theorem into familiar language.
+            Let <m>b</m> represent the occurrence of an event <m>B</m>, <m>a_1</m> and
+            <m>a_2</m> the hypotheses of the existence of two possible causes <m>A_1</m> and
+            <m>A_2</m> of <m>B</m>, and <m>h</m> the general data of the problem.
+            Then <m>p_1</m> and <m>p_2</m> are the <foreign xml:lang="la">à priori</foreign>
+            probabilities of the existence of <m>A_1</m> and <m>A_2</m> respectively, when it
+            is not known whether or not the event <m>B</m> has occurred; <m>q_1</m> and
+            <m>q_2</m> the probabilities that each of the causes <m>A_1</m> and <m>A_2</m>, if
+            it exists, will be followed by the event <m>B</m>.
+            Then <m>\dfrac{p_1q_1}{p_1q_1+p_2q_2}</m> and
+            <m>\dfrac{p_2q_2}{p_1q_1+p_2q_2}</m> are the probabilities of the existence of
+            <m>A_1</m> and <m>A_2</m> respectively <em>after</em> the event, <em>i.e.</em>
+            when, in addition to our other data, we know that the event <m>B</m> has
+            occurred.
+            The initial condition, that <m>bh</m> must not be inconsistent, simply ensures
+            that the problem is a possible one, <em>i.e.</em> that the occurrence of the event
+            <m>B</m> is on the initial data at least possible.
+        </p>
+        <p>
+            The reason why this theorem has generally been known as the
+            <term>Inverse Principle of Probability</term> is obvious.
+            The causal problems to which the Calculus of Probability has been applied are
+            naturally divided into two classes<mdash/>the <term>direct</term> in which, given
+            the cause, we deduce the effect; the <term>indirect</term> or
+            <term>inverse</term> in which, given the effect, we investigate the cause.
+            The Inverse Principle has been usually employed to deal with the latter class of
+            problem.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch14-art-7">
+        <title/>
+        <p>
+            <em>Theorems on the Combination of Premisses</em>:
+            <!-- Heading very faint; read with the library's OCR ("Theorems <ni (he
+                 Combination of /Vf'w/.w.s- :"). -->
+        </p>
+        <p>
+            The Multiplication Theorems given above deal with the combination of
+            <em>conclusions</em>: given <m>a_1/h</m> and <m>a_2/h</m><fn xml:id="ch14-corrected-1">The original prints <m>a/h_1</m> and <m>a/h_2</m>, an apparent misprint. The Multiplication Theorems combine conclusions <m>a_1/h</m> and <m>a_2/h</m> into <m>a_1a_2/h</m>; <m>a/h_1</m> and <m>a/h_2</m> are the premisses that the next sentence contrasts with them.</fn> we considered the
+            relation of <m>a_1a_2/h</m> to these probabilities.
+            In this paragraph the corresponding problem of the combination of
+            <em>premisses</em> will be
+            <!-- page 150 (PDF 170) -->
+            treated; given <m>a/h_1</m> and <m>a/h_2</m> we shall consider the relation of
+            <m>a/h_1h_2</m> to these probabilities.
+        </p>
+
+        <!-- Original: (39) -->
+        <theorem xml:id="ch14-thm-39">
+            <title>39</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>a/h_1h_2h \amp =\frac{ah_1h_2/h}{h_1h_2/h}=\frac{ah_1h_2/h}{ah_1h_2/h+\bar{a}h_1h_2/h} \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref>\text{ and }<xref ref="ch14-thm-24-2" text="custom">(24.2)</xref></mrow>
+                        <mrow>\amp =\frac{u}{u+v}\text{,}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            where <m>u</m> is the <foreign xml:lang="la">à priori</foreign> probability of the
+            conclusion <m>a</m> and both hypotheses <m>h_1</m> and <m>h_2</m> jointly, and
+            <m>v</m> is the <foreign xml:lang="la">à priori</foreign> probability of the
+            contradictory of the conclusion and both hypotheses <m>h_1</m> and <m>h_2</m>
+            jointly.
+        </p>
+
+        <!-- Original: (40) -->
+        <theorem xml:id="ch14-thm-40">
+            <title>40</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>a/h_1h_2 \amp =\frac{ah_1/h_2}{ah_1/h_2+\bar{a}h_1/h_2}=\frac{h_1/ah_2\cdot q}{h_1/ah_2\cdot q+h_1/\bar{a}h_2\cdot(1-q)}\text{,}</mrow>
+                        <mrow>\amp =\frac{h_2/ah_1\cdot p}{h_2/ah_1\cdot p+h_2/\bar{a}h_1\cdot(1-p)}\text{,}</mrow>
+                    </md>
+                    where <m>p=a/h_1</m> and <m>q=a/h_2</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (40.1) -->
+        <theorem xml:id="ch14-thm-40-1">
+            <title>40.1</title>
+            <statement>
+                <p>
+                    If <m>p=\frac{1}{2}</m>,
+                    <md>
+                        <mrow>a/h_1h_2=\frac{h_2/ah_1}{h_2/ah_1+h_2/\bar{a}h_1}\text{;}</mrow>
+                    </md>
+                    and increases with
+                    <md>
+                        <mrow>\frac{h_2/ah_1}{h_2/\bar{a}h_1}\text{.}</mrow>
+                    </md>
+                    <!-- Faint: the = of the first display is supplied. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            These results are not very valuable and show the need of an original method of
+            reduction.
+            This is supplied by Mr. W. E. Johnson's <em>Cumulative Formula</em>,
+            which is at present unpublished but which I have his permission to print
+            below.<!-- Original: footnote 1, page 150 --><fn xml:id="ch14-fn-150-1">The substance of propositions <xref ref="ch14-thm-41" text="custom">(41)</xref> to <xref ref="ch14-thm-49" text="custom">(49)</xref> below is derived in its entirety from his notes,<mdash/>the exposition only is mine.</fn>
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch14-art-8">
+        <title/>
+        <p>
+            It is first of all necessary to introduce a new symbol.
+            Let us write
+        </p>
+        <!-- Original: XV. -->
+        <definition xml:id="ch14-def-XV">
+            <title>XV</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>a/bh=\{a^hb\}a/h \tag*{Def.}</mrow>
+                    </md>
+                    <!-- Faint: the = is supplied. -->
+                </p>
+            </statement>
+        </definition>
+        <p>
+            We may call <m>\{a^hb\}</m> <em>the</em> <term>coefficient of influence</term> of
+            <m>b</m> upon <m>a</m> on hypothesis <m>h</m>.
+            <!-- "the coefficient of influence" is italic in print, "the" included. -->
+        </p>
+        <!-- Original: XVI. -->
+        <definition xml:id="ch14-def-XVI">
+            <title>XVI</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\{a^hb\}\cdot\{ab^hc\}=\{a^hb^hc\} \tag*{Def.}</mrow>
+                    </md>
+                    <!-- Faint: the = is supplied. The dot between the braces is a raised dot,
+                         set as \cdot like the low dot between probabilities. -->
+                </p>
+            </statement>
+        </definition>
+        <p>
+            and similarly
+            <md>
+                <mrow>\{a^hb\}\cdot\{ab^hcd^he\}=\{a^hb^hcd^he\}\text{.}</mrow>
+            </md>
+            These coefficients thus belong by definition to a general class of operators,
+            which we may call <term>separative factors</term>.
+        </p>
+
+        <!-- Original: (41) -->
+        <theorem xml:id="ch14-thm-41">
+            <title>41</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>ab/h=\{a^hb\}\cdot a/h\cdot b/h\text{,}</mrow>
+                    </md>
+                    <!-- Faint: "ab/h", "{", "a/h . b/h," are seen; the brace's contents and
+                         the = are supplied (library's OCR "{'}'b} .a fit . b/h."). -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{since} \amp ab/h=a/bh\cdot b/h\text{.}</mrow>
+            </md>
+        </p>
+        <!-- page 151 (PDF 171) -->
+        <!-- PDF 171 is printed very faint in its formulas. They are read from fragments with
+             the library's OCR and with the parallel formulas on PDF 170 and 172; the = signs,
+             the dots and most superscript h's are supplied. -->
+        <p>
+            Thus we may also call <m>\{a^hb\}</m> <em>the</em>
+            <term>coefficient of dependence</term> between <m>a</m> and <m>b</m> on hypothesis
+            <m>h</m>.
+        </p>
+
+        <!-- Original: (41.1) -->
+        <theorem xml:id="ch14-thm-41-1">
+            <title>41.1</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>abc/h=\{a^hb^hc\}\cdot a/h\cdot b/h\cdot c/h\text{.}</mrow>
+                    </md>
+                    <!-- Very faint; read with the library's OCR
+                         ("uln-;/! = {V7/V} . ///// . A/A . c/li."). -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp abc/h=\{ab^hc\}ab/h\cdot c/h \amp\amp \text{by }<xref ref="ch14-thm-41" text="custom">(41)</xref>\text{,}</mrow>
+                <mrow>\amp =\{ab^hc\}\cdot\{a^hb\}\cdot a/h\cdot b/h\cdot c/h \amp\amp \text{by }<xref ref="ch14-thm-41" text="custom">(41)</xref>\text{.}</mrow>
+            </md>
+            <!-- Very faint; read with the library's OCR ("«Lr'h = \ah'Aan//t . <•//,",
+                 "= {alhr} . {"''A} . ,!//, . A/A . c//t by (41)."). -->
+        </p>
+
+        <!-- Original: (41.2) -->
+        <theorem xml:id="ch14-thm-41-2">
+            <title>41.2</title>
+            <statement>
+                <p>
+                    And in general
+                    <md>
+                        <mrow>abcd\dots/h=\{a^hb^hc^hd\dots\}\cdot a/h\cdot b/h\cdot c/h\cdot d/h\dots</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (42) -->
+        <theorem xml:id="ch14-thm-42">
+            <title>42</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\{a^hb\}=\{b^ha\}\text{,}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{since} \amp a/bh\cdot b/h=b/ah\cdot a/h\text{.}</mrow>
+            </md>
+            <!-- Very faint; read with the library's OCR ("(ifJJi . A/ A = l>/a/i . ajh."). -->
+        </p>
+
+        <!-- Original: (42.1) -->
+        <theorem xml:id="ch14-thm-42-1">
+            <title>42.1</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\{a^hb^hc\}=\{a^hc^hb\}\text{,}</mrow>
+                    </md>
+                    <!-- UNREADABLE: PDF page 171, (42.1): only the braces, "a" and the
+                         superscript marks are seen; the reading follows the line after it. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{since} \amp a/h\cdot b/h\cdot c/h=a/h\cdot c/h\cdot b/h\text{.}</mrow>
+            </md>
+            <!-- Very faint; read with the library's OCR
+                 ("«'h . A'// .ell, = <ilh .'cjh . A/A."). -->
+        </p>
+
+        <!-- Original: (42.2) -->
+        <theorem xml:id="ch14-thm-42-2">
+            <title>42.2</title>
+            <statement>
+                <p>
+                    And in general we have a <term>commutative rule</term>, by which the order
+                    of the terms may be always commuted
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\textit{e.g.} \amp \{a^hbc^hdef^hg\}=\{bc^ha^hg^hdef\}</mrow>
+                <mrow>\amp \{a^hbc^hdef^hg\}=\{a^hcb^hfed^hg\}\text{.}</mrow>
+            </md>
+            <!-- UNREADABLE: PDF page 171, the two lines after (42.2): only the braces,
+                 "def", "g", "fed" and some letters and superscript marks are seen; the
+                 letters between are read from fragments and the = signs supplied. -->
+        </p>
+
+        <!-- Original: (43) -->
+        <theorem xml:id="ch14-thm-43">
+            <title>43</title>
+            <statement>
+                <p>
+                    As a multiplier the separative factor operates so as to separate the terms
+                    that may be associated (or joined) in the multiplicand.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{Thus} \amp \{ab^hcd^he\}\cdot\{a^hb\}=\{a^hb^hcd^he\}\text{,}</mrow>
+                <mrow>\text{for} \amp abcde/h=\{ab^hcd^he\}\cdot ab/h\cdot cd/h\cdot e/h</mrow>
+                <mrow>\amp =\{ab^hcd^he\}\cdot\{a^hb\}\cdot a/h\cdot b/h\cdot cd/h\cdot e/h\text{,}</mrow>
+                <mrow>\text{and also} \amp abcde/h=\{a^hb^hcd^he\}\cdot a/h\cdot b/h\cdot cd/h\cdot e/h\text{.}</mrow>
+            </md>
+            <!-- Very faint; read with the library's OCR ("{,///'<•</",-} .{„*/>} =
+                 {**/, ,/V},", "= h/AV,/V} . {r/'Aj . a/h . A/A . <•<//// . «-///,",
+                 "alwhjh = {at'hhrdhe} . ai/i . A/A . a//A . e./li."); signs supplied. -->
+            Similarly (for example)
+            <md>
+                <mrow>\{ab^hcd^hef\}\cdot\{a^hb\}\cdot\{c^hd\}=\{a^hb^hc^hd^hef\}\text{.}</mrow>
+            </md>
+            <!-- Very faint; read with the library's OCR ("{alwWtf} . {atfr} . {,,''1,}
+                 ={a"!>hchdhef}."). -->
+        </p>
+
+        <!-- Original: (44) -->
+        <theorem xml:id="ch14-thm-44">
+            <title>44</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\{a^hb\}\cdot\{ab\}=\{a^hb\}\text{.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp ab/h=\{ab\}ab/h\text{.}</mrow>
+            </md>
+            <!-- Very faint: braces and letters read from fragments; no superscript is seen in
+                 "{ab}", which the sentence after ("we may put {ab} = 1") confirms. -->
+            By a symbolic convention, therefore, we may put <m>\{ab\}=1</m>.
+        </p>
+
+        <!-- Original: (44.1) -->
+        <theorem xml:id="ch14-thm-44-1">
+            <title>44.1</title>
+            <statement>
+                <p>
+                    If <m>\{a^hb\}=1</m>, it follows that <m>a/h</m> and <m>b/h</m> are
+                    independent arguments; and conversely.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (45) -->
+        <theorem xml:id="ch14-thm-45">
+            <title>45</title>
+            <statement>
+                <p>
+                    <term>Rule of Repetition</term> <m>\{aa^hb\}=\{a^hb\}</m>.
+                    <!-- Faint: the = is supplied. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp aab/h=ab/h \amp\amp \text{by }<xref ref="ch12-ax-vi" text="custom">(vi.)</xref>\text{ and }<xref ref="ch13-thm-12" text="custom">(12)</xref>\text{.}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: (46) -->
+        <theorem xml:id="ch14-thm-46">
+            <title>46</title>
+            <statement>
+                <p>
+                    <term>The Cumulative Formula</term>:
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>x/ah:x'/ah:x''/ah:\dots</mrow>
+                <mrow>\qquad =x/h\cdot a/xh:x'/h\cdot a/x'h:x''/h\cdot a/x''h:\dots \amp\amp \text{by }<xref ref="ch14-thm-38" text="custom">(38)</xref>\text{.}</mrow>
+            </md>
+            <!-- Very faint; read with the library's OCR ("x/«/i \ rj'' lull : ,/•" 7r A :",
+                 "/•'A . ///./•// : ,/ '7/ . ///./•'// : ./•"//, . ///./•"// : . . . by (3S).")
+                 and the pattern of the lines after; the signs are supplied. -->
+            Take <m>n+1</m> propositions <m>a</m>, <m>b</m>, <m>c</m> <m>\dots</m> Then by
+            repetition
+            <md>
+                <mrow>x/ah\cdot x/bh\cdot x/ch\dots:x'/ah\cdot x'/bh\cdot x'/ch\dots:x''/ah\cdot x''/bh\cdot x''/ch\dots:\dots</mrow>
+                <mrow>\qquad =(x/h)^{n+1}a/xh\cdot b/xh\dots:(x'/h)^{n+1}a/x'h\cdot b/x'h\dots</mrow>
+                <mrow>\qquad\qquad :(x''/h)^{n+1}a/x''h\cdot b/x''h\dots</mrow>
+            </md>
+            <!-- UNREADABLE: PDF page 171, the three lines after "Then by repetition": very
+                 faint; read with the library's OCR ("x/«/i . ./-/A// . ./-VA . . . :
+                 .r'la.x'hf . x'/r . . .: .>•"!<> . ./•"//' - •'•"/'' ...:.-.", "= (/•///)" '///.r//
+                 . A/,/7, . . . : (^'//O" ' '"A'"'7' • ''A'1'/' • • •") and the parallel line at the
+                 top of PDF 172. The exponents (n+1) and the third member of the second line
+                 (set on a third line, as the page does) are supplied by that parallel. -->
+            which may be written
+            <!-- page 152 (PDF 172) -->
+            <md>
+                <mrow>\prod^{n+1}x/ah:\prod^{n+1}x'/ah:\prod^{n+1}x''/ah:\dots</mrow>
+                <mrow>\qquad =(x/h)^{n+1}\prod^{n+1}a/xh:(x'/h)^{n+1}\prod^{n+1}a/x'h:\dots</mrow>
+            </md>
+            Now
+            <md>
+                <mrow>x/habc\dots:x'/habc\dots:x''/habc\dots</mrow>
+                <mrow>\qquad =x/h\cdot(abc\dots)/xh:x'/h\cdot(abc\dots)/x'h:\dots \amp\amp \text{by }<xref ref="ch14-thm-38" text="custom">(38)</xref>\text{,}</mrow>
+            </md>
+            and
+            <md>
+                <mrow>abc\dots/xh=\{a^{xh}b^{xh}c\dots\}\prod^{n+1}a/xh \amp\amp \text{by }<xref ref="ch14-thm-41-2" text="custom">(41.2)</xref>\text{,}</mrow>
+                <mrow>\therefore (x/h)^n\cdot x/habc\dots:(x'/h)^n\cdot x'/habc\dots:(x''/h)^n\cdot x''/habc\dots:\dots</mrow>
+                <mrow>=\{a^{xh}b^{xh}c\dots\}x/ah\cdot x/bh\cdot x/ch\dots:\{a^{x'h}b^{x'h}c\dots\}x'/ah\cdot x'/bh</mrow>
+                <mrow>\qquad\qquad \cdot x'/ch\dots:\dots</mrow>
+            </md>
+            <!-- The limit over the product in "abc.../xh = {...} Π a/xh" is faint; read n+1,
+                 as in the lines above. -->
+            which may be written
+            <md>
+                <mrow>(x/h)^n\cdot x/habc\dots\propto\{a^{xh}b^{xh}c\dots\}\cdot x/ah\cdot x/bh\cdot x/ch\dots</mrow>
+            </md>
+            where variations of <m>x</m> are involved.
+        </p>
+        <p>
+            The cumulative formula is to be applied when, having accumulated the evidence
+            <m>a</m>, <m>b</m>, <m>c</m> <m>\dots</m>, we desire to know the comparative
+            probabilities of the various possible inferences <m>x</m>, <m>x'</m>
+            <m>\dots</m> which may be drawn, and already know determinately the force of each
+            of the items <m>a</m>, <m>b</m>, <m>c</m> <m>\dots</m> separately as evidence for
+            <m>x</m>, <m>x'</m> <m>\dots</m>.
+        </p>
+        <p>
+            Besides the factors <m>x/ah</m>, <m>x/bh</m>, etc., we require to know two other
+            sets of values, viz.: (1) <m>x/h</m>, etc., <em>i.e.</em> the
+            <foreign xml:lang="la">à priori</foreign> probabilities of <m>x</m>, etc., and (2)
+            <m>\{a^{xh}b^{xh}c\dots\}</m>, etc., <em>i.e.</em> the coefficients of dependence
+            between <m>a</m>, <m>b</m>, and <m>c</m> <m>\dots</m> on hypotheses <m>xh</m>,
+            etc.
+            It may be remarked that the values <m>\{a^{xh}b^{xh}c\dots\}</m>,
+            <m>\{a^{x'h}b^{x'h}c\dots\}</m> <m>\dots</m> are not in any way related, even when
+            <m>x'\equiv\bar{x}</m>.
+        </p>
+        <p>
+            What corresponds to the cumulative formula has been employed, sometimes, by
+            mathematicians in a simplified form which is, except under special conditions,
+            incorrect.
+            First, it has been tacitly assumed that <m>\{a^{xh}b^{xh}c\dots\}</m>,
+            <m>\{a^{x'h}b^{x'h}c\dots\}</m> <m>\dots</m> are all unity: so that
+            <md>
+                <mrow>(x/h)^nx/habc\dots\propto x/ah\cdot x/bh\cdot x/ch\dots</mrow>
+            </md>
+            <!-- The mark after the first brace looks like a full stop; read as a comma, as
+                 in the sentence before. -->
+            Secondly, the factor <m>(x/h)^n</m> has been omitted, so that
+            <md>
+                <mrow>x/habc\dots\propto x/ah\cdot x/bh\cdot x/ch\dots</mrow>
+            </md>
+        </p>
+        <p>
+            It is this second incorrect statement of the formula which leads to the fallacious
+            rule for the combination of the testimonies of independent witnesses ordinarily
+            given in the text-books.<!-- Original: footnote 1, page 152 --><fn xml:id="ch14-fn-152-1">See p. 180 below.<!-- XREF: ch16, page 180 (PDF 200), the combination of testimonies of independent witnesses --></fn>
+        </p>
+
+        <!-- Original: (46.1). (printed with a full stop after the label) -->
+        <theorem xml:id="ch14-thm-46-1">
+            <title>46.1</title>
+            <statement>
+                <p>
+                    If <m>abc\dots/xh=\{a^{xh}b^{xh}c\dots\}\,a/xh\cdot b/xh\cdot c/xh\dots</m>
+                    then
+                    <md>
+                        <mrow>x/habc\dots\propto\{a^{xh}b^{xh}c\dots\}\,x/ah\cdot x/bh\cdot x/ch\dots</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <!-- page 153 (PDF 173) -->
+        <p>
+            This result is exceedingly interesting.
+            Mr. Johnson is the first to arrive at the simple relation, expressed above, between
+            the direct and the inverse formulæ: viz. that the <em>same</em> coefficient is
+            required for correcting the simple formulæ of multiplication in both cases.
+            As he remarks, however, while the direct formula gives the required probability
+            directly by multiplication, the inverse formula gives only the
+            <em>comparative</em> probability.
+            <!-- "coefficient is": a faint mark after "coefficient" (the OCR reads a comma) is
+                 taken for a speck. -->
+        </p>
+
+        <!-- PDF 173 is printed very faint in its formulas; see the comment at each. -->
+        <!-- Original: (46.2) -->
+        <theorem xml:id="ch14-thm-46-2">
+            <title>46.2</title>
+            <statement>
+                <p>
+                    If <m>x</m>, <m>x'</m>, <m>x''</m> <m>\dots</m> are exclusive and
+                    exhaustive alternatives,
+                    <md>
+                        <mrow>x/habc\dots=\frac{(x/h)^{-n}\cdot\{a^{xh}b^{xh}c\dots\}\prod x/ah}{\sum\left[(x'/h)^{-n}\cdot\{a^{x'h}b^{x'h}c\dots\}\prod x'/ah\right]}\text{.}</mrow>
+                    </md>
+                    <!-- Very faint: "x/habc ...", the braces, the sigma and the square
+                         brackets, the products and "x'/ah]" are seen; the exponents (-n) and
+                         superscripts are read with the line after ("since ..."), the = is
+                         supplied. A faint mark stands above the product in the numerator
+                         (perhaps a limit, as on PDF 172). -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{since} \amp x/habc\dots\propto(x/h)^{-n}\{a^{xh}b^{xh}c\dots\}\prod x/ah\text{,}</mrow>
+                <mrow>\text{and} \amp \sum x'/habc\dots=1 \amp\amp \text{by }<xref ref="ch14-thm-24-7" text="custom">(24.7)</xref>\text{.}</mrow>
+            </md>
+            <!-- Faint: the exponent shows as "-n" with the minus barely visible; the = of
+                 the second line is supplied. -->
+        </p>
+
+        <!-- Original: (47) -->
+        <theorem xml:id="ch14-thm-47">
+            <title>47</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\frac{x/habc\dots}{x/h}=\frac{\{a^{xh}b^{xh}c\dots\}}{\{a^hb^hc\dots\}}\cdot\left[\frac{x/ah}{x/h}\cdot\frac{x/bh}{x/h}\cdots\right]\text{.}</mrow>
+                    </md>
+                    <!-- UNREADABLE: PDF page 173, (47): only broken strokes are visible: two
+                         rows of letters ending in "..." and, on the right, a tall bracket
+                         holding two fractions and "...". The reading is reconstructed from
+                         those fragments, from the library's OCR ("./•/// ,//„• . . . r//// .If
+                         I, .t'l/i . . . ale . . ./x/i", ",/•/// ale. ../A ' «-/^7/ .A/,/'//
+                         .c/x/i . . ."), from the closing words of the proof ("since a/xh / a/h =
+                         x/ah / x/h, etc.") and from the condensed form (47.1). To be checked
+                         against a better copy. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp x/habc\dots=x/h\cdot\frac{abc\dots/xh}{abc\dots/h}\text{,}</mrow>
+                <mrow>\amp \frac{abc\dots/xh}{abc\dots/h}=\frac{\{a^{xh}b^{xh}c\dots\}\,a/xh\cdot b/xh\cdot c/xh\dots}{\{a^hb^hc\dots\}\,a/h\cdot b/h\cdot c/h\dots}\text{,}</mrow>
+                <mrow>\amp \therefore \frac{x/habc\dots}{x/h}=\frac{\{a^{xh}b^{xh}c\dots\}}{\{a^hb^hc\dots\}}\cdot\left[\frac{a/xh}{a/h}\cdot\frac{b/xh}{b/h}\cdots\right]\text{,}</mrow>
+            </md>
+            <!-- UNREADABLE: PDF page 173, the three lines of the proof of (47): only "For",
+                 "abc ... /h,", "abc ... /xh", "a/h . b/h . c/h ...", "∴" and a tall bracket
+                 holding two fractions over "/h" can be made out. The lines are reconstructed
+                 as for (47), with (38) and (41.2). To be checked against a better copy. -->
+            whence the result, since <m>\dfrac{a/xh}{a/h}=\dfrac{x/ah}{x/h}</m>, etc.
+            <!-- Faint: "since", the two fractions and "etc." are seen; the letters of the
+                 fractions are read from fragments with the library's OCR ("a/.i'Ji ,>'((/!"). -->
+        </p>
+
+        <!-- Original: (47.1) -->
+        <theorem xml:id="ch14-thm-47-1">
+            <title>47.1</title>
+            <statement>
+                <p>
+                    The above formula may be written in the condensed form
+                    <md>
+                        <mrow>\{x^habc\dots\}=\frac{1}{\{a^hb^hc\dots\}}\cdot\{a^{xh}b^{xh}c\dots\}\cdot\left[\{x^ha\}\cdot\{x^hb\}\cdot\{x^hc\}\dots\right]\text{.}</mrow>
+                    </md>
+                    <!-- UNREADABLE: PDF page 173, (47.1): seen are "abc . . . }" at the left,
+                         a fraction with an upright stroke (read 1) over a brace "{a ... . . .}",
+                         a dot, a brace "{a .. b .. c . . .}", a dot, and a tall bracket holding
+                         three braces joined by dots and ". . .". The superscripts and the
+                         letter x are not visible; they are supplied by XV. (x/ah = {x^h a} x/h)
+                         and by (47) as reconstructed. To be checked against a better copy. -->
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (48) -->
+        <theorem xml:id="ch14-thm-48">
+            <title>48</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\frac{\{x/h\}^nx/habc\dots}{\{\bar{x}/h\}^n\bar{x}/habc\dots}=\frac{\{a^{xh}b^{xh}c\dots\}}{\{a^{\bar{x}h}b^{\bar{x}h}c\dots\}}\cdot\frac{x/ah\cdot x/bh\cdot x/ch\dots}{\bar{x}/ah\cdot\bar{x}/bh\cdot\bar{x}/ch\dots}\text{.}</mrow>
+                    </md>
+                    <!-- Faint: read with the library's OCR ("{3l/.}»x/l,,il.c...
+                         {,/'V/V'\..} xlnh.xIM", "{xlli} xjhalc... {ti"'l,'kr'k...} ' x/al,
+                         .xj/>/< .xj,-/,....'"); the = and the superscripts are supplied. The
+                         label shows as "(48)." with a full stop. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows at once from <xref ref="ch14-thm-46-2" text="custom">(46.2)</xref>,
+            since <m>x</m> and <m>\bar{x}</m> are exclusive and exhaustive alternatives.
+            (It is assumed that <m>xh</m>, <m>\bar{x}h</m>, and <m>ah</m>, etc., are not
+            inconsistent.)
+        </p>
+        <!-- page 154 (PDF 174) -->
+        <p>
+            This formula gives <m>x/habc\dots</m> in terms of <m>x/ah</m>, <m>x/bh</m>, etc.,
+            together with the <em>three</em> values <m>x/h</m>,
+            <m>\{a^{xh}b^{xh}c^{xh}\dots\}</m>, and
+            <m>\{a^{\bar{x}h}b^{\bar{x}h}c^{\bar{x}h}\dots\}</m>.
+        </p>
+
+        <!-- Original: (48.1) -->
+        <theorem xml:id="ch14-thm-48-1">
+            <title>48.1</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\frac{x/habcd\dots}{\bar{x}/habcd\dots}:\frac{x/hbcd\dots}{\bar{x}/hbcd\dots}=\frac{\{a^{xh}bcd\dots\}\cdot x/ah}{\{a^{\bar{x}h}bcd\dots\}\cdot\bar{x}/ah}:\frac{x/h}{\bar{x}/h}\text{.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This gives the effect on the odds (prob. <m>x</m> : prob. <m>\bar{x}</m>) of the
+            extra knowledge <m>a</m>.
+        </p>
+
+        <!-- Original: (49) -->
+        <theorem xml:id="ch14-thm-49">
+            <title>49</title>
+            <statement>
+                <p>
+                    When several data co-operate as evidence in favour of a proposition, they
+                    continually strengthen their own mutual probabilities, on the assumption
+                    that when the proposition is known to be true or to be false the data
+                    jointly are not counterdependent.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <em>I.e.</em> if <m>\{a^{xh}b^{xh}c\dots\}</m> and
+            <m>\{a^{\bar{x}h}b^{\bar{x}h}c\dots\}</m> are not less than unity, and
+            <m>x/kh\gt x/h</m> where <m>k</m> is any of the data <m>a</m>, <m>b</m>, <m>c</m>
+            <m>\dots</m>, then <m>\{a^hb^hc^hd\dots\}</m> beginning with unity, continually
+            increases, as the number of its terms is increased.
+        </p>
+        <p>
+            <md>
+                <mrow>abc\dots/h \amp =xabc\dots/h+\bar{x}abc\dots/h \amp\amp \text{by }<xref ref="ch14-thm-24-2" text="custom">(24.2)</xref>\text{.}</mrow>
+                <mrow>\amp =x/h\cdot abc\dots/xh+\bar{x}/h\cdot abc\dots/\bar{x}h\text{.}</mrow>
+                <mrow>\amp \geq x/h\cdot\prod a/xh\cdot b/xh\dots+\bar{x}/h\prod a/\bar{x}h\cdot b/\bar{x}h\dots</mrow>
+            </md>
+            (since <m>\{a^{xh}b^{xh}c\dots\}</m> and <m>\{a^{\bar{x}h}b^{\bar{x}h}c\dots\}</m>
+            are not less than unity),<fn xml:id="ch14-corrected-2">The original prints <m>x/bx</m>, an apparent misprint. The factor comes from <m>\frac{bx/h}{x/h}=b/h\cdot\frac{x/bh}{x/h}</m> in the line before, as the first factor comes from <m>\frac{ax/h}{x/h}</m>, and the matching factor of the second product is <m>\bar{x}/bh</m>.</fn>
+            <md>
+                <mrow>\geq x/h\cdot\prod\left[\frac{ax/h}{x/h}\cdot\frac{bx/h}{x/h}\dots\right]+\bar{x}/h\cdot\prod\left[\frac{a\bar{x}/h}{\bar{x}/h}\cdot\frac{b\bar{x}/h}{\bar{x}/h}\dots\right]\text{,}</mrow>
+            </md>
+            <md>
+                <mrow>\therefore \frac{abc\dots/h}{\prod[a/h\cdot b/h\dots]}\geq x/h\cdot\prod\left[\frac{x/ah}{x/h}\cdot\frac{x/bh}{x/h}\dots\right]+\bar{x}/h\cdot</mrow>
+                <mrow>\prod\left[\frac{\bar{x}/ah}{\bar{x}/h}\cdot\frac{\bar{x}/bh}{\bar{x}/h}\dots\right]\text{.}</mrow>
+            </md>
+        </p>
+        <p>
+            We can show that each additional piece of evidence <m>a</m>, <m>b</m>, <m>c</m>
+            <m>\dots</m> increases the value of this expression.
+            For let <m>x/h\cdot G+\bar{x}/h\cdot G'</m> be its value when all the evidence up
+            to <m>k</m> exclusive is taken, so that
+            <md>
+                <mrow>x/kh\cdot G+\bar{x}/kh\cdot G'</mrow>
+            </md>
+            is its value when <m>k</m> is taken.
+            Now <m>G\gt G'</m> since <m>x/ah\gt x/h</m>, etc., and
+            <m>\bar{x}/ah\lt\bar{x}/h</m>, etc., by the hypothesis that the evidence favours
+            <m>x</m>; and for the same reason <m>x/kh-x/h</m>, which is equal to
+            <m>\bar{x}/h-\bar{x}/kh</m>, is positive.
+            <md>
+                <mrow>\amp \therefore G(x/kh-x/h)\gt G'(\bar{x}/h-\bar{x}/kh)\text{,}</mrow>
+                <mrow>\textit{i.e.} \amp x/kh\cdot G+\bar{x}/kh\cdot G'\gt x/h\cdot G+\bar{x}/h\cdot G'\text{,}</mrow>
+            </md>
+            whence the result.
+        </p>
+
+        <!-- page 155 (PDF 175) -->
+        <!-- Original: (49.1) -->
+        <theorem xml:id="ch14-thm-49-1">
+            <title>49.1</title>
+            <statement>
+                <p>
+                    The above proposition can be generalised for the case of exclusive
+                    alternatives <m>x</m>, <m>x'</m>, <m>x''</m> <m>\dots</m> (in place of
+                    <m>x</m>, <m>\bar{x}</m>).
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp \{a^hb^hc\dots\}</mrow>
+                <mrow>\amp =x/h\cdot\{a^{xh}b^{xh}c\dots\}\{a^hx\}\{b^hx\}\{c^hx\}\dots</mrow>
+                <mrow>\amp +x'/h\cdot\{a^{x'h}b^{x'h}c\dots\}\{a^hx'\}\{b^hx'\}\{c^hx'\}\dots</mrow>
+                <mrow>\amp +x''/h\cdot\{a^{x''h}b^{x''h}c\dots\}\{a^hx''\}\{b^hx''\}\{c^hx''\}\dots+\dots\text{:}</mrow>
+            </md>
+            <!-- Very faint: the rows of braces, "x/h", "+ x'/h" and "+ ... + . . ." are seen;
+                 the letters inside the braces are read with the library's OCR ("= ,-//,.
+                 <„"'//'<,... \{a\r} (b^}{c\c}... + x'/h. X^'V... \ |,iV) {/'V !('V} ...") and
+                 the superscripts supplied after (46.2) and XV. The line ends in a raised dot
+                 over a baseline dot, read as a colon; a semicolon's tail may be worn away. -->
+            from which it follows that, if <m>\{a^{xh}b^{xh}c\dots\}</m> etc.
+            <m>\nless 1</m>, and if <m>\{a^hx-1\}</m>, <m>\{b^hx-1\}</m>,
+            <m>\{c^hx-1\}</m>, etc., have the same sign, then <m>\{a^hb^hc\dots\}</m> is
+            increasing (with the number of letters) from unity.
+            <!-- Faint: the sign before "1" shows as "<" with an upright stroke through it,
+                 read as "not less than" (\nless). The three "-1" stand inside the braces as
+                 printed. "follows that," with a faint comma. -->
+        </p>
+        <p>
+            Mr. Johnson describes this result as a generalisation of the corrected
+            <q>middle term fallacy</q> (see <xref ref="ch5" text="custom">Chap. V.</xref>
+            § 4<!-- XREF: ch5, § 4 -->).
+        </p>
+    </section>
+
+    <!-- Printed heading: "APPENDIX" over "ON SYMBOLIC TREATMENTS OF PROBABILITY", unnumbered
+         and not in the contents (survey). A section of its own; PreTeXt numbers it. -->
+    <section xml:id="ch14-appendix">
+        <title>Appendix: On symbolic treatments of probability</title>
+        <p>
+            The use of the symbol 0 for impossibility and 1 for certainty was first introduced
+            by Leibnitz in a very early pamphlet, entitled <pubtitle>Specimen certitudinis seu
+            demonstrationum in jure, exhibitum in doctrina conditionum</pubtitle>, published
+            in 1665 (<foreign xml:lang="la">vide</foreign> Couturat, <pubtitle>Logique de
+            Leibnitz</pubtitle>, p. 553).
+            Leibnitz represented intermediate degrees of probability by the sign
+            <m>\frac{1}{2}</m>, meaning, however, by this symbol a <em>variable</em> between 0
+            and 1.
+            <!-- The Latin title is faint; read with the library's OCR ("Spcciim'.H
+                 certitudinis sea demon strationwn in jure, exhibition in doctrlna
+                 conditional^"). -->
+        </p>
+        <p>
+            Several modern writers have made some attempt at a symbolic treatment of
+            Probability.
+            But with the exception of Boole, whose methods I have discussed in detail in
+            <xref ref="ch15" text="custom">Chapters XV.</xref>,
+            <xref ref="ch16" text="custom">XVI.</xref>, and
+            <xref ref="ch17" text="custom">XVII.</xref>, no one has worked out anything very
+            elaborate.
+        </p>
+        <p>
+            Mr. McColl published a number of brief notes on Probability of considerable
+            interest<mdash/>see especially his <pubtitle>Symbolic Logic, Sixth Paper on the
+            Calculus of Equivalent Statements</pubtitle>, and <pubtitle>On the Growth and Use
+            of a Symbolical Language</pubtitle>.
+            The conception of probability as a relation between propositions underlies his
+            symbolism, as it does mine.<!-- Original: footnote 1, page 155 --><fn xml:id="ch14-fn-155-1">I did not come across these notes until my own method was considerably developed. Mr. McColl has been the first to use the fundamental symbol of Probability.</fn>
+            The probability of <m>a</m>, relative to the
+            <foreign xml:lang="la">à priori</foreign> premiss <m>h</m>, he writes
+            <m>\stk{a}{\epsilon}</m>; and the probability, given <m>b</m> in addition to the
+            <foreign xml:lang="la">à priori</foreign> premiss, he writes <m>\stk{a}{b}</m>.
+            Thus <m>\stk{a}{\epsilon}=a/h</m> and <m>\stk{a}{b}=a/bh</m>.
+            The difference <m>\stk{a}{b}-\stk{a}{\epsilon}</m>, <em>i.e.</em> the change in
+            the probability of <m>a</m> brought about by the addition of <m>b</m> to the
+            evidence, he calls <sq>the dependence of the statement <m>a</m> upon the
+            <!-- page 156 (PDF 176) -->
+            statement <m>b</m>,</sq> and denotes it by <m>\delta\stk{a}{b}</m>.
+            Thus <m>\delta\stk{a}{b}=0</m>, where, in my terminology, <m>b</m> is
+            <em>irrelevant</em> to <m>a</m> on evidence <m>h</m>.
+            The multiplication and addition formulæ he gives as follows:
+            <m>\stk{ab}{\epsilon}=\stk{a}{\epsilon}\cdot\stk{b}{a}=\stk{b}{\epsilon}\cdot\stk{a}{b}</m>;
+            <md>
+                <mrow>\stk{a+b}{\epsilon}=\stk{a}{\epsilon}+\stk{b}{\epsilon}-\stk{ab}{\epsilon}\text{.}</mrow>
+            </md>
+            <md>
+                <mrow>\text{Also} \amp \delta\stk{a}{b}=\frac{A}{B}\delta\stk{b}{a}\text{, where } A=\stk{a}{\epsilon}\text{.}</mrow>
+            </md>
+            <!-- McColl's symbol is printed as two letters set one over the other with no
+                 rule between (a over ε); written with the macro \stk (\genfrac with a zero
+                 rule). The lower letter is the lunate epsilon, \epsilon. The signs of the
+                 multiplication formula are faint; the first is supplied, as is the dot after
+                 "a/ε" and the + and - of the addition formula. "A" and "B" are upright. -->
+        </p>
+        <p>
+            It is surprising how little use he succeeds in making of these good results.
+            He arrives, however, at the inverse formula in the shape<mdash/>
+            <md>
+                <mrow>\stk{c_r}{v}=\frac{\stk{c_r}{\epsilon}\cdot\stk{v}{c_r}}{\sum_{r=1}^{r=n}\stk{c_r}{\epsilon}\cdot\stk{v}{c_r}}\text{,}</mrow>
+            </md>
+            <!-- Faint: the main fraction rule and the = of the limits are not visible; the
+                 limits show as "r n" over the sigma and "r 1" under it. -->
+            where <m>c_1\dots c_n</m> are a series of mutually exclusive causes of the event
+            <m>v</m> and include all possible causes of it; reaching it as a generalisation of
+            the proposition
+            <md>
+                <mrow>\stk{a}{b}=\frac{\stk{a}{\epsilon}\cdot\stk{b}{a}}{\stk{a}{\epsilon}\cdot\stk{b}{a}+\stk{\bar{a}}{\epsilon}\cdot\stk{b}{\bar{a}}}\text{.}</mrow>
+            </md>
+        </p>
+        <p>
+            In a paper entitled <q>Operations in Relative Number with Applications to the
+            Theory of Probabilities,</q><!-- Original: footnote 1, page 156 --><fn xml:id="ch14-fn-156-1">Published in the volume of Johns Hopkins <pubtitle>Studies in Logic</pubtitle>.</fn>
+            Mr. B. I. Gilman attempted a symbolic treatment based on a frequency theory similar
+            to Venn's, but made more precise and more consistent with itself:
+            <q>Probability has to do, not with individual events, but with classes of events;
+            and not with one class, but with a pair of classes,<mdash/>the one containing, the
+            other contained.
+            The latter being the one with which we are principally concerned, we speak, by an
+            ellipsis, of its probability without mentioning the containing class; but in
+            reality probability is a ratio, and to define it we must have both correlates
+            given.</q>
+            But Mr. Gilman's symbolic treatment leads to very little.
+            More recently R. Laemmel, in his <pubtitle>Untersuchungen über die Ermittlung von
+            Wahrscheinlichkeiten</pubtitle>, made a beginning on somewhat similar lines; but in
+            his case also the symbolic treatment leads to no substantial results.
+            <!-- "Untersuchungen": the n before "gen" is worn and looks like an r; read n.
+                 The marks after "Venn's", "speak", "ellipsis" and "Laemmel" look like full
+                 stops at this size; read as commas, as the sentences require. -->
+        </p>
+        <p>
+            Apart from the writers mentioned above, there are a few who have incidentally made
+            use of a probability symbol.
+            It will be sufficient to cite Czuber.<!-- Original: footnote 2, page 156 --><fn xml:id="ch14-fn-156-2"><pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>, vol. i. pp. 43-48.</fn>
+            He denotes the probability of an event
+            <!-- page 157 (PDF 177) -->
+            <m>E</m> by <m>W(E)</m>, and the probability of the event <m>E</m> given the
+            occurrence of an event <m>F</m> by <m>W_F(E)</m>.
+            He uses this symbol to give <m>W_F(E)=W_{\bar{F}}(E)</m> as the criterion of the
+            independence of the events <m>E</m> and <m>F</m> (<m>F</m><fn xml:id="ch14-reading-3">The original prints <q><m>F</m> denoting the non-occurrence of <m>F</m></q>, perhaps a misprint for <q><m>\bar{F}</m> denoting the non-occurrence of <m>F</m></q>. The parenthesis explains the symbol <m>\bar{F}</m> in <m>W_{\bar{F}}(E)</m> just before it. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/23" visual="the question on GitHub">See the question on GitHub</url></fn> denoting the
+            non-occurrence of <m>F</m>); <m>W_F(E)=1</m>, as the expression of the fact that
+            <m>E</m> is a necessary consequence of <m>F</m>; and one or two other similar
+            results.
+            <!-- The capitals E, F, W are upright in print; set as ordinary math letters, as
+                 the book's other entries do. -->
+        </p>
+        <p>
+            Finally there is in the <pubtitle>Bulletin of the Physico-mathematical Society of
+            Kazan</pubtitle> for 1887 a memoir in Russian by Platon S. Poretzki entitled
+            <q>A Solution of the General Problem of the Theory of Probability by Means of
+            Mathematical Logic.</q>
+            I have seen it stated that Schröder intended to publish ultimately a symbolic
+            treatment of Probability.
+            Whether he had prepared any manuscript on the subject before his death I do not
+            know.
+        </p>
+    </section>
 </chapter>
