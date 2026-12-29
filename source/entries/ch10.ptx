@@ -275,7 +275,7 @@
                     <title>IX<!-- XREF: ch12, Definition IX --></title>
                     <p>
                         The Definition of <term>Addition</term>:
-                        <m>ab/h+a\bar{b}/h</m><!-- Original: footnote 1, page 120 --><fn xml:id="ch10-fn-120-1"><m>\bar{b}</m> stands for the contradictory of <m>b</m>.</fn>
+                        <m>ab/h+a\bar{b}/h</m><!-- Original: footnote 1, page 120 --><fn xml:id="ch10-fn-120-1"><m>b</m> stands for the contradictory of <m>b</m>.</fn><fn xml:id="ch10-reading-1">The original prints <q><m>b</m> stands for the contradictory of <m>b</m></q>, perhaps a misprint for <q><m>\bar{b}</m> stands for the contradictory of <m>b</m></q>. The footnote explains the <m>\bar{b}</m> of Definition IX, <m>ab/h+a\bar{b}/h=a/h</m>, and a letter cannot be the contradictory of itself. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/13" visual="the question on GitHub">See the question on GitHub</url></fn>
                         <m>=a/h</m>.
                     </p>
                 </li>
