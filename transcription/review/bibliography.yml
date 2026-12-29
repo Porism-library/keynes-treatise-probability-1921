@@ -1,0 +1,149 @@
+entry: bibliography
+decisions:
+  - pdf_page: 467
+    where: "entry heading \"Hack. Wahrscheinlichkeitsrechnung. Leipzig, 1911.\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page prints the small-capital name HACK as the first heading under H, between Guibert and Hagen (F. Hack, Wahrscheinlichkeitsrechnung, Leipzig 1911); \"back\" cannot stand there"
+  - pdf_page: 477
+    where: "Simpson, T., second entry, (Miscellaneous tracts on some curious subjects, pp. ...)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: ocr
+    note: "at 300 dpi the second figure has the diagonal and crossbar of the 4 in \"4to\" on the same line, not the shape of the 1 in \"1757\"; both OCR readings give 64. 61-75 changed to 64-75"
+  - pdf_page: 459
+    where: "Borel, E., \"La Valeur practique du calcul des probabilités\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'La Valeur practique'
+    corrected: 'La Valeur pratique'
+    prints: '"practique"'
+    means: '"pratique"'
+    note: "the page clearly prints \"practique\"; the French word is \"pratique\" Left as printed: PreTeXt allows no note there."
+  - pdf_page: 462
+    where: "Czuber, E., Ditto entry, \"Vol. i. Warscheinlichkeitstheorie\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Warscheinlichkeitstheorie'
+    corrected: 'Wahrscheinlichkeitstheorie'
+    prints: '"Warscheinlichkeitstheorie"'
+    means: '"Wahrscheinlichkeitstheorie"'
+    note: "the h is missing; the word is spelled correctly everywhere else in the list Left as printed: PreTeXt allows no note there."
+  - pdf_page: 464
+    where: "Edgeworth, F. Y., \"Chance and Law.\" Hermathene (Dublin), 1884"
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Hermathene'
+    corrected: 'Hermathena'
+    prints: '"Hermathene"'
+    means: '"Hermathena"'
+    note: "the Dublin journal is Hermathena Left as printed: PreTeXt allows no note there."
+  - pdf_page: 466
+    where: "Galileo, G., \"Considerazioni sopra il giuoci dei dadi\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'il giuoci'
+    corrected: 'il giuoco'
+    prints: '"giuoci"'
+    means: '"giuoco"'
+    note: "the singular article \"il\" requires \"giuoco\" (the title is \"sopra il giuoco dei dadi\"). The next entry's \"intorno le stima\" stays as printed with its comment: \"la\" or \"alla\" would both mend it, so no single correction is certain Left as printed: PreTeXt allows no note there."
+  - pdf_page: 467
+    where: "entry heading \"Grellings, K.\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Grellings, K.'
+    corrected: 'Grelling, K.'
+    prints: '"Grellings"'
+    means: '"Grelling"'
+    note: "the author of this Abhandlungen der Friesschen Schule paper is Kurt Grelling; the small capitals clearly read GRELLINGS Left as printed: PreTeXt allows no note there."
+  - pdf_page: 467
+    where: "entry heading \"Hansdorff, F.\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Hansdorff, F.'
+    corrected: 'Hausdorff, F.'
+    prints: '"Hansdorff"'
+    means: '"Hausdorff"'
+    note: "a turned u; the author of these Leipziger Berichte papers is F. Hausdorff. The xml:id is left as it is Left as printed: PreTeXt allows no note there."
+  - pdf_page: 467
+    where: "Hartmann, E. von, \"Die Grundlage der Wahrscheinlichkeitsurteils\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'der Wahrscheinlichkeitsurteils'
+    corrected: 'des Wahrscheinlichkeitsurteils'
+    prints: '"der Wahrscheinlichkeitsurteils"'
+    means: '"des Wahrscheinlichkeitsurteils"'
+    note: "the genitive of the neuter noun takes \"des\" Left as printed: PreTeXt allows no note there."
+  - pdf_page: 471
+    where: "entry heading \"Mansions, P.\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Mansions, P.'
+    corrected: 'Mansion, P.'
+    prints: '"Mansions"'
+    means: '"Mansion"'
+    note: "the author of this Bulletin de l'Académie de Belgique paper is Paul Mansion Left as printed: PreTeXt allows no note there."
+  - pdf_page: 474
+    where: "Pearson, K., \"On further Methods of determining Correlation\" (Reviewed by G. U. Yale ...)"
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'G. U. Yale'
+    corrected: 'G. U. Yule'
+    prints: '"Yale"'
+    means: '"Yule"'
+    note: "G. U. Yule, who has his own entry on PDF 480 Left as printed: PreTeXt allows no note there."
+  - pdf_page: 475
+    where: "entry heading \"Pièron, H.\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'Pièron, H.'
+    corrected: 'Piéron, H.'
+    prints: '"Pièron"'
+    means: '"Piéron"'
+    note: "at 300 dpi the accent is clearly grave; the author's name is Henri Piéron Left as printed: PreTeXt allows no note there."
+  - pdf_page: 475
+    where: "Plaats, J. D. van der, \"... op medische statistick\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'medische statistick'
+    corrected: 'medische statistiek'
+    prints: '"statistick"'
+    means: '"statistiek"'
+    note: "the Dutch word is \"statistiek\" Left as printed: PreTeXt allows no note there."
+  - pdf_page: 476
+    where: "Quetelet, A., \"... des crimes qui se committent\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'se committent'
+    corrected: 'se commettent'
+    prints: '"committent"'
+    means: '"commettent"'
+    note: "the French verb is \"commettre\" Left as printed: PreTeXt allows no note there."
+summary: "Of the two findings, one was fixed: the Simpson page range on PDF 477 is 64-75, not 61-75. The other was rejected: \"Hack\" is a surname heading. I also checked several numbers on PDF 467 and 477 where the OCR disagreed with the transcription; the transcription matches the page in every case. Twelve misspellings that the transcriber had marked \"As printed\" are now marked for correction. Seven others stay as printed with their comments, because no single correction is certain or they are period spellings: Charkowv, intorno le stima, statischem, Bernouilli's, the two missing closing quotes, and the missing page numbers in Phil. Mag. vol. xxiii."
