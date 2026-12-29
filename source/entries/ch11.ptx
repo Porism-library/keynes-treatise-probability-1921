@@ -2,7 +2,535 @@
 <!-- Original: XI. The theory of groups, with special reference to logical consistence, inference, and logical priority -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The theory of groups, with special reference to logical consistence, inference, and logical priority</title>
-    <p>
-        Not yet transcribed (printed pages 123-132).
-    </p>
+
+    <!-- page 123 (PDF 143) -->
+    <!-- Original: 1. -->
+    <section xml:id="ch11-art-1">
+        <title/>
+        <p>
+            The Theory of Probability deals with the relation between two sets of propositions,
+            such that, if the first set is known to be true, the second can be known with the
+            appropriate degree of probability by argument from the first.<!-- Original: footnote 1, page 123 --><fn xml:id="ch11-fn-123-1">Or more strictly, <q>perception of which, together with knowledge of the first set, justifies an appropriate degree of rational belief about the second.</q></fn>
+            The relation, however, also exists when the first set is not known to be true and
+            is hypothetical.
+        </p>
+        <p>
+            In a symbolical treatment of the subject it is important that we should be free to
+            consider <em>hypothetical</em> premisses, and to take account of relations of
+            probability as existing between <em>any</em> pair of sets of propositions, whether
+            or not the premiss is actually part of knowledge.
+            But in acting thus we must be careful to avoid two possible sources of error.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch11-art-2">
+        <title/>
+        <p>
+            The first is that which is liable to arise wherever <em>variables</em> are
+            concerned.
+            This was mentioned in passing in § 18<!-- XREF: ch4, § 18 --> of
+            <xref ref="ch4" text="custom">Chapter IV.</xref>
+            We must remember that whenever we substitute for a variable some particular value
+            of it, this may so affect the relevant evidence as to modify the probability.
+            This danger is always present except where, as in the first half of
+            <xref ref="ch13" text="custom">Chapter XIII.</xref>, the conclusions respecting the
+            variable are <em>certain</em>.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch11-art-3">
+        <title/>
+        <p>
+            The second difficulty is of a different character.
+            Our premisses may be hypothetical and not actually the subject of knowledge.
+            But must they not be <em>possible</em> subjects of knowledge?
+            How are we to deal with hypothetical premisses which are self-contradictory or
+            formally inconsistent with themselves, and which cannot be the subject of rational
+            belief of any degree?
+        </p>
+        <!-- page 124 (PDF 144) -->
+        <p>
+            Whether or not a relation of probability can be held to exist between a conclusion
+            and a self-inconsistent premiss, it will be convenient to exclude such relations
+            from our scheme, so as to avoid having to provide for anomalies which can have no
+            interest in an account of the actual processes of valid reasoning.
+            Where a premiss is inconsistent with itself it cannot be required.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch11-art-4">
+        <title/>
+        <p>
+            Let us term the collection of propositions, which are logically involved in the
+            premisses in the sense that they follow from them, or, in other words, stand to
+            them in the relation of certainty,<!-- Original: footnote 1, page 124 --><fn xml:id="ch11-fn-124-1"><sq><m>a</m> can be inferred from <m>b</m>,</sq> <sq><m>a</m> follows from <m>b</m>,</sq> <sq><m>a</m> is certain in relation to <m>b</m>,</sq> <sq><m>a</m> is logically involved in <m>b</m>,</sq> I regard as equivalent expressions, the precise meaning of which will be defined in succeeding paragraphs. <sq><m>a</m> is implied by <m>b</m>,</sq> I use in a different sense, namely, in Mr. Russell's sense, as the equivalent of <sq><m>b</m> or not-<m>a</m>.</sq></fn>
+            the <term>group</term> specified by the premisses.
+            That is to say, we define a group as <em>containing</em> all the propositions
+            logically involved in any of the premisses or in any conjunction of them; and as
+            <em>excluding</em> all the propositions the contradictories of which are logically
+            involved in any of the premisses or in any conjunction of them.<!-- Original: footnote 2, page 124 --><fn xml:id="ch11-fn-124-2">For the conception of a <em>group</em>, and for many other notions and definitions in the course of this chapter<mdash/>those, for example, of a real group and of logical priority<mdash/>I am largely indebted to Mr. W. E. Johnson. The origination of the theory of groups is due to him.</fn>
+            To say, therefore, that a proposition follows from a premiss, is the same thing as
+            to say that it belongs to the group which the premiss specifies.
+        </p>
+        <p>
+            The idea of a <sq>group</sq> will then enable us to define <sq>logical
+            consistency.</sq>
+            If any part of the premisses specifies a group containing a proposition, the
+            contradictory of which is contained in a group specified by some other part, the
+            premisses are <term>logically inconsistent</term>; otherwise they are
+            <term>logically consistent</term>.
+            In short, premisses are inconsistent if a proposition <sq>follows from</sq> one part
+            of them, and its contradictory from another part.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch11-art-5">
+        <title/>
+        <p>
+            We have still, however, to make precise what we mean in this definition by one
+            proposition <em>following from</em> or being <em>logically involved in</em> the
+            truth of another.
+            We seem to intend by these expressions some kind of transition by means of a
+            <em>logical principle</em>.
+            A logical principle cannot be better defined, I think, than in terms of what in
+            Mr. Russell's <em>Logic of Implication</em> is termed a <term>formal
+            implication</term>.
+            <sq><m>p</m> implies <m>q</m></sq> is a formal implication if <sq>not-<m>p</m> or
+            <m>q</m></sq> is formally true; and a proposition is <term>formally true</term>, if
+            it is a value of a propositional function, in which all the constituents other
+            <!-- page 125 (PDF 145) -->
+            than the arguments are logical constants, and of which all the values are true.
+        </p>
+        <p>
+            We might define a <em>group</em> in such a way that all logical principles belonged
+            to every group.
+            In this case <em>all</em> formally true propositions would belong to every group.
+            This definition is logically precise and would lead to a coherent theory.
+            But it possesses the defect of not closely corresponding to the methods of
+            reasoning we actually employ, because all logical principles are not in fact known
+            to us.
+            And even in the case of those which we do know, there seems to be a logical order
+            (to which on the above definition we cannot give a sense) amongst propositions,
+            which are about logical constants and are formally true, just as there is amongst
+            propositions which are not formally true.
+            Thus, if we were to assume the premisses in every argument to include all formally
+            true propositions, the sphere of probable argument would be limited to what (in
+            contradistinction to formally true propositions) we may term <term>empirical
+            propositions</term>.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch11-art-6">
+        <title/>
+        <p>
+            For this reason, therefore, I prefer a narrower definition<mdash/>which shall
+            correspond more exactly to what we seem to mean when we say that one proposition
+            follows from another.
+            Let us define a <term>group</term> of propositions as a set of propositions such
+            that:
+            <ol marker="(i.)">
+                <li>
+                    if the proposition <sq><m>p</m> is formally true</sq> belongs to the group,
+                    all propositions which are instances of the same formal propositional
+                    function also belong to it;
+                </li>
+                <li>
+                    if the proposition <m>p</m> and the proposition <sq><m>p</m> implies
+                    <m>q</m></sq> both belong to it, then the proposition <m>q</m> also belongs
+                    to it;
+                </li>
+                <li>
+                    if any proposition <m>p</m> belongs to it, then the contradictory of
+                    <m>p</m> is excluded from it.
+                </li>
+            </ol>
+        </p>
+        <p>
+            According to this definition all processes of certain inference are wholly
+            composed of steps each of which is of one of two simple types (and if we like we
+            might perhaps regard the first as comprehending the other).
+            I do not feel certain that these conditions may not be narrower than what we mean
+            when we say that one proposition follows from another.
+            But it is not necessary for the purpose of defining a group, to dogmatise as to
+            whether any other additional methods of inference are, or are not, open to us.
+            If we define a group as the propositions logically involved in the premisses in the
+            above sense, and prescribe that the premisses of an argument in probability must
+            specify a group not <em>less</em> extensive than this, we are placing the
+            <em>minimum</em> amount of restriction upon
+            <!-- page 126 (PDF 146) -->
+            the form of our premisses.
+            If, sometimes or as a rule, our premisses in fact include some more powerful
+            principle of argument, so much the better.
+        </p>
+        <p>
+            In the formal rules of probability which follow, it will be postulated that the set
+            of propositions, which form the premiss of any argument, must not be inconsistent.
+            The premiss must, that is to say, specify a <sq>group</sq> in the sense that no part
+            of the premiss must exclude a proposition which follows from another part.
+            But for this purpose we do not need to dogmatise as to what the
+            <em>criterion</em> is of inference or certainty.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch11-art-7">
+        <title/>
+        <p>
+            It will be convenient at this point to define a term which expresses the relation
+            converse to that which exists between a set of propositions and the group which
+            they specify.
+            The propositions <m>p_1 p_2 \ldots p_n</m> are said to be
+            <term>fundamental</term> to the group <m>h</m> if (i.) they themselves belong to the
+            group (which involves their being consistent with one another); (ii.) if between
+            them they completely specify the group; and (iii.) if none of them belong to the
+            group specified by the rest (for if <m>p_r</m> belongs to the group specified by
+            the rest, this term is redundant).
+        </p>
+        <p>
+            When the fundamental set is <em>uniquely</em> determined, a group <m>h'</m> is a
+            <term>sub-group</term> to the group <m>h</m>, if the set fundamental to <m>h'</m> is
+            included in the set fundamental to <m>h</m>.
+        </p>
+        <p>
+            Logically there can be more than one distinct set of propositions fundamental to a
+            given group; and some extra-logical test must be applied before the fundamental set
+            is determined uniquely.
+            On the other hand, a group is completely determined when the constituent
+            propositions of the fundamental set are given.
+            Further, any consistent set of propositions evidently specifies some group,
+            although such a set may contain propositions <em>additional</em> to those which are
+            fundamental to the group it specifies.
+            It is clear also that only one group can be specified by a given set of consistent
+            propositions.
+            The members of a group are, we may say, <em>rationally bound up</em> with the set
+            of propositions fundamental to it.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch11-art-8">
+        <title/>
+        <p>
+            If Mr. Bertrand Russell is right, the whole of pure mathematics and of formal logic
+            follows, in the sense defined above, from a small number of primitive propositions.
+            The group, therefore, which is specified by these primitive propositions, includes
+            the most remote deductions not only amongst those known to mathematicians, but
+            amongst those which time
+            <!-- page 127 (PDF 147) -->
+            and skill have not yet served to solve.
+            If we define certainty in a logical and not a psychological sense, it seems
+            necessary, if our premisses include the essential axioms, to regard as certain all
+            propositions which follow from these, whether or not they are known to us.
+            Yet it seems as if there must be some logical sense in which unproved mathematical
+            theorems<mdash/>some of those, for instance, which deal with the theory of
+            numbers<mdash/><!-- The second dash is faint on the page; read as a dash, matching the first. -->can
+            be likely or unlikely, and in which a proposition of this kind, which has been
+            suggested to us by analogy or supported by induction, can possess an intermediate
+            degree of probability.
+        </p>
+        <p>
+            There can be no doubt, I think, that the logical relation of certainty does exist
+            in these cases in which lack of skill or insight prevents our apprehending it, in
+            spite of the fact that sufficient premisses, including sufficient logical
+            principles, are known to us.
+            In these cases we must say, what we are not permitted to say when the indeterminacy
+            arises from lack of premisses, that the probability is <em>unknown</em>.
+            There is still a sense, however, in which in such a case the knowledge we actually
+            possess can be, in a logical sense, only probable.
+            While the relation of certainty exists between the fundamental axioms and every
+            mathematical hypothesis (or its contradictory), there are other data in relation to
+            which these hypotheses possess intermediate degrees of probability.
+            If we are unable through lack of skill to discover the relation of probability
+            which an hypothesis does in fact bear towards one set of data, this set is
+            practically useless, and we must fix our attention on some other set in relation to
+            which the probability is not unknown.
+            When Newton held that the binomial theorem possessed for empirical reasons
+            sufficient probability to warrant a further investigation of it, it was not in
+            relation to the axioms of mathematics, whether he knew them or not, that the
+            probability existed, but in relation to his empirical evidence combined, perhaps,
+            with <em>some</em> of the axioms.
+            There is, in short, an exception to the rule that we must always consider the
+            probability of any conclusion in relation to the whole of the data in our
+            possession.
+            When the relation of the conclusion to the whole of our evidence cannot be known,
+            then we must be guided by its relation to some part of the evidence.
+            When, therefore, in later chapters I speak of a formal proposition as possessing an
+            intermediate degree of probability, this will always be in relation
+            <!-- page 128 (PDF 148) -->
+            to evidence from which the proposition does not logically follow in the sense
+            defined in <xref ref="ch11-art-6" text="custom">§ 6</xref>.
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="ch11-art-9">
+        <title/>
+        <p>
+            It follows from the preceding definitions that a proposition is
+            <term>certain</term> in relation to a given premiss, or, in other words,
+            <term>follows from</term> this premiss if it is included in the group which that
+            premiss specifies.
+            It is <term>impossible</term> if it is excluded from the group<mdash/>if, that is
+            to say, its contradictory follows from the premiss.
+            We often say, somewhat loosely, that two propositions are contradictory to one
+            another, when they are inconsistent in the sense that, relative to our evidence,
+            they cannot belong to the same group.
+            On the other hand, a proposition, which is not itself included in the group
+            specified by the premiss and whose contradictory is not included either, has in
+            relation to the premiss an intermediate degree of probability.
+        </p>
+        <p>
+            If <m>a</m> follows from <m>h</m> and is, therefore, included in the group specified
+            by <m>h</m>, this is denoted by <m>a/h=1</m>.
+            The relation of certainty, that is to say, is denoted by the symbol of unity.
+            The reason why this notation is useful and has been adopted by common consent will
+            appear when the meaning of the <em>product</em> of a pair of relations of
+            probability has been explained.
+            If we represent the relation of certainty by <m>\gamma</m> and any other
+            probability by <m>\alpha</m>, the product <m>\alpha\,.\,\gamma=\alpha</m>.
+            Similarly, if <m>a</m> is excluded from the group specified by <m>h</m> and is
+            impossible in relation to it, this is denoted by <m>a/h=0</m>.
+            The use of the symbol zero to denote impossibility arises out of the fact that, if
+            <m>\omega</m> denotes impossibility and <m>\alpha</m> any other relation of
+            probability, then, in the senses of multiplication and addition to be defined
+            later, the product <m>\alpha\,.\,\omega=\omega</m>, and the sum
+            <m>\alpha+\omega=\alpha</m>.
+            Lastly, if <m>a</m> is not included in the group specified by <m>h</m>, this is
+            written <m>a/h\neq 1</m> or <m>a/h\lt 1</m>; and if it is not excluded, this is
+            written <m>a/h\neq 0</m> or <m>a/h\gt 0</m>.
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="ch11-art-10">
+        <title/>
+        <p>
+            The theory of groups now enables us to give an account, with the aid of some
+            further conceptions, of logical priority and of the true nature of inference.
+            The groups, to which we refer the arguments by which we actually reason, are not
+            arbitrarily chosen.
+            They are determined by those propositions of which we have direct knowledge.
+            Our group of reference is specified by those direct judgments in which we
+            personally <em>rationally certify</em> the truth of some propositions and the
+            falsity of others.
+            So long as it is undetermined, or not determined uniquely, which propositions are
+            fundamental, it is not possible to discover
+            <!-- page 129 (PDF 149) -->
+            a necessary order amongst propositions or to show in what way a true proposition
+            <sq>follows from</sq> one true premiss rather than another.
+            But when we have determined what propositions are fundamental, by selecting those
+            which we know directly to be true, or in some other way, then a meaning can be
+            attached to priority and to the distinction between inference and implication.
+            When the propositions which we know directly are given, there is a logical order
+            amongst those other propositions which we know indirectly and by argument.
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="ch11-art-11">
+        <title/>
+        <p>
+            It will be useful to distinguish between those groups which are hypothetical and
+            those of which the fundamental set is known to be true.
+            We will term the former <term>hypothetical groups</term>, and the latter
+            <term>real groups</term>.
+            To the real group, which contains <em>all</em> the propositions which are known to
+            be true, we may assign the old logical term <term>Universe of Reference</term>.
+            While knowledge is here taken as the criterion of a real group, what follows will be
+            equally valid whatever criterion is taken, so long as the fundamental set is in
+            some manner or other determined uniquely.
+        </p>
+        <p>
+            If it is impossible for us to know a proposition <m>p</m> except by inference from
+            a knowledge of <m>q</m>, so that we cannot know <m>p</m> to be true unless we
+            already know <m>q</m>, this may be expressed by saying that <sq><m>p</m> requires
+            <m>q</m>.</sq>
+            More precisely <term>requirement</term> is defined as follows:
+        </p>
+        <p>
+            <m>p</m> <term>does not require</term> <m>q</m> if there is some real group to which
+            <m>p</m> belongs and <m>q</m> does not belong, <em>i.e.</em> if there is a real
+            group <m>h</m> such that <m>p/h=1</m>, <m>q/h\neq 1</m>; hence
+        </p>
+        <p>
+            <m>p</m> <term>requires</term> <m>q</m> if there is <em>no</em> real group to which
+            <m>p</m> belongs and <m>q</m> does not belong.
+        </p>
+        <p>
+            <m>p</m> <term>does not require</term> <m>q</m> <term>within the group</term>
+            <m>h</m>, if the group <m>h</m>, to which <m>p</m> belongs, contains a
+            subgroup<!-- Original: footnote 1, page 129 --><fn xml:id="ch11-fn-129-1">Subgroups have only been defined, it must be noticed (see <xref ref="ch11-art-7" text="custom">§ 7</xref> above) when the fundamental set of the group has been, in some way, uniquely determined.<!-- This footnote is very faint in the scan; read at 600 dpi with the library's text layer beside it. --></fn>
+            <m>h'</m> to which <m>p</m> belongs and <m>q</m> does not belong; <em>i.e.</em> if
+            there is a group <m>h'</m> such that <m>h'/h=1</m>, <m>p/h'=1</m>,
+            <m>q/h'\neq 1</m>.
+            This reduces to the proposition next but one above if <m>h</m> is the Universe of
+            Reference.
+            In <xref ref="ch11-art-13" text="custom">§ 13</xref> these definitions will be
+            generalised to cover intermediate degrees of probability.
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="ch11-art-12">
+        <title/>
+        <p>
+            Inference and logical priority can be defined in terms of requirement and real
+            groups.
+            It is convenient to distinguish two types of inference corresponding to
+            hypothetical and real
+            <!-- page 130 (PDF 150) -->
+            groups<mdash/><em>i.e.</em> to cases where the argument is only hypothetical, and
+            cases where the conclusion can be asserted:
+        </p>
+        <!-- Run-in head "Hypothetical Inference.—" -->
+        <definition xml:id="ch11-def-hypothetical-inference">
+            <title>Hypothetical Inference</title>
+            <statement>
+                <p>
+                    <sq>If <m>p</m>, <m>q</m>,</sq> which may also be read <sq><m>q</m> is
+                    hypothetically inferrible from <m>p</m>,</sq> means that there is a real
+                    group <m>h</m> such that <m>q/ph=1</m>, and
+                    <m>q/h\neq 1</m><!-- The sign is worn on the page (only part of the "=" and its stroke show); read as the not-equal sign of q/h'≠1 below and of § 11. -->.
+                    In order that this may be the case, <m>ph</m> must specify a group;
+                    <em>i.e.</em> <m>p/h\neq 0</m>, or in other words <m>p</m> must not be
+                    excluded from <m>h</m>.
+                    Hypothetical inference is also equivalent to: <sq><m>p</m> implies
+                    <m>q</m>,</sq> and <sq><m>p</m> implies <m>q</m></sq> does not require
+                    <sq><m>q</m>.</sq>
+                    In other words, <m>q</m> is hypothetically inferrible from <m>p</m>, if we
+                    know that <m>q</m> is true or <m>p</m> is false and if we can know this
+                    without first knowing either that <m>q</m> is true or that <m>p</m> is
+                    false.
+                </p>
+            </statement>
+        </definition>
+        <!-- Run-in head "Assertoric Inference.—" -->
+        <definition xml:id="ch11-def-assertoric-inference">
+            <title>Assertoric Inference</title>
+            <statement>
+                <p>
+                    <sq><m>p\therefore q</m>,</sq> which may be read <sq><m>p</m> therefore
+                    <m>q</m></sq> or <sq><m>q</m> may be asserted by inference from
+                    <m>p</m>,</sq> means that <sq>if <m>p</m>, <m>q</m></sq> is true, and in
+                    addition <sq><m>p</m></sq> belongs to a real group; <em>i.e.</em> there are
+                    proper groups <m>h</m> and <m>h'</m> such that <m>p/h=1</m>,
+                    <m>q/ph'=1</m>, <m>q/h'\neq 1</m>, and <m>p/h'\neq 0</m>.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            <m>p</m> <term>is prior to</term> <m>q</m> when <m>p</m> does not require <m>q</m>,
+            and <m>q</m> requires <m>p</m>, when, that is to say, we can know <m>p</m> without
+            knowing <m>q</m>, but not <m>q</m> unless we first know <m>p</m>.
+        </p>
+        <p>
+            <m>p</m> <term>is prior to</term> <m>q</m> <term>within the group</term> <m>h</m>
+            when <m>p</m> does not require <m>q</m> within the group, and <m>q</m> does require
+            <m>p</m> within the group.
+        </p>
+        <p>
+            It follows from this and from the preceding definitions that, if a proposition is
+            fundamental in the sense that we can only know it directly, there is no proposition
+            prior to it; and, more generally, that, if a proposition is fundamental to a given
+            group, there is no proposition prior to it within the group.
+        </p>
+    </section>
+
+    <!-- Original: 13. -->
+    <section xml:id="ch11-art-13">
+        <title/>
+        <p>
+            We can now apply the conception of requirement to intermediate degrees of
+            probability.
+            The notation adopted is, it will be remembered, as follows:
+        </p>
+        <p>
+            <m>p/h=\alpha</m> means that the proposition <m>p</m> has the probable relation of
+            degree <m>\alpha</m> to the proposition <m>h</m>; while it is postulated that
+            <m>h</m> is self-consistent and therefore specifies a group.
+        </p>
+        <p>
+            <m>p/h=1</m> means that <m>p</m> follows from <m>h</m> and is, therefore, included
+            in the group specified by <m>h</m>.
+        </p>
+        <p>
+            <m>p/h=0</m> means that <m>p</m> is excluded from the group specified by <m>h</m>.
+        </p>
+        <p>
+            If <m>h</m> specifies the Universe of Reference, <em>i.e.</em> if its group
+            comprehends the whole of our knowledge, <m>p/h</m> is called <term>the absolute
+            probability of <m>p</m></term>, or (for short) <term>the probability of
+            <m>p</m></term>; and if <m>p/h=1</m> and <m>h</m> specifies any real group, <m>p</m>
+            is said to be <term>absolutely certain</term>
+            <!-- page 131 (PDF 151) -->
+            or (for short) <term>certain</term>.
+            Thus <m>p</m> is <sq>certain</sq> if it is a member of a real group, and a
+            <sq>certain</sq> proposition is one which we know to be true.
+            Similarly if <m>p/h=0</m> under the same conditions, <m>p</m> is <term>absolutely
+            impossible</term>, or (for short) <term>impossible</term>.
+            Thus an <sq>impossible</sq> proposition is one which we know to be false.
+        </p>
+        <p>
+            The definition of requirement, when it is generalised so as to take account of
+            intermediate degrees of probability, becomes, it will be seen, equivalent to that
+            of relevance:
+        </p>
+        <p>
+            <term>The probability of <m>p</m> does not require <m>q</m> within the group
+            <m>h</m></term>, if there is a subgroup <m>h'</m> such that, for every subgroup
+            <m>h''</m> which includes <m>h'</m> and is included in <m>h</m> (<em>i.e.</em>
+            <m>h'/h''=1</m>, <m>h''/h=1</m>), <m>p/h''=p/h'</m>, and
+            <m>q/h'\neq q/h</m><!-- UNREADABLE: PDF page 151, the last relation sign of this definition, in "q/h' ... q/h": this line is very faint and the sign shows only as a short dash and a speck; read as not-equal, which the sense requires (the generalisation of q/h'≠1 in § 11) and which the library's text layer ("•*", not "=") supports. The slashes in "h'/h''" and "p/h''" are also lost in the print; supplied. -->.
+        </p>
+        <p>
+            When <m>p</m> is included in the group <m>h</m>, this definition reduces to the
+            definition of requirement given in <xref ref="ch11-art-11" text="custom">§ 11</xref>.
+        </p>
+    </section>
+
+    <!-- Original: 14. -->
+    <section xml:id="ch11-art-14">
+        <title/>
+        <p>
+            The importance of the theory of groups arises as soon as we admit that there are
+            <em>some</em> propositions which we take for granted without argument, and that all
+            arguments, whether demonstrative or probable, consist in the relating of other
+            conclusions to these as premisses.
+        </p>
+        <p>
+            The particular propositions, which are in fact fundamental to the Universe of
+            Reference, vary from time to time and from person to person.
+            Our theory must also be applicable to hypothetical Universes.
+            Although a particular Universe of Reference may be defined by considerations which
+            are partly psychological, when once the Universe is given, our theory of the
+            relation in which other propositions stand towards it is entirely logical.
+        </p>
+        <p>
+            The formal development of the theory of argument from imposed and limited
+            premisses, which is attempted in the following chapters, resembles in its general
+            method other parts of formal logic.
+            We seek to establish implications between our primitive axioms and the derivative
+            propositions, without specific reference to what particular propositions are
+            fundamental in our actual Universe of Reference.
+        </p>
+        <p>
+            It will be seen more clearly in the following chapters that the laws of inference
+            are the laws of probability, and that the former is a particular case of the
+            latter.
+            The relation of a proposition to a group depends upon the relevance to it of the
+            group, and a group is relevant in so far as it contains a necessary or sufficient
+            condition of the proposition, or a necessary or sufficient condition of a necessary
+            or sufficient condition, and so on; a condition
+            <!-- page 132 (PDF 152) -->
+            being <term>necessary</term> if every hypothetical group, which includes the proposition
+            together with the Universe of Reference, includes the condition, and <term>sufficient</term> if
+            every hypothetical group, which includes the condition together with the Universe of
+            Reference, includes the proposition.
+        </p>
+    </section>
 </chapter>
