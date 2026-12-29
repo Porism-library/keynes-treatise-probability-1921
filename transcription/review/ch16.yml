@@ -1,0 +1,73 @@
+entry: ch16
+decisions:
+  - pdf_page: 190
+    where: "§ 7, second paragraph on the page: \"I will do more than refer\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The full-size photograph (zoom p190-domore-zoom) shows \"I will do more than refer\" clearly, with even word spacing and no trace of a dropped or damaged word, so what the page prints is settled. What it cannot settle is whether the author meant \"no more than\": that rests on the sense alone (\"therefore\", the subject being left to Chapter XXIX), not on anything printed, and the article then gives a detailed proof, so \"little more than\" is also possible. A word left out that could be repaired in more than one way is not a certain slip. The text keeps what the page prints; a person must decide whether to correct it to \"no more than\" or keep it with the note."
+    reading: 1
+    reader_note: 'The original prints "I will do more than refer". The word "therefore" suggests that "I will do no more than refer" was meant, since the subject is left to Chapter XXIX.'
+  - pdf_page: 195
+    where: "§ 11, last paragraph: \"he only give explanations\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'he only give'
+    corrected: 'he only gives'
+    prints: '"give"'
+    means: '"gives"'
+    note: "The page image is clear: \"but he only give explanations\". The subject is \"he\", so the verb must be \"gives\"."
+  - pdf_page: 201
+    where: "§ 16, last paragraph: \"either of b or of b_1\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'b_1'
+    corrected: 'b_2'
+    prints: '$b_1$'
+    means: '$b_2$'
+    reason: 'The text defines no $b_1$. The witness who asserts $b$ is $b_2$, and the sentence before requires $a$ to be irrelevant to "the assertion of the other by a witness", that is, to $b_2$.'
+    note: "The page prints b_1, and the transcriber zoomed it at 1000 dpi. The entry defines only a_1 (X_1 asserts a) and b_2 (X_2 asserts b). The conditions a/a_1bb_2h = a/a_1h and b/a_1b_2h = b/b_2h, and \"each of them irrelevant to the fact of the assertion of the other\", need a to be irrelevant to b and to b_2. b_2 is the only defined symbol that fits."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 202
+    where: "§ 17, display after \"their assertion is true is\", last denominator"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'a_2/a_1\bar{a}h\cdot(1-x_2)'
+    corrected: 'a_2/a_1\bar{a}h\cdot(1-x_1)'
+    prints: '$a_2/a_1\bar{a}h \cdot (1-x_2)$'
+    means: '$a_2/a_1\bar{a}h \cdot (1-x_1)$'
+    reason: 'The term is $a_2\bar{a}/a_1h = a_2/a_1\bar{a}h \cdot \bar{a}/a_1h$, and $\bar{a}/a_1h = 1 - a/a_1h = 1 - x_1$. The condition that follows, $(a_2/a_1ah)/(a_2/a_1\bar{a}h) = x_2/(1-x_2)$, gives the conventional formula only with $1 - x_1$ here.'
+    note: "The page clearly prints (1 - x_2), and the transcriber confirmed it at 1200 dpi. The numerator a_2a/a_1h = a_2/a_1ah . x_1, the same term in the denominator uses x_1, and ā/a_1h = 1 - x_1. Nothing later relies on x_2 here."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 203
+    where: "§ 18, \"We require a/a_1h_2h_2.\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'a/a_1h_2h_2'
+    corrected: 'a/a_1h_1h_2'
+    prints: '$a/a_1h_2h_2$'
+    means: '$a/a_1h_1h_2$'
+    reason: 'The probability required is that of $a$ on both bodies of evidence, $h_1$ and $h_2$, which the display that follows computes as $a/a_1h_1h_2$.'
+    note: "Earlier a question about a faint subscript. The full-size photograph (zooms p203-require-zoom, p203-require-subs) shows both subscripts of h as a clear 2: a curved head on a flat foot, the same shape as the 2 of x_2 and of h_2 on this page (p203-x1-or-x2, p203-ah1h2-compare), and unlike the upright 1 with flag and foot serif of a_1 in the same formula and of a_1/h_1 (p203-x1-a1h1-compare). The entry was right about the page, so the READING mark, reading and reader note are taken out and the \"As printed (faint)\" comment is replaced by CORRECTED 4. h_2h_2 repeats one body of evidence; the next display computes a/a_1h_1h_2, and h_1 for the first h_2 is the only change that fits."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 204
+    where: "§ 19, display defining credibility and the formula in the next line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ['\alpha\sqrt{x/h}\cdot\bar{x}/h', '\alpha\sqrt{x/h\cdot\bar{x}/h}']
+    note: "Earlier a question. The full-size photograph shows a vinculum in both places. In the display (zoom p204-display-radical3) it is faint and starts a little above the radical sign, but it runs from over the x to past the final h. In the next line (p204-inline-radical3) it is dark and runs from the radical over x/h . x̄/h to the end of the final h. The two agree. This rests on the page, not on the sense (although the sense, symmetric in x and x̄, agrees). Both are corrected to \\alpha\\sqrt{x/h\\cdot\\bar{x}/h}. The READING mark, reading and reader note are taken out, and the comment calling the display's radical bare is corrected."
+summary: "One reviewer, six findings. Four slips of the original are set out for correction: \"give\" for \"gives\" on PDF 195, b_1 for b_2 on PDF 201, (1 - x_2) for (1 - x_1) on PDF 202, and, now that the full-size photograph shows a clear 2, a/a_1h_2h_2 for a/a_1h_1h_2 on PDF 203. The photograph settled the radical on PDF 204: it covers the whole product, now fixed in both places. One question remains, with a reader note: the missing \"no\" on PDF 190, where the page clearly prints \"do more than refer\" and only the sense suggests otherwise."

@@ -283,7 +283,7 @@
         <p>
             This point is discussed at some length in <xref ref="ch29" text="custom">Chapter
             XXIX.</xref> and further examples will be given there.
-            In this chapter, therefore, I will do more than refer to an investigation by
+            In this chapter, therefore, I will do more than refer<fn xml:id="ch16-reading-1">The original prints <q>I will do more than refer</q>. The word <q>therefore</q> suggests that <q>I will do no more than refer</q> was meant, since the subject is left to Chapter XXIX. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/26" visual="the question on GitHub">See the question on GitHub</url></fn> to an investigation by
             Laplace and to one real and one supposed fallacy of Independence of a type with
             which we shall not be concerned in <xref ref="ch29" text="custom">Chapter
             XXIX.</xref>
@@ -556,9 +556,8 @@
             probabilités de l'évènement prises de chacune de ces causes.</foreign></q>
         </p>
         <p>
-            He speaks as if he intended to prove this principle, but he only give explanations
+            He speaks as if he intended to prove this principle, but he only gives<fn xml:id="ch16-corrected-1">The original prints <q>give</q>, an apparent typo.</fn> explanations
             and instances without proof.
-            <!-- As printed: "he only give"; "gives" is meant. -->
             The principle is not strictly true in the form in which he enunciates it, as will be
             seen on reference to <xref ref="ch14-thm-38" text="custom">theorems (38)</xref> of
             <xref ref="ch14" text="custom">Chapter XIV.</xref>; and the omission of the
@@ -849,9 +848,7 @@
             asserted by the witnesses, should be irrelevant to one another and also each of them
             irrelevant to the fact of the assertion of the other by a witness.
             If a knowledge of <m>a</m> affects the probability either of <m>b</m> or of
-            <m>b_1</m>, it is evident that the formula breaks down.
-            <!-- As printed: "or of b_1" (the subscript is clearly 1 at 1000 dpi); the assertion of
-                 b by the other witness is b_2, so b_2 seems meant. -->
+            <m>b_2</m><fn xml:id="ch16-corrected-2">The original prints <m>b_1</m>, an apparent misprint. The text defines no <m>b_1</m>. The witness who asserts <m>b</m> is <m>b_2</m>, and the sentence before requires <m>a</m> to be irrelevant to <q>the assertion of the other by a witness</q>, that is, to <m>b_2</m>.</fn>, it is evident that the formula breaks down.
             In the one extreme case, where the assertions of the two contradict one another,
             <m>ab/a_1b_2h=0</m>.
             In the other extreme, where the two agree in the same assertion, <em>i.e.</em> where
@@ -898,13 +895,11 @@
             <m>a</m> is, in fact, true or false, as the case may be.
         </p>
         <p>
-            The probability that, if the witnesses agree, their assertion is true is
+            The probability that, if the witnesses agree, their assertion is true is<fn xml:id="ch16-corrected-3">The original prints <m>a_2/a_1\bar{a}h \cdot (1-x_2)</m>, an apparent misprint. The term is <m>a_2\bar{a}/a_1h = a_2/a_1\bar{a}h \cdot \bar{a}/a_1h</m>, and <m>\bar{a}/a_1h = 1 - a/a_1h = 1 - x_1</m>. The condition that follows, <m>(a_2/a_1ah)/(a_2/a_1\bar{a}h) = x_2/(1-x_2)</m>, gives the conventional formula only with <m>1 - x_1</m> here.</fn>
             <md>
                 <mrow>a/a_1a_2h=m_1/a_1a_2h=\frac{m_1a_2/a_1h}{a_2/a_1h}</mrow>
-                <mrow>=\frac{a_2/a_1m_1h\cdot m_1/a_1h}{a_2a/a_1h+a_2\bar{a}/a_1h}=\frac{a_2/a_1ah\cdot x_1}{a_2/a_1ah\cdot x_1+a_2/a_1\bar{a}h\cdot(1-x_2)}\text{.}</mrow>
+                <mrow>=\frac{a_2/a_1m_1h\cdot m_1/a_1h}{a_2a/a_1h+a_2\bar{a}/a_1h}=\frac{a_2/a_1ah\cdot x_1}{a_2/a_1ah\cdot x_1+a_2/a_1\bar{a}h\cdot(1-x_1)}\text{.}</mrow>
             </md>
-            <!-- As printed: "(1 - x_2)" in the last denominator (confirmed at 1200 dpi); since
-                 ā/a_1h = 1 - x_1, "(1 - x_1)" seems meant. -->
             If this is to be equal to <m>\dfrac{x_1x_2}{x_1x_2+(1-x_1)(1-x_2)}</m>, we must have
             <md>
                 <mrow>\frac{a_2/a_1ah}{a_2/a_1\bar{a}h}=\frac{x_2}{1-x_2}\text{.}</mrow>
@@ -976,9 +971,7 @@
             Do we mean by the witness's credibility <m>x_1</m> or <m>x_2</m>?
         </p>
         <p>
-            We require <m>a/a_1h_2h_2</m>.
-            <!-- As printed (faint): "a/a_1h_2h_2", the first subscript of h shaped like a 2; the
-                 display below, a/a_1h_1h_2, seems meant. -->
+            We require <m>a/a_1h_1h_2</m><fn xml:id="ch16-corrected-4">The original prints <m>a/a_1h_2h_2</m>, an apparent misprint. The probability required is that of <m>a</m> on both bodies of evidence, <m>h_1</m> and <m>h_2</m>, which the display that follows computes as <m>a/a_1h_1h_2</m>.</fn>.
         </p>
         <p>
             Let <m>a_1/\bar{a}h_1=r</m>, <em>i.e.</em> the probability, apart from our special
@@ -1015,12 +1008,11 @@
             define A's <term>credibility</term> for <m>x</m> as <m>\alpha</m>, where
             <m>\alpha</m> is given by the equation
             <md>
-                <mrow>x/ah=x/h+\alpha\sqrt{x/h}\cdot\bar{x}/h\text{;}</mrow>
+                <mrow>x/ah=x/h+\alpha\sqrt{x/h\cdot\bar{x}/h}\text{;}</mrow>
             </md>
-            <!-- The radical of the display has no overline; in the same expression in the next
-                 line the overline covers x/h only, and both are written so. A reviewer may judge
-                 whether sqrt{x/h . x̄/h} is meant. -->
-            so that <m>\alpha\sqrt{x/h}\cdot\bar{x}/h</m> measures the amount by which A's
+            <!-- In the full-size photograph the overline of both radicals (the display's is faint)
+                 runs over the whole product x/h . x̄/h. -->
+            so that <m>\alpha\sqrt{x/h\cdot\bar{x}/h}</m> measures the amount by which A's
             assertion of <m>x</m> increases its probability.
             <!-- The credibility is printed as a letter wider and rounder than the italic a of
                  "a represents the fact of A's testimony", with no tail, so it is read as alpha
