@@ -2,7 +2,477 @@
 <!-- Original: XV. Numerical measurement and approximation of probabilities -->
 <chapter xml:id="ch15" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Numerical measurement and approximation of probabilities</title>
-    <p>
-        Not yet transcribed (printed pages 158-163).
-    </p>
+    <!-- The definitions continue the numbering of Chapter XIV (XV., XVI.), the axiom that of
+         Chapter XII ((i.)-(vi.)), and the propositions that of Chapters XIII and XIV; each is
+         set, as there, as a block titled with its printed label. The mathematics of PDF 179
+         and of the second half of PDF 183 is printed very faint in the scan; where a sign or a
+         letter is not visible it is supplied from the visible pattern, the library's OCR and
+         the working, and a comment says so. Running heads on PDF 179, 181 and 183 read
+         "CH. XV FUNDAMENTAL THEOREMS"; they are left out like all running heads. -->
+
+    <!-- page 158 (PDF 178) -->
+    <!-- Original: 1. -->
+    <section xml:id="ch15-art-1">
+        <title/>
+        <p>
+            The possibility of numerical measurement, mentioned at the close of
+            <xref ref="ch3" text="custom">Chapter III.</xref>, arises out of the Addition
+            Theorem <xref ref="ch14-thm-24-1" text="custom">(24.1)</xref>.
+            In introducing the definitions and the axiom, which are required in order to make
+            the convention of numerical measurement operative, we may appear, as in the case of
+            the original definitions of Addition and Multiplication, to be arguing in an
+            artificial way.
+            This appearance is due, here as in <xref ref="ch12" text="custom">Chapter
+            XII.</xref>, to our having given the names of addition and multiplication to certain
+            processes of compounding probabilities <em>in advance of</em> postulating that the
+            processes in question have the properties commonly associated with these names.
+            As common sense is hasty to impute the properties as soon as it hears the names, it
+            may overlook the necessity of formally introducing them.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch15-art-2">
+        <title/>
+        <!-- Each definition is printed as a line headed by a Roman numeral, with "Def." at the
+             right margin; set, as in Chapters XII and XIV, as a definition titled with the
+             numeral, with "Def." as the tag of its display. -->
+        <p>
+            The definitions and the axiom which are needed in order to give a meaning to
+            numerical measurement are the following:<mdash/>
+        </p>
+        <!-- Original: XVII. -->
+        <definition xml:id="ch15-def-XVII">
+            <title>XVII</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>a/h+\bigl\{a/h+\bigl[a/h+(a/h+\dots r\text{ terms})\bigr]\bigr\}=r\cdot a/h\text{.} \tag*{Def.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: XVIII. -->
+        <definition xml:id="ch15-def-XVIII">
+            <title>XVIII</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\text{If } r\cdot a/h=b/f\text{, then } a/h=\frac{1}{r}\cdot b/f\text{.} \tag*{Def.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </definition>
+        <!-- Original: XIX. -->
+        <definition xml:id="ch15-def-XIX">
+            <title>XIX</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\text{If } b/f=q\cdot c/g\text{, then } \frac{1}{r}\cdot b/f=\frac{q}{r}c/g\text{.} \tag*{Def.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Thus if <m>b/h=a/h+a/h+\dots</m> to <m>r</m> terms, then the probability <m>b/h</m>
+            is said to be <term><m>r</m> times</term> the probability <m>a/h</m>; hence if
+            <m>ab/h=0</m> and <m>a/h=b/h</m>, the probability <m>(a+b)/h</m> is <em>twice</em>
+            the probability <m>a/h</m>.
+            If <m>a</m> and <m>b</m> are exhaustive as well as exclusive alternatives relatively
+            to <m>h</m>, so that <m>(a+b)/h=1</m>, since we take the relation of certainty as
+            our unit, then <m>a/h=b/h=\frac{1}{2}</m>.
+        </p>
+        <p>
+            We also need the following axiom postulating the existence of relations of
+            probability corresponding to all proper fractions:
+        </p>
+        <!-- page 159 (PDF 179) -->
+        <!-- Original: (vii.) -->
+        <axiom xml:id="ch15-ax-vii">
+            <title>vii</title>
+            <statement>
+                <p>
+                    If <m>q</m> and <m>r</m> are any finite integers and <m>q\lt r</m>, there
+                    exists a relation of probability which can be expressed, by means of the
+                    convention of the foregoing definitions, as <m>\frac{q}{r}</m>.
+                </p>
+            </statement>
+        </axiom>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch15-art-3">
+        <title/>
+        <p>
+            From these axioms and definitions combined with those of
+            <xref ref="ch12" text="custom">Chapter XII.</xref>, it is easy to show (certainty
+            being represented by unity and impossibility by zero) that we can manipulate
+            according to the ordinary laws of arithmetic the <q>numbers</q> which by means of a
+            special convention we have thus introduced to represent probabilities.
+            Of the kind of proofs necessary for the complete demonstration of this the
+            following is given as an example:
+        </p>
+        <!-- Original: (50) -->
+        <theorem xml:id="ch15-thm-50">
+            <title>50</title>
+            <statement>
+                <p>
+                    If <m>a/f=\frac{1}{m}</m> and <m>b/h=\frac{1}{n}</m>,
+                    <m>a/f+b/h=\frac{m+n}{mn}</m>.
+                    <!-- Faint: the three equals signs are not visible and are supplied; the
+                         letters a/f, b/h, the fractions and the final full stop show. The
+                         denominator of the last fraction is read mn, as in "1/mn" below. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let the probability <m>\frac{1}{mn}=P</m>, which exists by
+            <xref ref="ch15-ax-vii" text="custom">(vii.)</xref>,
+            <md>
+                <mrow>\text{then} \amp n\cdot P=\frac{1}{m}=a/f \amp\amp \text{by }<xref ref="ch15-def-XIX" text="custom">(XIX.)</xref>\text{,}</mrow>
+            </md>
+            <md>
+                <mrow>\text{and} \amp m\cdot P=\frac{1}{n}=b/h\text{,}</mrow>
+            </md>
+            <md>
+                <mrow>\therefore \amp a/f+b/h=n\cdot P+m\cdot P\text{, if this probability exists,}</mrow>
+                <mrow>\amp =P+P\dots\text{to }n\text{ terms}+P+P\dots\text{to }m\text{ terms,}</mrow>
+                <mrow>\amp =P+P\dots\text{to }m+n\text{ terms,}</mrow>
+                <mrow>\amp =(m+n)P=\frac{m+n}{mn} \amp\amp \text{by }<xref ref="ch15-def-XIX" text="custom">(XIX.)</xref></mrow>
+            </md>
+            <!-- UNREADABLE: PDF 179, the lines "then" and "and": only "n . P", "1/m" with a
+                 trace of "a/f", and "m . P", "1/n" with two specks, show; the equals signs and
+                 "b/h" are supplied from the statement and the line "∴ a/f+b/h = n.P + m.P". The
+                 equals signs at the left of the last three lines are faint (one shows as a
+                 dash), and the numerator of the last fraction shows only as "m" and a speck;
+                 supplied as m+n. The closing bracket of the last "(XIX.)" is faint and its
+                 final full stop, if any, not visible. -->
+        </p>
+        <p>
+            This probability exists in virtue of
+            <xref ref="ch15-ax-vii" text="custom">(vii.)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch15-art-4">
+        <title/>
+        <p>
+            Many probabilities<mdash/>in fact all those which are equal to the probability of
+            some other argument which has the same premiss and of which the conclusion is
+            incompatible with that of the original argument<mdash/>are numerically measurable
+            in the sense that there is <em>some</em> other probability with which they are
+            comparable in the manner described above.
+            But they are not numerically measurable in the most usual sense, unless the
+            probability with which they are thus comparable is the relation of certainty.
+            The conditions under which a probability <m>a/h</m> is numerically measurable and
+            equal to <m>\frac{q}{r}</m> are easily seen.
+            <!-- page 160 (PDF 180) -->
+            It is necessary that there should exist probabilities <m>a_1/h_1</m>,
+            <m>a_2/h_2\dots a_q/h_q\dots a_r/h_r</m>, such that
+            <md>
+                <mrow>a_1/h_1=a_2/h_2=\dots=a_q/h_q=\dots=a_r/h_r\text{,}</mrow>
+                <mrow>a/h=\sum_1^q a_s/h_s\text{, and }\sum_1^r a_s/h_s=1\text{.}</mrow>
+            </md>
+            <!-- The first two equals signs of the first line are faint. The subscripts of the
+                 sums are small and faint; read as s. -->
+        </p>
+        <p>
+            If <m>a/h=\frac{q_1}{r_1}</m> and <m>b/h=\frac{q_2}{r_2}</m>, it follows from
+            <xref ref="ch14-thm-32" text="custom">(32)</xref> that
+            <m>ab/h=\frac{q_1q_2}{r_1r_2}</m> only if <m>a/h</m> and <m>b/h</m> are independent
+            arguments.
+            <!-- The equals sign after "b/h" is faint. -->
+            Unless, therefore, we are dealing with independent arguments, we cannot apply
+            detailed mathematical reasoning even when the individual probabilities are
+            numerically measurable.
+            The greater part of mathematical probability, therefore, is concerned with
+            arguments which are <em>both</em> independent <em>and</em> numerically measurable.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch15-art-5">
+        <title/>
+        <p>
+            It is evident that the cases in which exact numerical measurement is possible are a
+            very limited class, generally dependent on evidence which warrants a judgment of
+            equiprobability by an application of the Principle of Indifference.
+            The fuller the evidence upon which we rely, the less likely is it to be perfectly
+            symmetrical in its bearing on the various alternatives, and the more likely is it
+            to contain some piece of relevant information favouring one of them.
+            In actual reasoning, therefore, perfectly equal probabilities, and hence exact
+            numerical measures, will occur comparatively seldom.
+        </p>
+        <p>
+            The sphere of inexact numerical comparison is not, however, quite so limited.
+            Many probabilities, which are incapable of numerical measurement, can be placed
+            nevertheless <em>between</em> numerical limits.
+            And by taking particular non-numerical probabilities as standards a great number of
+            comparisons or approximate measurements become possible.
+            If we can place a probability in an order of magnitude with some standard
+            probability, we can obtain its approximate measure by comparison.
+        </p>
+        <p>
+            This method is frequently adopted in common discourse.
+            When we ask how probable something is, we often put our question in the
+            form<mdash/>Is it more or less probable than so and so?<mdash/>where
+            <sq>so and so</sq> is some comparable and better known probability.
+            We may thus obtain information in cases where it would be impossible to ascribe any
+            <em>number</em> to the probability in question.
+            Darwin was giving a numerical limit to a non-numerical
+            <!-- page 161 (PDF 181) -->
+            probability when he said of a conversation with Lyell that he thought it no more
+            likely that he should be right in nearly all points than that he should toss up a
+            penny and get heads twenty times running.<!-- Original: footnote 1, page 161 --><fn xml:id="ch15-fn-161-1"><pubtitle>Life and Letters</pubtitle>, vol. ii. p. 240.</fn>
+            Similar cases and others also, where the probability which is taken as the standard
+            of comparison is itself non-numerical and not, as in Darwin's instance, a numerical
+            one, will readily occur to the reader.
+        </p>
+        <p>
+            A specially important case of approximate comparison is that of
+            <sq><term>practical certainty</term>.</sq>
+            This differs from logical certainty since its contradictory is not impossible, but
+            we are in practice completely satisfied with any probability which approaches such
+            a limit.
+            The phrase has naturally not been used with complete precision; but in its most
+            useful sense it is essentially non-numerical<mdash/>we cannot measure practical
+            certainty in terms of logical certainty.
+            We can only explain how great practical certainty is by giving instances.
+            We may say, for instance, that it is measured by the probability of the sun's
+            rising to-morrow.
+            The type which we shall be most likely to take will be that of a well-verified
+            induction.
+            <!-- "non-numerical" is broken at the line end after "non-"; kept hyphenated, as the
+                 word is printed mid-line on page 160. -->
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch15-art-6">
+        <title/>
+        <p>
+            Most of such comparisons must be based on the principles of
+            <xref ref="ch5" text="custom">Chapter V.</xref>
+            It is possible, however, to develop a systematic method of approximation which may
+            be occasionally useful.
+            The theorems given below are chiefly suggested by some work of Boole's.
+            His theorems were introduced for a different purpose, and he does not seem to have
+            realised this interesting application of them; but analytically his problem is
+            identical with that of approximation.<!-- Original: footnote 2, page 161 --><fn xml:id="ch15-fn-161-2">In Boole's <pubtitle>Calculus</pubtitle> we are apt to be left with an equation of the second or of an even higher degree from which to derive the probability of the conclusion; and Boole introduced these methods in order to determine which of the several roots of his equation should be taken as giving the true solution of the problem in probability. In each case he shows that that root must be chosen which lies between certain limits, and that only one root satisfies this condition. The general theory to be applied in such cases is expounded by him in Chapter XIX. of <pubtitle>The Laws of Thought</pubtitle>, which is entitled <q>On Statistical Conditions.</q> But the solution given in that chapter is awkward and unsatisfactory, and he subsequently published a much better method in the <pubtitle>Philosophical Magazine</pubtitle> for 1854 (4th series, vol. viii.) under the title <q><articletitle>On the Conditions by which the Solutions of Questions in the Theory of Probabilities are limited.</articletitle></q></fn>
+            This method of approximation is also substantially the same analytically as that
+            dealt with by Mr. Yule under the heading of
+            <em>Consistence</em>.<!-- Original: footnote 3, page 161 --><fn xml:id="ch15-fn-161-3"><pubtitle>Theory of Statistics</pubtitle>, chap. ii.</fn>
+        </p>
+        <!-- page 162 (PDF 182) -->
+        <!-- Original: (51) -->
+        <theorem xml:id="ch15-thm-51">
+            <title>51</title>
+            <statement>
+                <p>
+                    <m>xy/h</m> always lies between<!-- Original: footnote 1, page 162 --><fn xml:id="ch15-fn-162-1">In this and the following theorems the term <sq>between</sq> includes the limits.</fn>
+                    <m>x/h</m> and <m>x/h+y/h-1</m> and between <m>y/h</m> and
+                    <m>x/h+y/h-1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp xy/h=x/h-x\bar{y}/h \amp\amp \text{by }<xref ref="ch14-thm-24-2" text="custom">(24.2)</xref>\text{,}</mrow>
+                <mrow>\amp =x/h-\bar{y}/h\cdot x/\bar{y}h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref></mrow>
+                <mrow>\text{Now} \amp x/\bar{y}h\text{ lies between 0 and 1 by} \amp\amp <xref ref="ch13-thm-2" text="custom">(2)</xref>\text{ and }<xref ref="ch13-thm-3" text="custom">(3)</xref>\text{,}</mrow>
+                <mrow>\amp \therefore xy/h\text{ lies between }x/h\text{ and }x/h-\bar{y}/h\text{,}</mrow>
+                <mrow>\amp \textit{i.e.}\text{ between }x/h\text{ and }x/h+y/h-1\text{.}</mrow>
+            </md>
+            As <m>xy/h\not\lt 0</m>, the above limits may be replaced by <m>x/h</m> and
+            <m>0</m>, if <m>x/h+y/h-1\lt 0</m>.
+        </p>
+        <p>
+            We thus have limits for <m>xy/h</m>, close enough sometimes to be useful, which are
+            available whether or not <m>x/h</m> and <m>y/h</m> are <em>independent</em>
+            arguments.
+            For instance, if <m>y/h</m> is nearly certain, <m>xy/h=x/h</m> nearly, quite
+            independently of whether or not <m>x</m> and <m>y</m> are independent.
+            This is obvious; but it is useful to have a simple and general formula for all such
+            cases.
+        </p>
+        <!-- Original: (52) -->
+        <theorem xml:id="ch15-thm-52">
+            <title>52</title>
+            <statement>
+                <p>
+                    <m>x_1x_2\dots x_{n+1}/h</m> is always greater than
+                    <m>\sum_1^{n+1}x_r/h-n</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For by }<xref ref="ch15-thm-51" text="custom">(51)</xref>\ \amp x_1x_2\dots x_{n+1}/h\gt x_1x_2\dots x_n/h+x_{n+1}/h-1</mrow>
+                <mrow>\amp \gt x_1x_2\dots x_{n-1}/h+x_n/h+x_{n+1}/h-2\text{,}</mrow>
+            </md>
+            and so on.
+        </p>
+        <!-- Original: (53) -->
+        <theorem xml:id="ch15-thm-53">
+            <title>53</title>
+            <statement>
+                <p>
+                    <m>xy/h+\bar{x}\bar{y}/h</m> is always less than <m>x/h-y/h+1</m>, and less
+                    than <m>y/h-x/h+1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For as in }<xref ref="ch15-thm-51" text="custom">(51)</xref> \amp xy/h=x/h-x\bar{y}/h</mrow>
+                <mrow>\text{and} \amp \bar{x}\bar{y}/h=\bar{y}/h-x\bar{y}/h\text{,}</mrow>
+                <mrow>\amp \therefore xy/h+\bar{x}\bar{y}/h=x/h-y/h+1-2x\bar{y}/h\text{,}</mrow>
+            </md>
+            whence the required result.
+        </p>
+        <!-- Original: (54) -->
+        <theorem xml:id="ch15-thm-54">
+            <title>54</title>
+            <statement>
+                <p>
+                    <m>xy/h-\bar{x}\bar{y}/h=x/h+y/h-1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This proposition, which follows immediately from the above, is really out of place
+            here.
+            But its close connection with conclusions
+            <xref ref="ch15-thm-51" text="custom">(51)</xref> and
+            <xref ref="ch15-thm-53" text="custom">(53)</xref> is obvious.
+            It is slightly unexpected, perhaps, that the difference of the probabilities that
+            both of two events will occur and that neither of them will, is independent of
+            whether or not the events themselves are independent.
+            <!-- "both of two": the f of "of" is broken in the print and looks like "oi". -->
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch15-art-7">
+        <title/>
+        <p>
+            It is not worth while to work out more of these results here.
+            Some less systematic approximations of the same kind are given in the course of the
+            solutions in <xref ref="ch17" text="custom">Chapter XVII.</xref>
+        </p>
+        <p>
+            In seeking to compare the degree of one probability with that of another we may
+            desire to get rid of one of the terms, on account
+            <!-- page 163 (PDF 183) -->
+            of its not being comparable with any of our standard probabilities.
+            Thus our object in general is to eliminate a given symbol of quantity from a set of
+            equations or inequations.
+            If, for instance, we are to obtain numerical limits within which our probability
+            must lie, we must eliminate from the result those probabilities which are
+            non-numerical.
+            This is the general problem for solution.
+        </p>
+        <!-- Original: (55) -->
+        <!-- (55) introduces a method and shows it by an example rather than stating a result;
+             set as an example titled with its printed number. The closing paragraph on Boole
+             is kept outside the block. -->
+        <example xml:id="ch15-ex-55">
+            <title>55</title>
+            <p>
+                A general method of solving these problems when we can throw our equations into
+                a linear shape so far as all symbols of probability are concerned, is best shown
+                in the following example:<mdash/>
+            </p>
+            <p>
+                Suppose we have
+                <md>
+                    <mrow xml:id="ch15-eq-i">\lambda+\nu=a \tag{i.}</mrow>
+                    <mrow xml:id="ch15-eq-ii">\lambda+\sigma=b \tag{ii.}</mrow>
+                    <mrow xml:id="ch15-eq-iii">\lambda+\nu+\sigma=c \tag{iii.}</mrow>
+                    <mrow xml:id="ch15-eq-iv">\lambda+\mu+\nu+\rho=d \tag{iv.}</mrow>
+                    <mrow xml:id="ch15-eq-v">\lambda+\mu+\sigma+\tau=e \tag{v.}</mrow>
+                    <mrow xml:id="ch15-eq-vi">\lambda+\mu+\nu+\rho+\sigma+\tau+\upsilon=1 \tag{vi.}</mrow>
+                </md>
+                <!-- The equals signs and several plus signs are faint; the right-hand sides
+                     show as traces of a, b, c, d, e and a clear 1. The last unknown is read as
+                     upsilon (rounded foot) and the third as nu (pointed foot), in the
+                     alphabetical run λ, μ, ν, ρ, σ, τ, υ of the list below. -->
+                where <m>\lambda</m>, <m>\mu</m>, <m>\nu</m>, <m>\rho</m>, <m>\sigma</m>,
+                <m>\tau</m>, <m>\upsilon</m> represent probabilities which are to be eliminated,
+                and limits are to be found for <m>c</m> in terms of the standard probabilities
+                <m>a</m>, <m>b</m>, <m>d</m>, <m>e</m>, and <m>1</m>.
+            </p>
+            <p>
+                <m>\lambda</m>, <m>\mu</m>, etc., must all lie between <m>0</m> and <m>1</m>.
+            </p>
+            <p>
+                From <xref ref="ch15-eq-i" text="custom">(i.)</xref> and
+                <xref ref="ch15-eq-iii" text="custom">(iii.)</xref> <m>\sigma=c-a</m>; from
+                <xref ref="ch15-eq-ii" text="custom">(ii.)</xref> and
+                <xref ref="ch15-eq-iii" text="custom">(iii.)</xref> <m>\nu=c-b</m>.
+            </p>
+            <p>
+                From <xref ref="ch15-eq-i" text="custom">(i.)</xref>,
+                <xref ref="ch15-eq-ii" text="custom">(ii.)</xref>, and
+                <xref ref="ch15-eq-iii" text="custom">(iii.)</xref> <m>\lambda=a+b-c</m>.
+                <!-- The equals sign and the minus sign are faint. -->
+                <md>
+                    <mrow>\text{whence} \amp c-a\not\lt 0,\quad c-b\not\lt 0,\quad a+b-c\not\lt 0\text{,}</mrow>
+                </md>
+                <!-- UNREADABLE: PDF 183, the three relation signs of this line show only as a
+                     speck before each 0, and the first letters as traces; supplied as ≮, the
+                     sign printed in (51) (PDF 182) and seen, with its stroke, in the line
+                     "∴ d−a−μ≮0" below. -->
+                substituting for <m>\sigma</m>, <m>\nu</m>, <m>\lambda</m> in
+                <xref ref="ch15-eq-iv" text="custom">(iv.)</xref>,
+                <xref ref="ch15-eq-v" text="custom">(v.)</xref>, and
+                <xref ref="ch15-eq-vi" text="custom">(vi.)</xref>
+                <md>
+                    <mrow>\mu+\rho=d-a,\quad \mu+\tau=e-b,\quad \mu+\rho+\tau+\upsilon=1-c\text{,}</mrow>
+                </md>
+                <md>
+                    <mrow>\text{whence } \rho=d-a-\mu,\quad \tau=e-b-\mu,\quad \upsilon=1-c-d+a-e+b+\mu\text{,}</mrow>
+                    <mrow>\therefore d-a-\mu\not\lt 0,\quad e-b-\mu\not\lt 0,\quad 1-c-d+a-e+b+\mu\not\lt 0\text{.}</mrow>
+                </md>
+                <!-- UNREADABLE: PDF 183, these three lines are very faint: the equals signs
+                     and most plus signs are not visible, and the letters show as traces
+                     (μ, ρ, d, a, τ, b, υ, 1, c are visible). Supplied from the visible
+                     fragments, the library's OCR ("v = l-c-d + a-c + b + fj" for the last
+                     member of the "whence" line) and the substitution of σ, ν, λ in (iv.)-(vi.).
+                     In the "∴" line the second sign shows a slanting stroke over a short bar,
+                     read as ≮. -->
+                We have still to eliminate <m>\mu</m>.
+                <md>
+                    <mrow>\mu\not\gt d-a,\quad \mu\not\gt e-b\text{,}</mrow>
+                    <mrow>\mu\not\lt c+d+e-a-b-1\text{,}</mrow>
+                    <mrow>\therefore d-a\not\lt c+d+e-a-b-1\text{ and }e-b\not\lt c+d+e-a-b-1\text{.}</mrow>
+                </md>
+                <!-- UNREADABLE: PDF 183, the relation signs of these lines are not legible
+                     (each shows as a speck or a short stroke) and several letters show only as
+                     traces; the first line stands on the line of "We have still to eliminate
+                     μ.". Supplied as ≯ for the two upper bounds and ≮ for the lower ones, from
+                     the preceding line. Visible: "μ ... d − a, μ ... − b", "μ ... d ... a − b − 1",
+                     "∴ d − a ... d + e − a − b − 1 and ... d + e − a − b − 1". -->
+            </p>
+            <p>
+                Hence we have:
+            </p>
+            <p>
+                Upper limits of <m>c</m>:<mdash/><m>b+1-e</m>, <m>a+1-d</m>, <m>a+b</m>
+                (whichever is least);
+            </p>
+            <p>
+                Lower limits of <m>c</m>:<mdash/><m>a</m>, <m>b</m> (whichever is greatest).
+            </p>
+            <!-- UNREADABLE: PDF 183, the upper limits of c are faint: visible are "c :—",
+                 "1 −", "a", "1 − d", "a", "b" and commas; supplied as b+1−e, a+1−d, a+b from the
+                 library's OCR and the lines above (c ≯ a+b, c ≯ 1−e+b, c ≯ 1−d+a). -->
+        </example>
+        <p>
+            This example, which is only slightly modified from one given by Boole, represents
+            the actual conditions of a well-known problem in probability.
+        </p>
+    </section>
 </chapter>
