@@ -1,0 +1,89 @@
+entry: ch13
+decisions:
+  - pdf_page: 159
+    where: "§ 1, \"of Certain or ... of Necessary Inference\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the words are italic on the page and quote De Morgan's phrase; nothing is defined here, so em (italic) is right and term is not needed"
+  - pdf_page: 160
+    where: "(8), last line of the derivation"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\text{by }<xref ref="ch13-thm-5" text="custom">(5)</xref>'
+    corrected: '\text{by }<xref ref="ch13-thm-6" text="custom">(6)</xref>'
+    prints: '"by (5)"'
+    means: '"by (6)"'
+    reason: 'The step goes from $a/bh\cdot b/h=0$ to $a/bh=0$ unless $b/h=0$, which is theorem [[ch13-thm-6]] (if $PQ=0$, then $P=0$ or $Q=0$). Theorem [[ch13-thm-5]] is about the sum $P+Q$.'
+    note: "the zoom shows a clear (5); only (6), the product theorem, gives the step, and nothing later relies on the reference Left as printed: the correction changes markup, not only what is printed."
+    reading: 4
+    reader_note: The original prints "by (5)", perhaps a misprint for "by (6)". The step goes from $a/bh\cdot b/h=0$ to $a/bh=0$ unless $b/h=0$, which is theorem [[ch13-thm-6]] (if $PQ=0$, then $P=0$ or $Q=0$). Theorem [[ch13-thm-5]] is about the sum $P+Q$.
+  - pdf_page: 161
+    where: "(14), the line \"∴ b/af = 0\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    note: "at full zoom the faint mark after 0 looks like a full stop, but the next line goes on in lower case (\"whence b/a = 0\"), so it is read as a comma whose tail has faded, as in (18), where the existing comment says the same; the sense is the same either way"
+  - pdf_page: 161
+    where: "(15), first line of the proof"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "full-size photograph (zoom p161-15-calib): the reference is sharp and reads \"by II.,\" in two upright serifed strokes, the same shape as the II in \"VIII.\" above it on this page. It is plainly not the crossed X of \"by X.\" (zoom p161-byX-examples; p163-21-byX). So the print is certainly II. (Definition II, certainty), and the entry matches the page. The step h1h2/h = h1/h2h . h2/h is Definition X. The page shows what is printed; only the mathematics says X. is meant. The same \"II.\" is printed in (23), also confirmed on the photograph, so this may be the author's own slip (an earlier numbering of the definitions?) rather than a printer's error. A person should decide whether to correct it to X. here and in (23)."
+    reading: 1
+    reader_note: 'The first line of the proof of (15) cites "II." (the definition of certainty), but the step $h_1h_2/h = h_1/h_2h\cdot h_2/h$ is the multiplication rule, Definition X. The same "II." appears again in the proof of (23). We keep the reference as printed.'
+  - pdf_page: 162
+    where: "(16), third line of the proof"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\therefore \bar{h}_1h_2/h=1'
+    corrected: '\therefore \overline{\bar{h}_1h_2}/h=1'
+    prints: '$\bar{h}_1h_2/h=1$'
+    means: '$\overline{\bar{h}_1h_2}/h=1$'
+    reason: 'The line follows by (1.3) from $\bar{h}_1h_2/h=0$ on the line before, so it must be about the contradictory of $\bar{h}_1h_2$ as a whole. As printed it contradicts that line.'
+    note: "zoomed: a short bar over h1 only, the same as the line above. (1.3) turns x/h = 0 into x̄/h = 1, so the bar must cover the whole product h̄1h2; the next line ((h1 + h̄2)/h = 1 by (12) and (iii.)) needs that too Left as printed: a second reviewer does not read the page so (Under magnification, on the full-size photograph, a thin, long overbar runs over the whole of h̄_1h_2, above the short bar on h_1. So the page prints '\\therefore \\overline{\\bar{h}_1h_2}/h=1', and the transcription dropped the outer bar. That reading is also what the mathematics needs. The line before gives h̄_1h_2/h=0, so (1.3) (if a/h=0, ā/h=1) yields the contradictory of h̄_1h_2 with probability 1. (12) and (iii.) then turn that into (h_1+h̄_2)/h=1. As transcribed, h̄_1h_2/h=1 would contradict the line just above it. The error is in the transcription, not in the original, and should be fixed by adding the overbar. The bar is faint, much lighter than the short bar on h_1. If it turned out to be a reader's pencil mark, the misprint and its correction would give the same text, \\overline{\\bar{h}_1h_2}/h=1)."
+    reading: 6
+    reader_note: The original prints $\bar{h}_1h_2/h=1$, perhaps a misprint for $\overline{\bar{h}_1h_2}/h=1$. The line follows by (1.3) from $\bar{h}_1h_2/h=0$ on the line before, so it must be about the contradictory of $\bar{h}_1h_2$ as a whole. As printed it contradicts that line.
+  - pdf_page: 162
+    where: "(16.2), last sentence"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'This is the converse of <xref ref="ch13-thm-14" text="custom">(14)</xref>.'
+    corrected: 'This is the converse of <xref ref="ch13-thm-16" text="custom">(16)</xref>.'
+    prints: '"the converse of (14)"'
+    means: '"the converse of (16)"'
+    reason: 'Theorem [[ch13-thm-16-2]] takes the conclusion of [[ch13-thm-16]] as its hypothesis and draws the hypothesis of (16), just as (15.1) is called "the converse of (15)". Theorem [[ch13-thm-14]] is about something else.'
+    note: "the page clearly prints (14); (16.2) is exactly the converse of (16), and (14) (a/b = 0 gives b/a = 0) is unrelated Left as printed: the correction changes markup, not only what is printed."
+    reading: 5
+    reader_note: The original prints "the converse of (14)", perhaps a misprint for "the converse of (16)". Theorem [[ch13-thm-16-2]] takes the conclusion of [[ch13-thm-16]] as its hypothesis and draws the hypothesis of (16), just as (15.1) is called "the converse of (15)". Theorem [[ch13-thm-14]] is about something else.
+  - pdf_page: 163
+    where: "(20), end of the first line of the proof"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the zoom shows \"by (iii.),\" with a comma, not a full stop"
+  - pdf_page: 163
+    where: "(20), first and second lines of the proof"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "full-size photograph (zoom p163-20-lines): both lines are clear. The first is (aā≡a + ā)/h = 1, with a short bar over the second a only and no long bar over aā or over a + ā. The second is a + ā/h = 0, with only the short bar over the second a, no long bar and no brackets. The third line, ∴ (a + ā)/h = 1, has brackets, so their absence in the second line is plain. The entry matches the page in both lines. The sense needs the contradictory of a + ā in the second line, by (1.3), and a bar over aā or over a + ā in the first, as with axiom (iii.) in ch12 (READING 1 there). Only the mathematics says so: the page shows no bar. Since the first line could be corrected in more than one way, and depends on the ch12 question, the text is kept as printed. A person must decide both lines together with the ch12 question. The comment in the entry after this display still says the second line is very faint; the photograph shows it is clear."
+    reading: 2
+    reader_note: 'In the proof of (20) the first line is printed as $(a\bar{a}\equiv a+\bar{a})/h=1$ and the second as $a+\bar{a}/h=0$, with no further bar. The argument needs the contradictory of $a+\bar{a}$ in the second line, by (1.3), and a bar over $a\bar{a}$ or over $a+\bar{a}$ in the first, as with axiom (iii.) in Chapter XII. We keep both lines as printed.'
+  - pdf_page: 163
+    where: "(23), third line of the proof"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "full-size photograph (zoom p163-23-proof): the reference is clear and reads \"by II. and (iv.),\". II is two upright strokes, unlike the crossed X of \"by X.,\" in (21) on this page (zoom p163-21-byX). \"(iv.)\" is complete, with no letter lost before the full stop. So the entry matches the page. The comment in the entry still calls the lines very faint and says (iv.) may have lost a letter; the photograph shows neither is so. The step from ab/h = 0 to a/bh = 0 or b/h = 0 needs X. and (6). Neither II. nor (iv.) gives it. That rests on the mathematics alone, and the right references cannot be fixed with certainty. Same question as (15)."
+    reading: 3
+    reader_note: 'The third line of the proof of (23) cites "II. and (iv.)", but the step from $ab/h=0$ to $a/bh=0$ or $b/h=0$ uses Definition X. and theorem (6). We keep the references as printed.'
+summary: "Of nine findings, one punctuation fix (the comma after \"by (iii.)\" in (20)) was made. Three slips of the original are put forward for correction: \"by (5)\" for (6) in (8), the short bar in the third line of (16), and \"converse of (14)\" for (16). Three questions get reader notes: the \"II.\" references in (15) and (23), and the missing bar in (20). The term markup and the faint full stop in (14) were rejected. The archive's full-size photographs of PDF 161 and 163 show these three places clearly and confirm that the entry matches the page. The doubt in each is what the author meant, which the photographs cannot settle, so the three questions stay open."

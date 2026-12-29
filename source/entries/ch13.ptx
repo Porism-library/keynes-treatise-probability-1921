@@ -2,7 +2,751 @@
 <!-- Original: XIII. The fundamental theorems of necessary inference -->
 <chapter xml:id="ch13" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The fundamental theorems of necessary inference</title>
-    <p>
-        Not yet transcribed (printed pages 139-143).
-    </p>
+    <!-- Much of the mathematics of this chapter is printed very faint in the scan (worst on
+         PDF 159 and 161, and the foot of PDF 163). Letters can mostly be made out; many signs
+         (=, +, <, >, \equiv) and some brackets cannot. Where a sign is not visible it is
+         supplied from the visible pattern, the parallel lines, and the cited definition or
+         axiom, and a comment says so. The numbered theorems are set as theorem blocks titled
+         with the printed label (PreTeXt adds its own number); the derivations after them are
+         displays whose left-margin words ("For", "and", "since", ...) stand in the first
+         column and whose justifications ("by X.") stand in the last. -->
+
+    <!-- page 139 (PDF 159) -->
+    <!-- Original: 1. -->
+    <section xml:id="ch13-art-1">
+        <title/>
+        <p>
+            In this chapter we shall be mainly concerned with deducing the existence of
+            relations of certainty or impossibility, given other relations of certainty or
+            impossibility,<mdash/>with the rules, that is to say, of <em>Certain</em> or, as
+            De Morgan termed it, of <em>Necessary</em> Inference.
+            But it will be convenient to include here a few theorems dealing with intermediate
+            degrees of probability.
+            Except in one or two important cases I shall not trouble to translate these
+            theorems from the symbolism in which they are expressed, since their interpretation
+            presents no difficulty.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch13-art-2">
+        <title/>
+        <!-- Original: (1) -->
+        <theorem xml:id="ch13-thm-1">
+            <title>1</title>
+            <statement>
+                <p>
+                    <m>a/h+\bar{a}/h=1</m>.
+                    <!-- Very faint: "a", "a" with its bar, the h's and "1" are seen; the + and
+                         = are supplied, as in the last line of the proof. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp ab/h+\bar{a}b/h=b/h \amp\amp \text{by }<xref ref="ch12-def-IX" text="custom">IX.</xref>\text{,}</mrow>
+                <mrow>\amp a/bh\cdot b/h+\bar{a}/bh\cdot b/h=b/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref></mrow>
+                <mrow>\text{Put} \amp b/h=1\text{, then }a/bh+\bar{a}/bh=1 \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{,}</mrow>
+                <mrow>\text{since} \amp b/h=1\text{, }bh\equiv h \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{.}</mrow>
+                <mrow>\text{Thus} \amp a/h+\bar{a}/h=1 \amp\amp \text{by }<xref ref="ch12-ax-ii" text="custom">(ii.)</xref>\text{.}</mrow>
+            </md>
+            <!-- Faint throughout. Line 1: the sign after "ab/h" shows only as a dot (read +).
+                 Line 3: "b/h" and "=" are barely visible. Line 4: the letters "b/h = 1, bh"
+                 and "h" are seen; the sign between bh and h is not, and is supplied as the
+                 equivalence sign of axiom (iii.). The dots between factors are set as \cdot. -->
+        </p>
+
+        <!-- Original: (1.1) -->
+        <theorem xml:id="ch13-thm-1-1">
+            <title>1.1</title>
+            <statement>
+                <p>
+                    If <m>a/h=1</m>, <m>\bar{a}/h=0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp a/h+\bar{a}/h=1 \amp\amp \text{by }<xref ref="ch13-thm-1" text="custom">(1)</xref>\text{.}</mrow>
+                <mrow>\amp \therefore a/h+\bar{a}/h=a/h=a/h+0 \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{.}</mrow>
+                <mrow>\amp \therefore \bar{a}/h=0 \amp\amp \text{by }<xref ref="ch12-ax-iv-c" text="custom">(iv. c)</xref>\text{.}</mrow>
+            </md>
+            <!-- Faint: the two = of the second line and the parentheses of "(iv. c)" are not
+                 visible; supplied. -->
+        </p>
+
+        <!-- Original: (1.2) -->
+        <theorem xml:id="ch13-thm-1-2">
+            <title>1.2</title>
+            <statement>
+                <p>
+                    Similarly, if <m>\bar{a}/h=1</m>, <m>a/h=0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (1.3) -->
+        <theorem xml:id="ch13-thm-1-3">
+            <title>1.3</title>
+            <statement>
+                <p>
+                    If <m>a/h=0</m>, <m>\bar{a}/h=1</m>,
+                    <!-- Faint: "a/h = 0" barely visible; read with (1.4). -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp a/h+\bar{a}/h=1 \amp\amp \text{by }<xref ref="ch13-thm-1" text="custom">(1)</xref>\text{.}</mrow>
+                <mrow>\amp \therefore 0+\bar{a}/h=0+1 \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{.}</mrow>
+                <mrow>\amp \therefore \bar{a}/h=1 \amp\amp \text{by }<xref ref="ch12-ax-iv-c" text="custom">(iv. c)</xref>\text{.}</mrow>
+            </md>
+            <!-- Faint: the + and = of the first line and the first + and = of the second are
+                 hardly visible; supplied. -->
+        </p>
+
+        <!-- Original: (1.4) -->
+        <theorem xml:id="ch13-thm-1-4">
+            <title>1.4</title>
+            <statement>
+                <p>
+                    Similarly, if <m>\bar{a}/h=0</m>, <m>a/h=1</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (2) -->
+        <theorem xml:id="ch13-thm-2">
+            <title>2</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\amp a/h\lt 1 \text{ or } a/h=1 \amp\amp \text{by }<xref ref="ch12-def-IV" text="custom">IV.</xref></mrow>
+                    </md>
+                    <!-- The two signs are not visible (a dot and a gap); supplied as < and =,
+                         the signs of Definition IV. -->
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (3) -->
+        <theorem xml:id="ch13-thm-3">
+            <title>3</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\amp a/h\gt 0 \text{ or } a/h=0 \amp\amp \text{by }<xref ref="ch12-def-V" text="custom">V.</xref></mrow>
+                    </md>
+                    <!-- The signs are hardly visible; supplied as > and =, the signs of
+                         Definition V. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <em>i.e.</em> there are no negative probabilities.
+        </p>
+
+        <!-- page 140 (PDF 160) -->
+        <!-- Original: (4) -->
+        <theorem xml:id="ch13-thm-4">
+            <title>4</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>\amp ab/h\lt b/h \text{ or } ab/h=b/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref>\text{ and }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{.}</mrow>
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: (5) -->
+        <theorem xml:id="ch13-thm-5">
+            <title>5</title>
+            <statement>
+                <p>
+                    If <m>P</m> and <m>Q</m> are relations of probability and <m>P+Q=0</m>,
+                    then <m>P=0</m> and <m>Q=0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp P+Q\gt P \text{ unless } Q=0 \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{,}</mrow>
+                <mrow>\text{and} \amp P\gt 0 \text{ unless } P=0 \amp\amp \text{by }<xref ref="ch12-def-V" text="custom">V.</xref></mrow>
+                <mrow>\amp \therefore P+Q\gt 0 \text{ unless } Q=0\text{.}</mrow>
+            </md>
+            Hence, if <m>P+Q=0</m>, <m>Q=0</m> and similarly <m>P=0</m>.
+        </p>
+
+        <!-- Original: (6) -->
+        <theorem xml:id="ch13-thm-6">
+            <title>6</title>
+            <statement>
+                <p>
+                    If <m>PQ=0</m>, <m>P=0</m> or <m>Q=0</m>,
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp Q\gt 0 \text{ unless } Q=0 \amp\amp \text{by }<xref ref="ch12-def-V" text="custom">V.</xref></mrow>
+                <mrow>\text{Hence} \amp PQ\gt P\cdot 0 \text{ unless } Q=0 \text{ or } P=0 \amp\amp \text{by }<xref ref="ch12-ax-iv-c" text="custom">(iv. c)</xref>\text{,}</mrow>
+                <mrow>\textit{i.e.} \amp PQ\gt 0 \text{ unless } Q=0 \text{ or } P=0 \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{.}</mrow>
+            </md>
+            Whence, if <m>PQ=0</m>, the result follows.
+        </p>
+
+        <!-- Original: (7) -->
+        <theorem xml:id="ch13-thm-7">
+            <title>7</title>
+            <statement>
+                <p>
+                    If <m>PQ=1</m>, <m>P=1</m> and <m>Q=1</m>,
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp PQ\lt P \text{ unless } P=0 \text{ or } Q=1 \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{,}</mrow>
+                <mrow>\amp PQ=P \text{ if } P=0 \text{ or } Q=1 \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{,}</mrow>
+                <mrow>\text{and} \amp P\lt 1 \text{ unless } P=1 \amp\amp \text{by }<xref ref="ch12-def-IV" text="custom">IV.</xref>\text{,}</mrow>
+                <mrow>\amp \therefore PQ\lt 1 \text{ unless } P=1\text{.}</mrow>
+            </md>
+            Hence <m>P=1</m>; similarly <m>Q=1</m>.
+        </p>
+
+        <!-- Original: (8) -->
+        <theorem xml:id="ch13-thm-8">
+            <title>8</title>
+            <statement>
+                <p>
+                    If <m>a/h=0</m>, <m>ab/h=0</m> and <m>a/bh=0</m> if <m>bh</m> is not
+                    inconsistent.<fn xml:id="ch13-reading-1">The original prints <q>by (5)</q>, perhaps a misprint for <q>by (6)</q>. The step goes from <m>a/bh\cdot b/h=0</m> to <m>a/bh=0</m> unless <m>b/h=0</m>, which is theorem <xref ref="ch13-thm-6"/> (if <m>PQ=0</m>, then <m>P=0</m> or <m>Q=0</m>). Theorem <xref ref="ch13-thm-5"/> is about the sum <m>P+Q</m>. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/21" visual="the question on GitHub">See the question on GitHub</url></fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp ab/h=b/ah\cdot a/h=a/bh\cdot b/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref>\text{,}</mrow>
+                <mrow>\text{and since } a/h=0\text{,} \amp b/ah\cdot a/h=0 \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{,}</mrow>
+                <mrow>\amp \therefore ab/h=0 \text{ and } a/bh\cdot b/h=0\text{,}</mrow>
+                <mrow>\amp \therefore \text{unless } b/h=0\text{, } a/bh=0 \amp\amp \text{by }<xref ref="ch13-thm-5" text="custom">(5)</xref>\text{.}</mrow>
+            </md>
+            whence the result by <xref ref="ch12-def-VI" text="custom">VI.</xref>
+        </p>
+        <p>
+            Thus, if a conclusion is impossible, we may add to the conclusion or add
+            consistently to the premisses without affecting the argument.
+        </p>
+
+        <!-- Original: (9) -->
+        <theorem xml:id="ch13-thm-9">
+            <title>9</title>
+            <statement>
+                <p>
+                    If <m>a/h=1</m>, <m>a/bh=1</m> if <m>bh</m> is not inconsistent.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{Since } a/h=1\text{,} \amp \bar{a}/h=0 \amp\amp \text{by }<xref ref="ch13-thm-1-1" text="custom">(1.1)</xref>\text{,}</mrow>
+            </md>
+            <m>\therefore</m> <m>\bar{a}/bh=0</m> by <xref ref="ch13-thm-8" text="custom">(8)</xref>
+            if <m>bh</m> is not inconsistent,
+            <md>
+                <mrow>\text{whence} \amp a/bh=1 \amp\amp \text{by }<xref ref="ch13-thm-1-4" text="custom">(1.4)</xref>\text{.}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus we may add to premisses, which make a conclusion certain, any other premisses
+            not inconsistent with them, without affecting the result.
+        </p>
+
+        <!-- Original: (10) -->
+        <theorem xml:id="ch13-thm-10">
+            <title>10</title>
+            <statement>
+                <p>
+                    If <m>a/h=1</m>, <m>ab/h=b/ah=b/h</m>,
+                    <!-- Faint: the signs are barely visible; the letters are clear enough. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp ab/h=b/ah\cdot a/h=a/bh\cdot b/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref></mrow>
+            </md>
+            Since <m>a/h=1</m>, <m>a/bh=1</m> by <xref ref="ch13-thm-9" text="custom">(9)</xref>
+            unless <m>b/h=0</m>,
+            <md>
+                <mrow>\amp \therefore b/ah\cdot a/h=b/ah \text{ and } a/bh\cdot b/h=b/h \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{.}</mrow>
+            </md>
+            whence the result, unless <m>b/h=0</m>.
+            <!-- page 141 (PDF 161) -->
+            If <m>b/h=0</m>, the result follows from
+            <xref ref="ch13-thm-8" text="custom">(8)</xref>.
+        </p>
+
+        <!-- Original: (11) -->
+        <theorem xml:id="ch13-thm-11">
+            <title>11</title>
+            <statement>
+                <p>
+                    If <m>ab/h=1</m>, <m>a/h=1</m>.
+                    <!-- Very faint: "ab/h", "1", "a/h", "1" can be made out; the = signs are
+                         supplied. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp ab/h=b/ah\cdot a/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref>\text{,}</mrow>
+                <mrow>\amp \therefore a/h=1 \amp\amp \text{by }<xref ref="ch13-thm-7" text="custom">(7)</xref>\text{.}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: (12) -->
+        <theorem xml:id="ch13-thm-12">
+            <title>12</title>
+            <statement>
+                <p>
+                    If <m>(a\equiv b)/h=1</m>, <m>a/h=b/h</m>,
+                    <!-- UNREADABLE: PDF page 161, statement of (12): only "If (", ")/h", "1",
+                         "a/h" and "/h" can be made out. The contents of the bracket and the
+                         signs are supplied from the proof (by VIII.) and from (12.1) and the
+                         paragraph after it, which have the same hypothesis. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp b/ah\cdot a/h=a/bh\cdot b/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref></mrow>
+                <mrow>\text{and} \amp b/ah=1\text{, } a/bh=1 \amp\amp \text{by }<xref ref="ch12-def-VIII" text="custom">VIII.</xref>\text{,}</mrow>
+                <mrow>\amp \therefore a/h=b/h \amp\amp \text{by }<xref ref="ch12-ax-iv-b" text="custom">(iv. b)</xref>\text{.}</mrow>
+            </md>
+            <!-- Faint: the = signs of the second and third lines are barely visible. -->
+        </p>
+
+        <!-- Original: (12.1) -->
+        <theorem xml:id="ch13-thm-12-1">
+            <title>12.1</title>
+            <statement>
+                <p>
+                    If <m>(a\equiv b)/h=1</m> and <m>xh</m> is not inconsistent,
+                    <md>
+                        <mrow>a/hx=b/hx\text{.}</mrow>
+                    </md>
+                    <!-- Faint: the bracket's contents are not visible (supplied as in (12));
+                         "xh" and "a/hx = b/hx" are read from faint letters. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp a/hx\cdot x/h=x/ah\cdot a/h\text{,}</mrow>
+                <mrow>\text{and} \amp b/hx\cdot x/h=x/bh\cdot b/h \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref>\text{,}</mrow>
+                <mrow>\amp x/ah=x/bh \amp\amp \text{by }<xref ref="ch12-ax-ii" text="custom">(ii.)</xref>\text{.}</mrow>
+                <mrow>\text{and} \amp a/h=b/h \amp\amp \text{by }<xref ref="ch13-thm-12" text="custom">(12)</xref>\text{.}</mrow>
+                <mrow>\amp \therefore a/hx=b/hx \text{ unless } x/h=0\text{.}</mrow>
+            </md>
+            <!-- Very faint: the letters are read from fragments (x as a short stroke), the =
+                 signs are supplied, as the parallel lines require. The library's OCR
+                 ("a/Irs . vjlt =.>•/(,/, . ,,//,?", "al/ix = b/Jw") agrees with these
+                 readings as far as it goes. -->
+        </p>
+        <p>
+            This is the <term>principle of equivalence</term>.
+            In virtue of it and of axiom <xref ref="ch12-ax-ii" text="custom">(ii.)</xref>, if
+            <m>(a\equiv b)/h=1</m>, we can substitute <m>a</m> for <m>b</m> and
+            <foreign xml:lang="la">vice versa</foreign>, wherever they occur in a probability
+            whose premisses include <m>h</m>.
+            <!-- Faint: "(a  b)/h  1" is seen; the equivalence sign and the = are supplied. -->
+        </p>
+
+        <!-- Original: (13) -->
+        <theorem xml:id="ch13-thm-13">
+            <title>13</title>
+            <statement>
+                <p>
+                    <m>a/a=1</m>, unless <m>a</m> is inconsistent.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp a/a=aa/a=a/aa\cdot a/a \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{, }<xref ref="ch13-thm-12" text="custom">(12)</xref>\text{, and }<xref ref="ch12-def-X" text="custom">X.</xref>\text{,}</mrow>
+            </md>
+            <!-- Very faint: "a/a", "a a/a" (or the like), "a/aa . a a" are seen; read as
+                 a/a = aa/a = a/aa . a/a, which (iii.), (12) and X. give; the = signs are not
+                 visible. -->
+            whence <m>a/aa=1</m> by <xref ref="ch12-ax-ii" text="custom">(ii.)</xref>, unless
+            <m>a/a=0</m>,
+            <em>i.e.</em> <m>a/a=1</m>, unless <m>a</m> is inconsistent by
+            <xref ref="ch12-ax-iii" text="custom">(iii.)</xref>,
+            <xref ref="ch13-thm-12" text="custom">(12)</xref>, and
+            <xref ref="ch12-def-VI" text="custom">VI.</xref>
+        </p>
+
+        <!-- Original: (13.1) -->
+        <theorem xml:id="ch13-thm-13-1">
+            <title>13.1</title>
+            <statement>
+                <p>
+                    <m>\bar{a}/a=0</m>, unless <m>a</m> is inconsistent.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows from <xref ref="ch13-thm-13" text="custom">(13)</xref> and
+            <xref ref="ch13-thm-1-1" text="custom">(1.1)</xref>.
+        </p>
+
+        <!-- Original: (13.2) -->
+        <theorem xml:id="ch13-thm-13-2">
+            <title>13.2</title>
+            <statement>
+                <p>
+                    <m>a/\bar{a}=0</m>, unless <m>\bar{a}</m> is inconsistent.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows from <xref ref="ch12-ax-iii" text="custom">(iii.)</xref> by writing
+            <m>\bar{a}</m> for <m>a</m> in <xref ref="ch13-thm-13-1" text="custom">(13.1)</xref>.
+        </p>
+
+        <!-- Original: (14) -->
+        <theorem xml:id="ch13-thm-14">
+            <title>14</title>
+            <statement>
+                <p>
+                    If <m>a/b=0</m> and <m>a</m> is not inconsistent, <m>b/a=0</m>.
+                    <!-- Faint: the = signs are barely visible. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Let <m>f</m> be the group of assumptions, common to <m>a</m> and <m>b</m>, which we
+            have supposed to be included in every real group;
+            <md>
+                <mrow>\text{then} \amp a/b=a/bf \text{ and } b/a=b/af \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{ and }<xref ref="ch13-thm-12" text="custom">(12)</xref>\text{,}</mrow>
+                <mrow>\text{and} \amp a/bf\cdot b/f=b/af\cdot a/f \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref></mrow>
+                <mrow>\text{Since} \amp a/bf=0 \text{ by hypothesis,}</mrow>
+                <mrow>\text{and} \amp a/f\neq 0\text{, since } a \text{ is not inconsistent}</mrow>
+                <mrow>\amp \therefore b/af=0\text{,}</mrow>
+                <mrow>\text{whence} \amp b/a=0</mrow>
+            </md>
+            <!-- Faint: the = signs are supplied. In "a/f ≠ 0" the sign shows as a slanted
+                 stroke across bars, read as the not-equal sign; it is not clear, and only
+                 "≠" (or ">") fits the argument. -->
+        </p>
+        <p>
+            Thus, if <m>a</m> is impossible given <m>b</m>, then <m>b</m> is impossible given
+            <m>a</m>.
+        </p>
+
+        <!-- Original: (15) -->
+        <theorem xml:id="ch13-thm-15">
+            <title>15</title>
+            <statement>
+                <p>
+                    If <m>h_1/h_2=0</m>, <m>h_1h_2/h=0</m>.<fn xml:id="ch13-reading-2">The first line of the proof of (15) cites <q>II.</q> (the definition of certainty), but the step <m>h_1h_2/h = h_1/h_2h\cdot h_2/h</m> is the multiplication rule, Definition X. The same <q>II.</q> appears again in the proof of (23). We keep the reference as printed. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/21" visual="the question on GitHub">See the question on GitHub</url></fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp h_1h_2/h=h_1/h_2h\cdot h_2/h \amp\amp \text{by }<xref ref="ch12-def-II" text="custom">II.</xref>\text{,}</mrow>
+            </md>
+            <!-- As printed: "by II." (seen plainly, also in (23)); the step is Definition X.,
+                 which would be expected. -->
+            and since <m>h_1/h_2=0</m>, <m>h_1/h_2h=0</m> by
+            <xref ref="ch13-thm-8" text="custom">(8)</xref>, unless <m>h/h_2=0</m>, whence the
+            result by <xref ref="ch12-ax-iv-b" text="custom">(iv. <m>b</m>)</xref>, unless
+            <m>h/h_2=0</m>.
+            <!-- Faint: the = signs of "h1/h2 = 0, h1/h2h = 0" are supplied. -->
+            <!-- page 142 (PDF 162) -->
+            <md>
+                <mrow>\text{If} \amp h/h_2=0\text{, } h_2/h=0 \amp\amp \text{by }<xref ref="ch13-thm-14" text="custom">(14)</xref>\text{,}</mrow>
+            </md>
+            since we assume that <m>h</m> is not inconsistent, and hence
+            <md>
+                <mrow>\amp h_1h_2/h=0 \amp\amp \text{by }<xref ref="ch13-thm-8" text="custom">(8)</xref>\text{.}</mrow>
+            </md>
+        </p>
+        <p>
+            Thus, if <m>h_1</m> is impossible given <m>h_2</m>, <m>h_1h_2</m> is always
+            impossible and is excluded from every group.
+        </p>
+
+        <!-- Original: (15.1) -->
+        <theorem xml:id="ch13-thm-15-1">
+            <title>15.1</title>
+            <statement>
+                <p>
+                    If <m>h_1h_2/h=0</m> and <m>h_2h</m> is not inconsistent,
+                    <m>h_1/h_2h=0</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This, which is the converse of <xref ref="ch13-thm-15" text="custom">(15)</xref>,
+            follows from <xref ref="ch12-def-X" text="custom">X.</xref> and
+            <xref ref="ch13-thm-6" text="custom">(6)</xref>.
+        </p>
+
+        <!-- Original: (16) -->
+        <theorem xml:id="ch13-thm-16">
+            <title>16</title>
+            <statement>
+                <p>
+                    If <m>h_1/h_2=1</m>, <m>(h_1+\bar{h}_2)/h=1</m>,<fn xml:id="ch13-reading-3">The original prints <m>\bar{h}_1h_2/h=1</m>, perhaps a misprint for <m>\overline{\bar{h}_1h_2}/h=1</m>. The line follows by (1.3) from <m>\bar{h}_1h_2/h=0</m> on the line before, so it must be about the contradictory of <m>\bar{h}_1h_2</m> as a whole. As printed it contradicts that line. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/21" visual="the question on GitHub">See the question on GitHub</url></fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp \bar{h}_1/h_2=0 \amp\amp \text{by }<xref ref="ch13-thm-1" text="custom">(1)</xref>\text{.}</mrow>
+                <mrow>\amp \therefore \bar{h}_1h_2/h=0 \amp\amp \text{by }<xref ref="ch13-thm-15" text="custom">(15)</xref>\text{,}</mrow>
+                <mrow>\amp \therefore \bar{h}_1h_2/h=1 \amp\amp \text{by }<xref ref="ch13-thm-1-3" text="custom">(1.3)</xref>\text{,}</mrow>
+                <mrow>\amp \therefore (h_1+\bar{h}_2)/h=1 \amp\amp \text{by }<xref ref="ch13-thm-12" text="custom">(12)</xref>\text{ and }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{.}</mrow>
+            </md>
+        </p>
+
+        <!-- Original: (16.1) -->
+        <theorem xml:id="ch13-thm-16-1">
+            <title>16.1</title>
+            <statement>
+                <p>
+                    We may write <xref ref="ch13-thm-16" text="custom">(16)</xref>:
+                </p>
+                <p>
+                    If <m>h_1/h_2=1</m>, <m>(h_2\supset h_1)/h=1</m>, where
+                    <sq><m>\supset</m></sq> symbolises <sq>implies.</sq>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Thus if <m>h_1</m> follows from <m>h_2</m>, then it is always certain that
+            <m>h_2</m> implies <m>h_1</m>.
+        </p>
+
+        <!-- Original: (16.2) -->
+        <theorem xml:id="ch13-thm-16-2">
+            <title>16.2</title>
+            <statement>
+                <p>
+                    If <m>(h_1+\bar{h}_2)/h=1</m> and <m>h_2h</m> is not inconsistent,
+                    <m>h_1/h_2h=1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp \bar{h}_1h_2/h=0\text{, as in }<xref ref="ch13-thm-16" text="custom">(16)</xref>\text{,}</mrow>
+            </md>
+            <m>\therefore</m> <m>\bar{h}_1/h_2h=0</m> by
+            <xref ref="ch13-thm-15-1" text="custom">(15.1)</xref>, since <m>h_2h</m> is not
+            inconsistent,
+            <md>
+                <mrow>\amp \therefore h_1/h_2h=1 \amp\amp \text{by }<xref ref="ch13-thm-1-4" text="custom">(1.4)</xref>\text{.}</mrow>
+            </md>
+            This is the converse of <xref ref="ch13-thm-14" text="custom">(14)</xref>.<fn xml:id="ch13-reading-4">The original prints <q>the converse of (14)</q>, perhaps a misprint for <q>the converse of (16)</q>. Theorem <xref ref="ch13-thm-16-2"/> takes the conclusion of <xref ref="ch13-thm-16"/> as its hypothesis and draws the hypothesis of (16), just as (15.1) is called <q>the converse of (15)</q>. Theorem <xref ref="ch13-thm-14"/> is about something else. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/21" visual="the question on GitHub">See the question on GitHub</url></fn>
+        </p>
+
+        <!-- Original: (16.3) -->
+        <theorem xml:id="ch13-thm-16-3">
+            <title>16.3</title>
+            <statement>
+                <p>
+                    We may write <xref ref="ch13-thm-16-2" text="custom">(16.2)</xref>:
+                </p>
+                <p>
+                    If <m>(h_2\supset h_1)/h=1</m> and <m>h_2h</m> is not inconsistent,
+                    <m>h_1/h_2h=1</m>.
+                    <!-- The last "= 1" is faint; supplied as in (16.2). -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Thus, if we define a <sq><term>group</term></sq> as a set of propositions, which
+            follow from and are certain relatively to the proposition which specifies them, this
+            proposition proves that, if <m>h_2\supset h_1</m> and <m>h_2</m> belong to a group
+            <m>h_2h</m>, then <m>h_1</m> also belongs to this group.
+        </p>
+
+        <!-- Original: (17) -->
+        <theorem xml:id="ch13-thm-17">
+            <title>17</title>
+            <statement>
+                <p>
+                    If <m>(h_1\supset: a\equiv b)/h=1</m> and <m>h_1h</m> is not inconsistent,
+                    <m>a/h_1h=b/h_1h</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            This follows from <xref ref="ch13-thm-16-3" text="custom">(16.3)</xref> and
+            <xref ref="ch13-thm-12" text="custom">(12)</xref>.
+        </p>
+
+        <!-- Original: (18) -->
+        <theorem xml:id="ch13-thm-18">
+            <title>18</title>
+            <statement>
+                <p>
+                    <m>a/a=1</m> or <m>\bar{a}/\bar{a}=1</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp a/a=1\text{, unless } a \text{ is inconsistent,} \amp\amp \text{by }<xref ref="ch13-thm-13" text="custom">(13)</xref>\text{.}</mrow>
+            </md>
+        </p>
+        <p>
+            If <m>a</m> is inconsistent, <m>a/h=0</m>, where <m>h</m> is not inconsistent, and
+            <md>
+                <mrow>\text{therefore} \amp \bar{a}/h=1 \amp\amp \text{by }<xref ref="ch13-thm-1-3" text="custom">(1.3)</xref>\text{.}</mrow>
+            </md>
+            Thus unless <m>a</m> is inconsistent, <m>\bar{a}</m> is not inconsistent, and
+            therefore
+            <md>
+                <mrow>\amp \bar{a}/\bar{a}=1 \amp\amp \text{by }<xref ref="ch13-thm-13" text="custom">(13)</xref>\text{.}</mrow>
+            </md>
+            <!-- The page shows "unless a" without a bar and "ā" with one; kept as printed.
+                 After "where h is not inconsistent" and after "Thus unless a is
+                 inconsistent" the mark looks like a full stop, its tail perhaps lost; read
+                 as a comma, as the lower-case word after it requires. -->
+        </p>
+
+        <!-- Original: (19) -->
+        <theorem xml:id="ch13-thm-19">
+            <title>19</title>
+            <statement>
+                <p>
+                    <m>a\bar{a}/h=0</m>,
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp \bar{a}/\bar{a}=1 \text{ or } a/a=1 \amp\amp \text{by }<xref ref="ch13-thm-18" text="custom">(18)</xref>\text{,}</mrow>
+                <mrow>\amp \therefore a/\bar{a}=0 \text{ or } \bar{a}/a=0 \amp\amp \text{by }<xref ref="ch13-thm-1-1" text="custom">(1.1)</xref>\text{ and }<xref ref="ch13-thm-1-2" text="custom">(1.2)</xref>\text{.}</mrow>
+            </md>
+            <!-- Faint: "a/a" in the first line and the = signs of the second are barely
+                 visible. -->
+            In either case <m>a\bar{a}/h=0</m> by
+            <xref ref="ch13-thm-15" text="custom">(15)</xref>.
+        </p>
+        <!-- page 143 (PDF 163) -->
+        <p>
+            Thus it is impossible that both <m>a</m> and its contradictory should be true.
+            This is the <term>Law of Contradiction</term>.
+        </p>
+
+        <!-- Original: (20) -->
+        <theorem xml:id="ch13-thm-20">
+            <title>20</title>
+            <statement>
+                <p>
+                    <m>(a+\bar{a})/h=1</m>.<fn xml:id="ch13-reading-5">In the proof of (20) the first line is printed as <m>(a\bar{a}\equiv a+\bar{a})/h=1</m> and the second as <m>a+\bar{a}/h=0</m>, with no further bar. The argument needs the contradictory of <m>a+\bar{a}</m> in the second line, by (1.3), and a bar over <m>a\bar{a}</m> or over <m>a+\bar{a}</m> in the first, as with axiom (iii.) in Chapter XII. We keep both lines as printed. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/21" visual="the question on GitHub">See the question on GitHub</url></fn>
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{Since} \amp (a\bar{a}\equiv a+\bar{a})/h=1 \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{,}</mrow>
+                <mrow>\amp a+\bar{a}/h=0 \amp\amp \text{by }<xref ref="ch13-thm-19" text="custom">(19)</xref>\text{ and }<xref ref="ch13-thm-12" text="custom">(12)</xref>\text{,}</mrow>
+                <mrow>\amp \therefore (a+\bar{a})/h=1 \amp\amp \text{by }<xref ref="ch13-thm-1-3" text="custom">(1.3)</xref>\text{.}</mrow>
+            </md>
+            <!-- First line: printed plainly as (aā ≡ a + ā)/h = 1, with a short bar over the
+                 second a only and no long bar over aā; it follows axiom (iii.) as printed
+                 (with ā for b), on which see the reader's note in Chapter XII. The sense needs
+                 the contradictory of aā (or of a + ā). Second line: very faint; "a + ā/h"
+                 and "0" are seen, but not whether a bar or brackets cover "a + ā"; the sense,
+                 by (1.3), requires the contradictory of a + ā. Kept as seen. -->
+            Thus it is certain that either <m>a</m> or its contradictory is true.
+            This is the <term>Law of Excluded Middle</term>.
+        </p>
+
+        <!-- Original: (21) -->
+        <theorem xml:id="ch13-thm-21">
+            <title>21</title>
+            <statement>
+                <p>
+                    If <m>a/h_1=1</m> and <m>a/h_2=0</m>, <m>h_1h_2/h=0</m>.
+                    <!-- Very faint: "a/h1", "1", "h2", "0", "h1h2/h" and "0" are seen. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\text{For} \amp a/h_1h_2\cdot h_1/h_2=h_1/ah_2\cdot a/h_2\text{,}</mrow>
+                <mrow>\text{and} \amp \bar{a}/h_1h_2\cdot h_2/h_1=h_2/\bar{a}h_1\cdot \bar{a}/h_1 \amp\amp \text{by }<xref ref="ch12-def-X" text="custom">X.</xref>\text{,}</mrow>
+                <mrow>\amp \therefore a/h_1h_2\cdot h_1/h_2=0 \text{ and } \bar{a}/h_1h_2\cdot h_2/h_1=0\text{,}</mrow>
+            </md>
+            since, by hypothesis and <xref ref="ch13-thm-1" text="custom">(1)</xref>,
+            <m>\bar{a}/h_1=0</m> and <m>a/h_2=0</m>,
+            <md>
+                <mrow>\amp \therefore a/h_1h_2=0 \text{ or } h_1/h_2=0\text{,}</mrow>
+                <mrow>\text{and} \amp a/h_1h_2=1 \text{ or } h_2/h_1=0\text{,}</mrow>
+                <mrow>\amp \therefore h_1/h_2=0 \text{ or } h_2/h_1=0\text{.}</mrow>
+            </md>
+            <!-- Very faint throughout: the letters and subscripts are read from fragments
+                 (with the library's OCR, "a/y/^/2 . //,/// 2 =0", "a///1//2-l or //oM^O"),
+                 most = signs and the bars are barely visible; the readings follow the
+                 parallel lines and the hypothesis. -->
+            In either case <m>h_1h_2/h=0</m> by
+            <xref ref="ch13-thm-15" text="custom">(15)</xref>.
+        </p>
+        <p>
+            Thus, if a proposition is certain relatively to one set of premisses, and
+            impossible relatively to another set, the two sets are incompatible.
+        </p>
+
+        <!-- Original: (22) -->
+        <theorem xml:id="ch13-thm-22">
+            <title>22</title>
+            <statement>
+                <p>
+                    If <m>a/h_1=0</m> and <m>h_1/h=1</m>, <m>a/h=0</m>,
+                    <!-- Very faint: "a", "h1", "0", "h1", "1", "a/h", "0" are seen; the
+                         signs are supplied. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp ah_1/h=0 \text{ by }<xref ref="ch13-thm-15" text="custom">(15)</xref>\text{, } \therefore h_1/ah\cdot a/h=0\text{,}</mrow>
+                <mrow>\amp h_1/ah=1 \text{ by }<xref ref="ch13-thm-9" text="custom">(9)</xref>\text{, unless } a/h=0\text{.}</mrow>
+                <mrow>\amp \therefore \text{in any case } a/h=0\text{.}</mrow>
+            </md>
+            <!-- Very faint: letters read from fragments, = signs supplied. -->
+        </p>
+
+        <!-- Original: (23) -->
+        <theorem xml:id="ch13-thm-23">
+            <title>23</title>
+            <statement>
+                <p>
+                    If <m>b/a=0</m> and <m>b/\bar{a}=0</m>, <m>b/h=0</m>.<fn xml:id="ch13-reading-6">The third line of the proof of (23) cites <q>II. and (iv.)</q>, but the step from <m>ab/h=0</m> to <m>a/bh=0</m> or <m>b/h=0</m> uses Definition X. and theorem (6). We keep the references as printed. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/21" visual="the question on GitHub">See the question on GitHub</url></fn>
+                    <!-- Very faint: "b/a", "0", "b/ā", "0", "b/h" and "0" read from
+                         fragments; signs supplied. -->
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <md>
+                <mrow>\amp ab/h=0 \text{ and } \bar{a}b/h=0 \amp\amp \text{by }<xref ref="ch13-thm-15" text="custom">(15)</xref>\text{,}</mrow>
+                <mrow>\amp \therefore a/bh=0 \text{ or } b/h=0\text{,}</mrow>
+                <mrow>\text{and} \amp \bar{a}/bh=0 \text{ or } b/h=0 \amp\amp \text{by }<xref ref="ch12-def-II" text="custom">II.</xref>\text{ and }<xref ref="ch12-ax-iv" text="custom">(iv.)</xref>\text{,}</mrow>
+                <mrow>\text{whence} \amp b/h=0 \amp\amp \text{by }<xref ref="ch13-thm-1-4" text="custom">(1.4)</xref>\text{.}</mrow>
+            </md>
+            <!-- Very faint: letters read from fragments, = signs supplied. As printed: "by II.
+                 and (iv.)", as in (15); Definition X. would be expected for II. The bracket
+                 "(iv.)" may have lost a letter (iv. b or c) in the faint print. -->
+        </p>
+    </section>
 </chapter>
