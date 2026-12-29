@@ -1,0 +1,10 @@
+entry: ch11
+decisions:
+  - pdf_page: 144
+    where: "§ 5, first paragraph: \"by means of a logical principle\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The zoom shows 'logical principle' in italic, and the next sentence says what it means ('cannot be better defined ... than in terms of ... a formal implication'). The skill's rule on defined terms decides by the sentence, so it is a term, not an em; changed <em> to <term>."
+summary: "One finding, a minor markup point, confirmed on the scan and fixed: 'logical principle' in § 5 (PDF 144) is now a term. I checked only that finding against the page, not the rest of the entry; the questions the worker noted on faint marks (PDF 147, 150, 151) were already kept at their sensible readings with comments, and no reviewer raised them."
