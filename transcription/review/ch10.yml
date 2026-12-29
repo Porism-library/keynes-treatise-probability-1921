@@ -1,0 +1,32 @@
+entry: ch10
+decisions:
+  - pdf_page: 140
+    where: "§ 4, Definition IX, footnote 1 (ch10-fn-120-1), its first letter"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page image shows a plain italic b at the start of the footnote with no bar, while the bar over b in Definition IX's ab̄/h on the same page shows clearly. The reviewer's 300 dpi zoom says the same. The transcription had added the bar without a note. It now gives the printed b, and the slip is passed on as correction 1."
+  - pdf_page: 140
+    where: "§ 4, Definition IX, footnote 1 (ch10-fn-120-1)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '<m>b</m> stands for the contradictory of <m>b</m>.'
+    corrected: '<m>\bar{b}</m> stands for the contradictory of <m>b</m>.'
+    prints: '"$b$ stands for the contradictory of $b$"'
+    means: '"$\bar{b}$ stands for the contradictory of $b$"'
+    reason: 'The footnote explains the $\bar{b}$ of Definition IX, $ab/h+a\bar{b}/h=a/h$, and a letter cannot be the contradictory of itself.'
+    note: "Only one correction works: the footnote is attached to the a b̄/h term, and the book's convention (conventions.md) uses the bar for the contradictory. The bar is either missing or broken in the type. Bash, and so ./scan zoom, was denied in this session, so I checked the page only at 150 dpi. The bar in the main text shows there, and none shows in the footnote. This agrees with the reviewer's 300 dpi zoom. Left as printed: a second reviewer does not read the page so (The book has no misprint here. Zoomed in on the full-size photograph, the footnote's first letter is b with a bar over it (the contradictory sign used in Definition IX's a b-bar/h), and the last letter is a plain b. So the page reads 'b-bar stands for the contradictory of b', which is correct. The mistake is in the transcription, which left out the bar: the source should read <m>\\bar{b}</m> stands for the contradictory of <m>b</m>. That is a transcription fix, not a correction to the original)."
+    reading: 1
+    reader_note: The original prints "$b$ stands for the contradictory of $b$", perhaps a misprint for "$\bar{b}$ stands for the contradictory of $b$". The footnote explains the $\bar{b}$ of Definition IX, $ab/h+a\bar{b}/h=a/h$, and a letter cannot be the contradictory of itself.
+  - pdf_page: 137
+    pdf_pages: [137, 140]
+    where: "§ 2 (requiring, relevance, inference, implication); § 4 (addition, multiplication)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints these words in italic, and they are only mentioned here. The definitions come in Chapters XI and XII ('have to be given appropriate meanings by definition'), so the italic is stress, not a term defined on the spot. em is the right element, as the transcriber's notes judged."
+summary: "The first letter of the footnote to Definition IX had been given a bar the page does not print. It now gives the printed plain b, and the slip goes to the worker as correction 1, to be set right as b̄ with a note. The term/em finding is rejected. Bash was denied in this session, so I could not run ./scan zoom: the decisions rest on the 150 dpi page image and the reviewer's zoom."
