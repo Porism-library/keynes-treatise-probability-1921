@@ -1,7 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="preface" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Preface</title>
-    <p>
-        Not yet transcribed (printed pages v-vi).
+    <!-- page v (PDF 13) -->
+    <p xml:id="preface-p-1">
+        The subject matter of this book was first broached in the brain
+        of Leibniz, who, in the dissertation, written in his twenty-third
+        year, on the mode of electing the kings of Poland, conceived
+        of Probability as a branch of Logic.  A few years before, <q><foreign xml:lang="fr">un
+        problème,</foreign></q> in the words of Poisson, <q><foreign xml:lang="fr">proposé à un austère
+        janséniste par un homme du monde, a été l'origine du calcul
+        des probabilités.</foreign></q>  In the intervening centuries the algebraical
+        exercises, in which the Chevalier de la Méré interested Pascal,
+        have so far predominated in the learned world over the profounder
+        enquiries of the philosopher into those processes of
+        human faculty which, by determining reasonable preference,
+        guide our choice, that Probability is oftener reckoned with Mathematics
+        than with Logic.  There is much here, therefore, which is
+        novel, and, being novel, unsifted, inaccurate, or deficient.  I
+        propound my systematic conception of this subject for criticism
+        and enlargement at the hand of others, doubtful whether I
+        myself am likely to get much further, by waiting longer,
+        with a work, which, beginning as a Fellowship Dissertation,
+        and interrupted by the war, has already extended over
+        many years.
+    </p>
+    <p xml:id="preface-p-2">
+        It may be perceived that I have been much influenced by
+        W. E. Johnson, G. E. Moore, and Bertrand Russell, that is
+        to say, by Cambridge, which, with great debts to the writers
+        of Continental Europe, yet continues in direct succession
+        the English tradition of Locke and Berkeley and Hume, of
+        Mill and Sidgwick, who, in spite of their divergences of
+        <!-- page vi (PDF 14) -->
+        doctrine, are united in a preference for what is matter of
+        fact, and have conceived their subject as a branch rather of
+        science than of the creative imagination, prose writers, hoping
+        to be understood.
+    </p>
+    <!-- Signature: set flush right in capitals on the page ("J. M. KEYNES."). -->
+    <p xml:id="preface-signature">
+        J. M. Keynes.
+    </p>
+    <!-- Place and date: small capitals, then the month in italic, at the left, below the signature. -->
+    <p xml:id="preface-date">
+        King's College, Cambridge,
+        <em>May</em> 1, 1920.
     </p>
 </preface>
