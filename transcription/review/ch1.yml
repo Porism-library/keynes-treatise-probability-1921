@@ -1,0 +1,15 @@
+entry: ch1
+decisions:
+  - pdf_page: 25
+    where: "§ 4 (ch1-art-4), line 7: 'vague and unambiguous'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'unambiguous'
+    corrected: 'ambiguous'
+    prints: '"unambiguous"'
+    means: '"ambiguous"'
+    note: "the zoom shows 'vague and unambiguous' clearly; the sentence criticises 'happening' and 'events' as loose terms, so only 'ambiguous' fits (vague and ambiguous). The 'As printed' comment was replaced by <!-- CORRECTED 1 -->."
+summary: "One finding, a slip of the original ('vague and unambiguous' on PDF 25), confirmed on the scan and passed on as misprint 1 for correction to 'ambiguous'. No other departures from the scan were reported or seen."
