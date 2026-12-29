@@ -1,7 +1,919 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="bibliography" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page 429 (PDF 451): half-title "Bibliography"; page 430 (PDF 452) is blank. -->
     <title>Bibliography</title>
-    <p>
-        Not yet transcribed (printed pages 429-458).
-    </p>
+    <!-- page 431 (PDF 453) -->
+    <!-- Original: the heading "Bibliography" is printed again at the head of page 431, with "Introduction" below it. -->
+    <paragraphs xml:id="bibliography-introduction">
+        <title>Introduction</title>
+        <!-- An epigraph in small type; PreTeXt allows no epigraph in an appendix, so it is a blockquote. -->
+        <blockquote>
+            <p>
+                There is no opinion, however absurd or incredible, which has not been
+                maintained by some one of our philosophers.
+            </p>
+            <attribution>Descartes</attribution>
+        </blockquote>
+        <p>
+            The following Bibliography does not pretend to be complete,
+            but it contains a much longer list of what has been written
+            about Probability than can be found elsewhere. I have
+            hesitated a little before burdening this volume with the titles
+            of many works, so few of which are still valuable. But I was
+            myself much hampered, when first I embarked on the study of
+            this subject, by the absence of guide-posts to the scattered but
+            extensive literature of the subject; and a list which I drew up
+            for my own convenience, without much attention to bibliographical
+            nicety or to exact uniformity in the style of entry,
+            may be useful to others.
+        </p>
+        <p>
+            It is rather an arbitrary matter to decide what to include
+            and what to exclude. Probability overlaps many other topics,
+            and some of the most important references to it are to be
+            found in books, the main topic of which is something else. On
+            the other hand it would be absurd to include every casual
+            reference; and no useful purpose would have been served by
+            cataloguing the very numerous volumes dealing with Insurance,
+            Games of Chance, Statistics, Errors of Observation, and Least
+            Squares, which treat in detail these various applications of the
+            Theory of Probability. It has been a matter of some difficulty,
+            therefore, to know precisely where to draw the line. Where
+            the main subject of a book or paper is Probability proper, I
+            have included it, nearly regardless of my own view as to its
+            importance, and have not attempted to act as censor; but
+            where Probability is not the main subject or where an application
+            of Probability is concerned, the chief interest of which is
+            <!-- page 432 (PDF 454) -->
+            solely in the application itself, I have only included the entry
+            where I think it important, intrinsically or historically or
+            from the celebrity of the author. In particular, the existence
+            of Professor Mansfield Merriman's very extensive bibliography,
+            published in the <pubtitle>Transactions of the Connecticut Academy</pubtitle> for
+            1877, has made it possible to deal very lightly (and to the
+            extent of but few entries) with the inordinately large literature
+            of Least Squares. This list comprises 408 titles of writings
+            relating to the Method of Least Squares and the theory of
+            accidental errors of observation, and is sufficiently exhaustive
+            so far as relates to memoirs on this topic published before
+            1877.
+        </p>
+        <p>
+            Of bibliographical sources for Probability proper, Todhunter's
+            <pubtitle>History of the Mathematical Theory of Probability</pubtitle>
+            and Laurent's <pubtitle>Calcul des probabilités</pubtitle> are alone important. Of
+            <em>mathematical</em> works published before the time of Laplace,
+            Todhunter's list, and also his commentary and analysis, are
+            complete and exact,<mdash/>a work of true learning, beyond criticism.
+            The bibliographical catalogue at the conclusion of Laurent's
+            <pubtitle>Calcul</pubtitle> (published in 1873) is the longest list published hitherto
+            of general works on Probability. But it is unduly swollen by
+            the inclusion of numerous items on Insurance and Errors of
+            Observation, the bearing of which on Probability is very
+            slight;<fn>Laurent's list contains 310 titles, of which I have excluded 174 from my
+            list as being insufficiently relevant.</fn> it is chiefly mathematical in bias; and it is now
+            nearly fifty years old.
+        </p>
+        <p>
+            I have not read all these books myself, but I have read
+            more of them than it would be good for any one to read again.
+            There are here enumerated many dead treatises and ghostly
+            memoirs. The list is too long, and I have not always successfully
+            resisted the impulse to add to it in the spirit of a
+            collector. There are not above a hundred of these which it
+            would be worth while to preserve,<mdash/>if only it were securely
+            ascertained which these hundred are. At present a bibliographer
+            takes pride in numerous entries; but he would be a
+            more useful fellow, and the labours of research would be
+            lightened, if he could practise deletion and bring into existence
+            an accredited <em>Index Expurgatorius</em>. But this can only be
+            accomplished by the slow mills of the collective judgment of
+            <!-- page 433 (PDF 455) -->
+            the learned; and I have already indicated my own favourite
+            authors in copious footnotes to the main body of the text.
+        </p>
+        <p>
+            The list is long; yet there is, perhaps, no subject of equal
+            importance and of equal fascination to men's minds on which
+            so little has been written. It is now fifty-five years since
+            Dr. Venn, still an accustomed figure in the streets and courts
+            of Cambridge, first published his <pubtitle>Logic of Chance</pubtitle>; yet amongst
+            systematic works in the English language on the logical foundations
+            of Probability my Treatise is next to his in chronological
+            order.
+        </p>
+        <p>
+            The student will find many famous names here recorded.
+            The subject has preserved its mystery, and has thus attracted
+            the notice, profound or, more often, casual, of most speculative
+            minds,<mdash/><!-- The page is faded here: a point or comma after "minds", and a gap where the dash (read by the OCR) is barely visible. -->Leibniz, Pascal, Arnauld, Huygens, Spinoza, Jacques
+            and Daniel Bernoulli, Hume, D'Alembert, Condorcet, Euler,
+            Laplace, Poisson, Cournot, Quetelet, Gauss, Mill, Boole,
+            Tchebychef, Lexis, and Poincaré, to name those only who are
+            dead, are catalogued below.
+        </p>
+    </paragraphs>
+
+    <!-- The list has no heading of its own; the empty title keeps PreTeXt from adding "References". -->
+    <!-- One biblio for each printed paragraph: an author's first work begins with the name (small capitals in -->
+    <!-- the original, here in ordinary case); a further work of the same author, printed indented without the -->
+    <!-- name, is a biblio of its own; a bracketed comment on a work is a note of that work's biblio. -->
+    <references xml:id="bibliography-list">
+        <title/>
+        <biblio type="raw" xml:id="bibliography-abbott">Abbott, T. K. <q>On the Probability of Testimony and Arguments.</q> <pubtitle>Phil. Mag.</pubtitle> (4), vol. 27, 1864.</biblio>
+        <biblio type="raw" xml:id="bibliography-adrain">Adrain, R. <q>Research concerning the Probabilities of the Errors which happen in making Observations.</q> <pubtitle>The Analyst or Math. Museum</pubtitle>, vol. 1, pp. 93-109, 1808.
+            <note><p>[This paper, which contains the first deduction of the normal law of error, was partly reprinted by Abbé with historical notes in <pubtitle>Amer. Journ. Sci.</pubtitle> vol. i. pp. 411-415, 1871.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-ammon">Ammon, O. <q>Some Social Applications of the Doctrine of Probability.</q> <pubtitle>Journ. Pol. Econ.</pubtitle> vol. 7, 1899.</biblio>
+        <biblio type="raw" xml:id="bibliography-ampere">Ampère. <pubtitle>Considérations sur la théorie mathématique du jeu</pubtitle>. Pp. 63. 4to. Lyon, 1802.</biblio>
+        <biblio type="raw" xml:id="bibliography-ancillon">Ancillon. <q>Doutes sur les bases du calcul des probabilités.</q> <pubtitle>Mém. Ac. Berlin</pubtitle>, pp. 3-32, 1794-5.</biblio>
+        <biblio type="raw" xml:id="bibliography-arbuthnot">Arbuthnot, J. <pubtitle>Of the Laws of Chance, or a Method of Calculation of the Hazards of Game plainly Demonstrated</pubtitle>. 16mo. London, 1692.
+            <note><p>[Contains a translation of Huygens, <pubtitle>De ratiociniis in ludo aleae</pubtitle>.]</p></note></biblio>
+        <biblio type="raw">4th edition revised by John Hans. By whom is added a demonstration of the gain of the banker in any circumstance of the game call'd Pharaon, etc. Sm. 8vo. London, 1738.
+            <note><p>[For a full account of this book and discussion of the authorship, see Todhunter's <pubtitle>History</pubtitle>, pp. 48-53.]</p></note></biblio>
+        <biblio type="raw"><q>An Argument for Divine Providence, taken from the constant Regularity observ'd in the Births of both Sexes.</q> <pubtitle>Phil. Trans.</pubtitle> vol. 27, pp. 186-190 (1710-12).
+            <note><p>[Argues that the excess of male births is so invariable, that we may conclude that it is not an even chance whether a male or female be born.]</p></note></biblio>
+        <!-- page 434 (PDF 456) -->
+        <biblio type="raw" xml:id="bibliography-aristotle">Aristotle. <pubtitle>Anal. Prior.</pubtitle> ii. 27, 70<m>^{\mathrm{a}}</m> 3.</biblio>
+        <biblio type="raw"><pubtitle>Rhet.</pubtitle> i. 2, 1357 a 34.
+            <note><p>[See Zeller's <pubtitle>Aristotle</pubtitle> for further references.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-arnauld">Arnauld. (The Port Royal Logic.) <pubtitle>La Logique ou l'Art de penser</pubtitle>. 12mo. Paris, 1662. Another ed. C. Jourdain, Hachette, 1846. Transl. into Eng. with introduction by T. S. Baynes. London, 1851. xlvii + 430. See especially pp. 351-370.</biblio>
+        <!-- A wider space before the first entry under B, as before each new initial letter. -->
+        <biblio type="raw" xml:id="bibliography-babbage">Babbage, C. An Examination of some Questions connected with Games of Chance. 4to. 25 pp. <pubtitle>Trans. R. Soc. Edin.</pubtitle>, 1820.</biblio>
+        <biblio type="raw" xml:id="bibliography-bachelier">Bachelier, Louis. <pubtitle>Calcul des probabilités</pubtitle>. Tome i. 4to. Pp. vii + 517. Paris, 1912.</biblio>
+        <biblio type="raw"><pubtitle>Le Jeu, la chance, et le hasard</pubtitle>. Pp. 320. Paris, 1914.</biblio>
+        <biblio type="raw" xml:id="bibliography-bailey">[Bailey, Samuel.] <pubtitle>Essays on the pursuit of truth, on the progress of knowledge and on the fundamental principle of all evidence and expectation</pubtitle>. Pp. xii + 302. London, 1829.</biblio>
+        <biblio type="raw" xml:id="bibliography-baldwin">Baldwin. <pubtitle>Dictionary of Philosophy</pubtitle>. Bibliographical volumes; <em>s.v.</em> <q>Probability.</q></biblio>
+        <biblio type="raw" xml:id="bibliography-baniol">Baniol, A. <q>Le Hasard.</q> <pubtitle>Revue Internationale de Sociologie</pubtitle>. Pp. 16. 1912.</biblio>
+        <biblio type="raw" xml:id="bibliography-barbeyrac">Barbeyrac. <pubtitle>Traité du jeu</pubtitle>. 1st ed. 1709. 2nd ed. 1744.
+            <note><p>[Todhunter states (p. 196) that Barbeyrac is said to have published a discourse <q>Sur la nature du sort.</q>]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-bayes">Bayes, Thomas. An Essay towards solving a Problem in the Doctrine of Chances. <pubtitle>Phil. Trans.</pubtitle> vol. liii. pp. 370-418, 1763. A demonstration, etc. <pubtitle>Phil. Trans.</pubtitle> vol. liv. pp. 296-325, 1764.
+            <note><p>[Both the above were communicated by the Rev. Richard Price, and the second is partly due to him.]</p></note></biblio>
+        <biblio type="raw">German transl. <pubtitle>Versuch zur Lösung eines Problems der Wahrscheinlichkeitsrechnung</pubtitle>. Herausgegeben von H. E. Timerding. Sm. 8vo. Leipzig, 1908. Pp. 57.</biblio>
+        <biblio type="raw" xml:id="bibliography-beguelin">Béguelin. <q>Sur les suites ou séquences dans le loterie de Gênes.</q> <pubtitle>Hist. de l'Acad.</pubtitle> Pp. 231-280. Berlin, 1765.</biblio>
+        <biblio type="raw"><q>Sur l'usage du principe de la raison suffisante dans le calcul des probabilités.</q> <pubtitle>Hist. de l'Acad.</pubtitle> Pp. 382-412. Berlin, 1767. (Publ. 1769.)</biblio>
+        <biblio type="raw" xml:id="bibliography-bellavitis">Bellavitis. <q>Osservazioni sulla theoria delle probabilità.</q> <pubtitle>Atti del Instituto Veneto di Scienze, Lettere, ed Arti</pubtitle>, Venice, 1857.</biblio>
+        <biblio type="raw" xml:id="bibliography-benard">Benard. <q>Note sur une question de probabilités.</q> <pubtitle>Journal de l'École royale politechnique</pubtitle>. Vol. 15, Paris, 1855.</biblio>
+        <biblio type="raw" xml:id="bibliography-bentham">Bentham, J. <pubtitle>Rationale of Judicial Evidence</pubtitle>.
+            <note><p>See Introductory View, chap. xii., and Bk. i. chaps. v., vi., vii.</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-bernoulli-daniel">Bernoulli, Daniel. <q>Specimen theoriae novae de mensura sortis.</q> <pubtitle>Comm. Acad. Sci. Imp. Pet.</pubtitle> vol. v. pp. 175-192, 1738.</biblio>
+        <biblio type="raw">Germ. transl. 1896, by A. Pringsheim: <pubtitle>Die Grundlage der modernen Wertlehre. Versuch einer neuen Theorie der Wertbestimmung von Glücksfällen</pubtitle> (Einleitung von Ludvig Fick). Pp. 60. Leipzig, 1896.</biblio>
+        <biblio type="raw"><q>Recueil des pièces qui ont remporté le prix de l'Académie Royale des Sciences.</q> 1734. iii. pp. 95-144.
+            <note><p>[On <q>La cause physique de l'inclinaison des plans des orbites des planètes par rapport au plan de l'équateur de la révolution du soleil autour de son axe.</q>]</p></note></biblio>
+        <biblio type="raw"><q>Essai d'une nouvelle analyse de la mortalité causée par la petite vérole.</q> <pubtitle>Hist. de l'Acad.</pubtitle> pp. 1-45. Paris, 1760.</biblio>
+        <biblio type="raw">De usu algorithmi infinitesimalis in arte conjectandi specimen. <pubtitle>Novi Comm. Petrop.</pubtitle>, 1766. xii. pp. 87-98. A 2nd memoir. <pubtitle>Petrop.</pubtitle>, 1766. xii. pp. 99-126. See a criticism by Trembley, <pubtitle>Mém. de l'Acad.</pubtitle>, Berlin, 1799.</biblio>
+        <!-- page 435 (PDF 457): the page opens with the continuation head "Bernoulli, Daniel.—continued.", not transcribed. -->
+        <biblio type="raw">Disquisitiones analytiquae de novo problemate conjecturali. <pubtitle>Novi Comm. Petrop.</pubtitle> xiv. pp. 1-25, 1769. A 2nd memoir, <pubtitle>Petrop.</pubtitle> xiv. pp. 26-45, 1769.</biblio>
+        <biblio type="raw"><q>Dijudicatio maxime probabilis plurium observationum discrepantium atque verisimillima inductio inde formanda.</q> <pubtitle>Acta Acad.</pubtitle>, pp. 3-23. Petrop., 1777. Crit. by Euler, pp. 24-33.</biblio>
+        <biblio type="raw" xml:id="bibliography-bernoulli-jac">Bernoulli, Jac. <pubtitle>Ars conjectandi, opus posthumum</pubtitle>. Pp. ii + 306 + 35. Sm. 4to, Basileae, 1713.
+            <note>
+                <p>[Published by N. Bernoulli eight years after Jac. Bernoulli's death.]</p>
+                <p>Part I. Reprint with notes and additions of Huygens, <pubtitle>De ratiociniis in ludo aleae</pubtitle>.</p>
+                <p>Part II. Doctrina de permutationibus et combinationibus.</p>
+                <p>Part III. Explicans usum praecedentis doctrinae in variis sortitionibus et ludis aleae. [Twenty-four problems.]</p>
+                <p>Part IV. Tradens usum et applicationem praecedentis doctrinae in civilibus, moralibus et oeconomicis.</p>
+                <p>Tractatus de seriebus infinitis. [Not connected with the subject of Probability.]</p>
+                <p>Lettre à un amy, sur les partis du jeu de paume.</p>
+                <p>[The most important sections, including Bernoulli's Theorem, are in Part IV. For a very full account of the whole volume see Todhunter's <pubtitle>History</pubtitle>, chap. vii.]</p>
+                <p>Engl. Transl. of Part II. only, vide <xref ref="bibliography-maseres" text="custom"><em>Maseres</em></xref>.</p>
+                <p>Fr. transl. of Part I. only, vide <xref ref="bibliography-vastel" text="custom"><em>Vastel</em></xref>.</p>
+            </note></biblio>
+        <biblio type="raw">Germ. transl.: <pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>. 4<!-- The 4 is faint; the work has four parts. --> Teile mit dem Anhange: Brief an einem Freund über das Ballspiel, übers. u. hrsg. v. R. Haussner. 2 vols. Sm. 8vo. 1899.
+            <note><p>[See also <xref ref="bibliography-leibniz" text="custom"><em>Leibniz</em></xref>.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-bernoulli-john">Bernoulli, John. De alea, sive arte conjectandi, problemata quaedam. Collected ed. vol. iv. pp. 28-33. 1742.</biblio>
+        <biblio type="raw" xml:id="bibliography-bernoulli-john-grandson">Bernoulli, John (grandson). <q>Sur les suites ou séquences dans la loterie de Gênes.</q> <pubtitle>Hist. de l'Acad</pubtitle>, pp. 234-253. Berlin, 1769.</biblio>
+        <biblio type="raw"><q>Mémoire sur un problème de la doctrine du hasard.</q> <pubtitle>Hist. de l'Acad.</pubtitle>, pp. 384-408. Berlin, 1768.</biblio>
+        <biblio type="raw" xml:id="bibliography-bernoulli-nicholas">Bernoulli, Nicholas. <pubtitle>Specimina artis conjectandi, ad quaestiones juris applicatae</pubtitle>. Basel, 1709. Repr. <pubtitle>Act. Erud. Suppl.</pubtitle>, pp. 159-170, 1711.</biblio>
+        <biblio type="raw" xml:id="bibliography-bertrand">Bertrand, J. <pubtitle>Calcul des probabilités</pubtitle>. Pp. lvii + 332. Paris, 1889.</biblio>
+        <biblio type="raw"><q>Sur l'application du calcul des probabilités à la théorie des jugements.</q> <pubtitle>Comptes rendus</pubtitle>, 1887.</biblio>
+        <biblio type="raw"><q>Les Lois du hasard.</q> <pubtitle>Rev. des Deux Mondes</pubtitle>, p. 758. Avril 1884.</biblio>
+        <biblio type="raw" xml:id="bibliography-bessel">Bessel. <q>Untersuchung über die Wahrscheinlichkeit der Beobachtungsfehler.</q> <pubtitle>Astr. Nachrichten</pubtitle>, vol. xv. pp. 369-404, 1838.</biblio>
+        <biblio type="raw">Also <pubtitle>Abhandl. von Bessel</pubtitle>, vol. ii. pp. 372-391. Leipzig, 1875.</biblio>
+        <biblio type="raw" xml:id="bibliography-bicquilley">Bicquilley, C. F. de. <pubtitle>Du calcul des probabilités</pubtitle>. 164 pp., 1783. 2nd ed. 1805.</biblio>
+        <biblio type="raw">Germ. transl. by C. F. Rüdiger. Leipzig, 1788.</biblio>
+        <biblio type="raw" xml:id="bibliography-bienayme">Bienaymé, J. <q>Sur un principe que Poisson avait cru découvrir et qu'il avait appelé loi des grands nombres.</q> <pubtitle>Comptes rendus de l'Acad. des Sciences morales</pubtitle>, 1855.
+            <note><p>[Reprinted in <pubtitle>Journal de la Soc. de Statistiques de Paris</pubtitle>, pp. 199-204, 1876.]</p></note></biblio>
+        <biblio type="raw"><q>Probabilité de la constance des causes conclue des effets observés.</q> <pubtitle>Procès-verbaux de la Soc. Philomathique</pubtitle>, 1840.<!-- These two lines are faint; the accents are read as on the next page. --></biblio>
+        <biblio type="raw"><q>Sur la probabilité des résultats moyens des observations, etc.</q> <pubtitle>Sav. Étrangers</pubtitle>. v., 1838.</biblio>
+        <!-- page 436 (PDF 458): continuation head "Bienaymé, J.—continued.", not transcribed. -->
+        <biblio type="raw"><q>Théorème sur la probabilité des résultats moyens des observations.</q> <pubtitle>Procès-verbaux de la Soc. Philomathique</pubtitle>, 1839.</biblio>
+        <biblio type="raw"><q>Considérations à l'appui de la découverte de Laplace sur la loi de probabilité dans la méthode des moindres carrés.</q> <pubtitle>Comptes rendus des séances de l'Académie des Sciences</pubtitle>, vol. xxxvii., 1853.
+            <note><p>[Reprinted in <pubtitle>Journal de Liouville</pubtitle>, 2nd series, vol. xii., 1867, pp. 158-176.]</p></note></biblio>
+        <biblio type="raw"><q>Remarques sur les différences qui distinguent l'interpolation de Cauchy de la méthode des moindres carrés.</q> <pubtitle>Comptes rendus</pubtitle>, 1853.</biblio>
+        <biblio type="raw"><q>Probabilité des erreurs dans la méthode des moindres carrés.</q> <pubtitle>Journ. Liouville</pubtitle>, vol. xvii., 1852.</biblio>
+        <biblio type="raw" xml:id="bibliography-binet">Binet. <q>Recherches sur une question de probabilité</q> (Poisson's Theorem). <pubtitle>Comptes rendus</pubtitle>, 1844.</biblio>
+        <biblio type="raw" xml:id="bibliography-blaschke">Blaschke, E. <pubtitle>Vorlesungen über mathematische Statistik</pubtitle>. Pp. viii + 268. Leipzig, 1906.</biblio>
+        <biblio type="raw" xml:id="bibliography-bobek">Bobek, K. J. <pubtitle>Lehrbuch der Wahrscheinlichkeitsrechnung</pubtitle>. Nach System Kleyer. Pp. 296. Stuttgart, 1891.</biblio>
+        <biblio type="raw" xml:id="bibliography-bohlmann">Bohlmann, G. <q>Die Grundbegriffe der Wahrscheinlichkeitsrechnung in ihrer Anwendung auf die Lebensversicherung.</q> <pubtitle>Atti del IV Congr. intern. dei matematici</pubtitle>, Rome, 1909.</biblio>
+        <biblio type="raw" xml:id="bibliography-boole">Boole, G. <pubtitle>Investigations of Laws of Thought on which are founded the Mathematical Theories of Logic and Probabilities</pubtitle>. Pp. ix + 424. London, 1854.</biblio>
+        <biblio type="raw"><q>Proposed Questions in the Theory of Probabilities.</q> <pubtitle>Cambridge and Dublin Math. Journal</pubtitle>, 1852.</biblio>
+        <biblio type="raw"><q>On the Theory of Probabilities, and in particular on Michell's Problem of the Distribution of the Fixed Stars.</q> <pubtitle>Phil. Mag.</pubtitle>, 1851.</biblio>
+        <biblio type="raw"><q>On a General Method in the Theory of Probabilities.</q> <pubtitle>Phil. Mag.</pubtitle>, 1852.</biblio>
+        <biblio type="raw"><q>On the Solution of a Question in the Theory of Probabilities.</q> <pubtitle>Phil. Mag.</pubtitle>, 1854.</biblio>
+        <biblio type="raw"><q>Reply to some Observations published by Mr. Wilbraham in the <pubtitle>Phil. Mag.</pubtitle> vii. p. 465, on Boole's <sq>Laws of Thought.</sq></q> <pubtitle>Phil. Mag.</pubtitle>, 1854.</biblio>
+        <biblio type="raw"><q>Further Observations in reply to Mr. Wilbraham.</q> <pubtitle>Phil. Mag.</pubtitle>, 1854.</biblio>
+        <biblio type="raw"><q>On the Conditions by which the Solutions of Questions in the Theory of Probabilities are limited.</q> <pubtitle>Phil. Mag.</pubtitle>, 1854.</biblio>
+        <biblio type="raw"><q>On certain Propositions in Algebra connected with the Theory of Probabilities.</q> <pubtitle>Phil. Mag.</pubtitle>, 1855.</biblio>
+        <biblio type="raw"><q>On the Application of the Theory of Probabilities to the Question of the Combination of Testimonies or Judgments.</q> <pubtitle>Edin. Phil. Trans.</pubtitle> vol. xxi. pp. 597-652, 1857.</biblio>
+        <biblio type="raw"><q>On the Theory of Probabilities.</q> <pubtitle>Roy. Soc. Proc.</pubtitle> vol. xii. pp. 179-184, 1862-1863.</biblio>
+        <biblio type="raw" xml:id="bibliography-borchardt">Borchardt, B. <pubtitle>Einführung in die Wahrscheinlichkeitslehre</pubtitle>. vi + 86. Berlin, 1889.</biblio>
+        <biblio type="raw" xml:id="bibliography-bordoni">Bordoni, A. Sulle probabilità. 4to. <pubtitle>Giorn. dell' I. R. Instit. Lombardo di Scienze</pubtitle>. T. iv. Nuova Serie. Milano, 1852.</biblio>
+        <biblio type="raw" xml:id="bibliography-borel">Borel, E. <pubtitle>Éléments de la théorie des probabilités</pubtitle>. 8vo, pp. vii + 191. Paris, 1909. 2nd ed. 1910.</biblio>
+        <biblio type="raw"><pubtitle>Le Hasard</pubtitle>. Pp. iv + 312. Paris, 1914.</biblio>
+        <biblio type="raw"><q>Le Calcul des probabilités et la méthode des majorités.</q> <pubtitle>L'Année psychologique</pubtitle>, vol. 14, pp. 125-151. Paris, 1908.</biblio>
+        <biblio type="raw"><q>Les Probabilités dénombrables et leurs applications arithmétiques.</q> <pubtitle>Rendiconti del Circolo matematico di Palermo</pubtitle>, 1909.</biblio>
+        <biblio type="raw"><q>Le Calcul des probabilités et la mentalité individualiste.</q> <pubtitle>Revue du Mois</pubtitle>, vol. 6, pp. 641-650, 1908.</biblio>
+        <!-- page 437 (PDF 459): continuation head "Borel, E.—continued.", not transcribed. Much of this page is faintly printed. -->
+        <biblio type="raw"><q>La Valeur practique du calcul des probabilités.</q> <pubtitle>Revue du Mois</pubtitle>, vol. 1, pp. 424-437, 1906.</biblio>
+        <biblio type="raw"><q>Les Probabilités et M. le Dantec.</q> <pubtitle>Revue du Mois</pubtitle>, vol. 12, pp. 77-91, 1911.</biblio>
+        <biblio type="raw" xml:id="bibliography-bortkiewicz">Bortkiewicz, L. von. <pubtitle>Das Gesetz der kleinen Zahlen</pubtitle>. 8vo, pp. viii + 52, Leipzig, 1898.</biblio>
+        <biblio type="raw"><q>Anwendungen der Wahrscheinlichkeitsrechnung auf Statistik.</q> <pubtitle>Encyklopädie der mathematischen Wissenschaften</pubtitle>, Band 1, Heft 6.</biblio>
+        <biblio type="raw"><q>Wahrscheinlichkeitstheorie und Erfahrung.</q> <pubtitle>Zeitschrift für Philosophie und philosophische Kritik</pubtitle>, vol. 121, pp. 71-81. Leipzig, 1903.
+            <note><p>[With reference to Marbe, Brömse, and Grimsehl, <em>q.v.</em>]</p></note></biblio>
+        <biblio type="raw"><q>Kritische Betrachtungen zur theoretischen Statistik.</q> <pubtitle>Jahrb. f. Nationalök. u. Stat.</pubtitle> (3), vol. 8, pp. 641-680, 1894; vol. 10, pp. 321-360, 1895; vol. 11, pp. 671-705, 1896.</biblio>
+        <biblio type="raw"><q>Die erkenntnistheoretischen Grundlagen der Wahrscheinlichkeitsrechnung.</q> <pubtitle>Jahrb. f. Nationalök. u. Stat.</pubtitle> (3), vol. 17, pp. 230-244, 1899.
+            <note><p>[Criticised by Stumpf., <em>q.v.</em>, who is answered by Bortkiewicz, <em>loc. cit.</em>, vol. 18, pp. 239-242, 1899.]</p></note></biblio>
+        <biblio type="raw"><q>Zur Verteidigung des Gesetzes der kleinen Zahlen.</q> <pubtitle>Jahrb. f. Nationalök. u. Stat.</pubtitle> (3), vol. 39, pp. 218-236, 1910.
+            <note><p>[The literature of this topic is not fully dealt with in this Bibliography, but very full references to it will be found in the above article.]</p></note></biblio>
+        <biblio type="raw"><q>Über den Präzisionsgrad des Divergenzkoeffizientes.</q> <pubtitle>Mitteil. des Verbandes der österr. und ungar. Versicherungstechniker</pubtitle>, vol. 5.</biblio>
+        <biblio type="raw"><q>Realismus und Formalismus in der mathematischen Statistik.</q> <pubtitle>Allg. Stat. Archiv</pubtitle>, vol. ix. pp. 225-256. Munich, 1915.</biblio>
+        <biblio type="raw"><pubtitle>Die Iterationen: ein Beitrag zur Wahrscheinlichkeitstheorie</pubtitle>. Pp. xii + 205. Berlin, 1917.</biblio>
+        <biblio type="raw"><pubtitle>Die radioaktive Strahlung als Gegenstand wahrscheinlichkeitstheoretischer Untersuchungen</pubtitle>. Pp. 84. Berlin, 1913.</biblio>
+        <biblio type="raw"><q>Wahrscheinlichkeitstheoretische Untersuchungen über die Knabenquote bei Zwillings Gebieten.</q> <pubtitle>Sitzungsber. der Berliner Math. Ges.</pubtitle>, vol. xvii. pp. 8-14, 1918.</biblio>
+        <biblio type="raw"><pubtitle>Homogeneität und Stabilität in der Statistik</pubtitle>. Pp. 81 (Extracted from the <pubtitle>Skandinavisk Aktuarietidskrift</pubtitle>.) Uppsala, 1918.</biblio>
+        <biblio type="raw" xml:id="bibliography-bostwick">Bostwick, A. E. <q>The Theory of Probabilities.</q> <pubtitle>Science</pubtitle>, iii., 1896, p. 66.</biblio>
+        <biblio type="raw" xml:id="bibliography-boutroux">Boutroux, Pierre. <q>Les Origines du calcul des probabilités.</q> <pubtitle>Revue du Mois</pubtitle>, vol. 5, pp. 641-654, 1908.</biblio>
+        <biblio type="raw" xml:id="bibliography-bowley">Bowley, A. L. <pubtitle>Elements of Statistics</pubtitle>. Pp. xi + 459. 4th ed. London, 1920.</biblio>
+        <biblio type="raw" xml:id="bibliography-bradley">Bradley, F. H. <pubtitle>The Principles of Logic</pubtitle>. Bk. i. chap. 8, §§ 32-63, pp. 201-2<!-- UNREADABLE: PDF page 459, the rest of the last page number (one or two figures after "201-2") is too faint to read. -->. London, 1883.<!-- The whole entry is faint; the comma after "London" is not visible. --></biblio>
+        <biblio type="raw" xml:id="bibliography-bravais">Bravais. <q>Analyse mathématique sur les probabilités des erreurs de situation d'un point.</q> <pubtitle>Mém. Sav.</pubtitle> vol. 9, pp. 255-332, Paris, 1846.<!-- The first line is faint; read from the letter shapes and the library's OCR. --></biblio>
+        <biblio type="raw" xml:id="bibliography-brendel">Brendel.<!-- The name is faint: B, D, E, L are clear, the rest fits "Brendel". --> <pubtitle>Wahrscheinlichkeitsrechnung mit Einschluss der Anwendungen</pubtitle>. Göttingen, 1907.</biblio>
+        <biblio type="raw" xml:id="bibliography-broad">Broad, C. D. <q>The Relation between Induction and Probability.</q> <pubtitle>Mind</pubtitle>, vol. xxvii. (1918). Pp. 389-404, and vol. xxix. (1920) pp. 11-45.</biblio>
+        <biblio type="raw" xml:id="bibliography-bromse">Brömse, H. Untersuchungen zur Wahrscheinlichkeitslehre. (Mit besonderer Beziehung auf Marbes Schrift (<em>q.v.</em>).)
+            <note>
+                <p><pubtitle>Zeitschrift für Philosophie und philosophische Kritik</pubtitle>. Band 118. Leipzig, 1901. Pp. 145-153.</p>
+                <p>(See also Marbe, Grimsehl, and v. Bortkiewicz.)</p>
+            </note></biblio>
+        <!-- page 438 (PDF 460) -->
+        <biblio type="raw" xml:id="bibliography-brunn">Brunn, Dr. Hermann. <q>Über ein Paradoxon der Wahrscheinlichkeitsrechnung.</q> <pubtitle>Sitzungsberichte der philos.-philol. Klasse der K. bayrische Akademie</pubtitle>, pp. 692-712, 1892.</biblio>
+        <biblio type="raw" xml:id="bibliography-bruns">Bruns, H. <pubtitle>Wahrscheinlichkeitsrechnung und Kollektivmasslehre</pubtitle>. 8vo. Pp. viii + 310 + 18. Leipzig, 1906.</biblio>
+        <biblio type="raw"><q>Das Gruppenschema für zufällige Ereignisse.</q> <pubtitle>Abhandl. d. Leipz. Ges. d. Wissensch.</pubtitle> vol. xxix. pp. 579-628, 1906.</biblio>
+        <biblio type="raw" xml:id="bibliography-bryant">Bryant, Sophie. <q>On the Failure of the Attempt to deduce inductive Principles from the Mathematical Theory of Probabilities.</q> <pubtitle>Phil. Mag.</pubtitle> S. 5, No. 109, Suppl. vol. 17.</biblio>
+        <biblio type="raw" xml:id="bibliography-buffon">Buffon. <q>Essai d'arithmétique morale.</q> <pubtitle>Supplément à l'Histoire Naturelle</pubtitle>, vol. 4, 103 pp. 4to. 1777. <pubtitle>Hist. Ac. Par.</pubtitle> pp. 43-45, 1733.</biblio>
+        <biblio type="raw" xml:id="bibliography-bunyakovski">Bunyakovski. <pubtitle>Osnovaniya, etc.</pubtitle> (Principles of the Mathematical Theory of Probabilities.) Petersburg, 1846.</biblio>
+        <biblio type="raw" xml:id="bibliography-burbury">Burbury, S. H. <q>On the Law of Probability for a System of correlated variables.</q> <pubtitle>Phil. Mag.</pubtitle> (6), vol. 17, pp. 1-28, 1909.</biblio>
+        <!-- A wider space before the first entry under C. -->
+        <biblio type="raw" xml:id="bibliography-campbell">Campbell, R. <q>On a Test for ascertaining whether an observed Degree of Uniformity, or the reverse, in tables of Statistics is to be looked upon as remarkable.</q> <pubtitle>Phil. Mag.</pubtitle>, 1859.</biblio>
+        <biblio type="raw"><q>On the Stability of Results based upon average Calculations.</q> <pubtitle>Journ. Inst. Act.</pubtitle> vol. 9, p. 216.</biblio>
+        <biblio type="raw"><pubtitle>A popular Introduction to the Theory of Probabilities</pubtitle>. Pp. 16, Edinburgh, 1865.</biblio>
+        <biblio type="raw" xml:id="bibliography-cantelli">Cantelli, F. P. <q>Sulla applicazione delle probabilità parziali alla statistica.</q> <pubtitle>Giornale di Matematica finanziaria</pubtitle>, vol. i. (1919), pp. 30-44.</biblio>
+        <biblio type="raw" xml:id="bibliography-cantor-g">Cantor, G. <pubtitle>Historische Notizen über die Wahrscheinlichkeitsrechnung</pubtitle>. 4to. 8 pp. Halle, 1874.</biblio>
+        <biblio type="raw" xml:id="bibliography-cantor-m">Cantor, M. <pubtitle>Politische Arithmetik oder die Arithmetik des täglichen Lebens</pubtitle>. Pp. x + 155. Leipzig, 1898, 2nd ed. 1903.</biblio>
+        <biblio type="raw" xml:id="bibliography-canz">Canz, E. C. <pubtitle>Tractatio synoptica de probabilitate juridica sive de praesumtione</pubtitle>. 4to. Tübingen, 1751.</biblio>
+        <biblio type="raw" xml:id="bibliography-caramuel">Caramuel, John. <pubtitle>Kybeia, quae combinatoriae genus est, de alea, et ludis fortunae serio disputans</pubtitle>. 1670. [Includes a reprint of Huygens, which is attributed to Longomontanus.]</biblio>
+        <biblio type="raw" xml:id="bibliography-cardan">Cardan. <pubtitle>De ludo aleae</pubtitle>. fo., 15 pp. 1663. [Cardan ob. 1576.]</biblio>
+        <biblio type="raw" xml:id="bibliography-carvello">Carvello, E. <pubtitle>Le Calcul des probabilités et ses applications</pubtitle>. 8vo. Pp. ix + 169. Paris, 1912.</biblio>
+        <biblio type="raw" xml:id="bibliography-castelnuovo">Castelnuovo, Guido. <pubtitle>Calcolo delle probabilità</pubtitle>. Large 8vo. Pp. xxiii + 373. Rome, 1919.</biblio>
+        <biblio type="raw" xml:id="bibliography-catalan">Catalan, E. <q>Solution d'un problème de probabilité, relatif au jeu de rencontre.</q> <pubtitle>Journ. Liouville</pubtitle>, vol. ii., 1837.</biblio>
+        <biblio type="raw"><q>Deux problèmes de probabilités.</q> <pubtitle>Journ. Liouville</pubtitle>, vol. vi.</biblio>
+        <biblio type="raw"><pubtitle>Problèmes et théorèmes de probabilités</pubtitle>. 4to. 1884.</biblio>
+        <biblio type="raw" xml:id="bibliography-cauchy">Cauchy. <pubtitle>Sur le système de valeurs qu'il faut attribuer à divers éléments déterminés par un grand nombre d'observations</pubtitle>. 4to. Paris, 1814.</biblio>
+        <biblio type="raw" xml:id="bibliography-cayley">Cayley, A. <q>On a Question in the Theory of Probabilities.</q> <pubtitle>Phil. Mag.</pubtitle>, 1853.</biblio>
+        <biblio type="raw" xml:id="bibliography-cesaro">Cesàro, E. <q>Considerazioni sul concetto di probabilità.</q> <pubtitle>Periodico di Matematica</pubtitle>, vi., 1891.</biblio>
+        <biblio type="raw" xml:id="bibliography-charlier">Charlier, C. V. L. <pubtitle>Researches into the Theory of Probability</pubtitle>. Publ. in Engl. in <pubtitle>Meddelanden from Lund's Astronom. Observatorium</pubtitle>, Series ii., No. 24. 4to. 51 pp. Lund, 1906.</biblio>
+        <biblio type="raw"><q>Contributions to the Mathematical Theory of Statistics,</q> <pubtitle>Arkiv för matematik, astronomi och fysik</pubtitle>, vols. 7, 8, 9, <em>passim</em>.</biblio>
+        <biblio type="raw"><pubtitle>Vorlesungen über die Grundzüge der mathematischen Statistik</pubtitle>. Sm. 4to. Pp. 125. Lund, 1920.</biblio>
+        <!-- page 439 (PDF 461) -->
+        <biblio type="raw" xml:id="bibliography-charpentier">Charpentier, T. V. <q>Sur la nécessité d'instituer la logique du probable.</q> <pubtitle>Comptes rendus de l'Acad. des Sciences morales</pubtitle>, vol. i. p. 103, 1875.</biblio>
+        <biblio type="raw"><q>La Logique du probable.</q> <pubtitle>Rev. phil.</pubtitle> vol. vi. pp. 23-38, 146-163, 1878.</biblio>
+        <biblio type="raw" xml:id="bibliography-chrystal">Chrystal, G. <pubtitle>On some Fundamental Principles in the Theory of Probability</pubtitle>. London, 1891.</biblio>
+        <biblio type="raw" xml:id="bibliography-clark">Clark, Samuel. <pubtitle>The Laws of Chance: or a Mathematical Investigation of the Probability arising from any proposed Circumstance of Play, etc.</pubtitle> Pp. ii + 204, 1758.</biblio>
+        <biblio type="raw" xml:id="bibliography-cohen">Cohen, J. <pubtitle>Chance: A Comparison of 4 Facts with the Theory of Probabilities</pubtitle>. Pp. 47. London, 1905.</biblio>
+        <biblio type="raw" xml:id="bibliography-condorcet">Condorcet, Marquis de. <pubtitle>Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix</pubtitle>. 4to. Pp. cxci + 304. Paris, 1785. Another edition, 1804.</biblio>
+        <biblio type="raw"><q>Sur les événements futurs.</q> <pubtitle>Acad. des Sc.</pubtitle>, 1803.</biblio>
+        <biblio type="raw">Memoir on Probabilities in six parts:
+            <note>
+                <p>1. <q>Réflexions sur la règle générale qui prescrit de prendre pour valeur d'un événement incertain la probabilité de cet événement, multipliée par la valeur de l'événement en lui-même.</q> <pubtitle>Hist. de l'Acad.</pubtitle> pp. 707-728. Paris, 1781.</p>
+                <p>2. <q>Application de l'analyse à cette question: Déterminer la probabilité qu'un arrangement régulier est l'effet d'une intention de le produire.</q> <pubtitle>Hist. de l'Acad.</pubtitle>, Paris, 1781. With Part i.</p>
+                <p>3. Sur l'évaluation des droits éventuels. 1782, pp. 674-691.</p>
+                <p>4. Réflexions sur la méthode de déterminer la probabilité des événements futurs, d'après l'observation des événements passés. 1783, pp. 539-559.</p>
+                <p>5. Sur la probabilité des faits extraordinaires. 1783, with Part 4.</p>
+                <p>6. Application des principes de l'article précédent à quelques questions de critique. 1784, pp. 454-468.</p>
+            </note></biblio>
+        <biblio type="raw" xml:id="bibliography-coover">Coover, J. <pubtitle>Experiments in Psychical Research at Leland Stanford Junior University</pubtitle>. Pp. 641. Stanford University, California, 1917.
+            <note><p>[See Psychical Research and Statistical Method by F. Y. Edgeworth, <pubtitle>Stat. Jl.</pubtitle><!-- Printed "JL.": a capital J and a small capital L. -->, vol. lxxxii. (1919), p. 222.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-corbaux">Corbaux, F. <pubtitle>Essais métaphysiques et mathématiques sur le hasard</pubtitle>. 8vo. Paris, 1812.</biblio>
+        <biblio type="raw" xml:id="bibliography-costa">Costa. <pubtitle>Probabilité du tir</pubtitle>. 8vo. Paris, 1825.</biblio>
+        <biblio type="raw"><q>Question de probabilité applicable aux décisions rendues par les jurés.</q> <pubtitle>Liouv. J.</pubtitle> (1), vii., 1842.</biblio>
+        <biblio type="raw" xml:id="bibliography-courcy">Courcy, Alph. de. <pubtitle>Essai sur les lois du hasard suivi d'étendus sur les assurances</pubtitle>. 8vo. Paris, 1862.</biblio>
+        <biblio type="raw" xml:id="bibliography-cournot">Cournot, A. <pubtitle>Revue de Métaphysique et de Morale</pubtitle>, May 1905. Numéro spécialement consacré à Cournot. See especially:
+            <note>
+                <p>F. Faure: <q>Les Idées de Cournot sur la statistique,</q> pp. 395-411.</p>
+                <p>D. Parodi: <q>Le Criticisme de Cournot,</q> pp. 451-484.</p>
+                <p>F. Mentré: <q>Les Racines historiques du probabilisme rationnel de Cournot,</q> pp. 485-508.</p>
+            </note></biblio>
+        <biblio type="raw">Art. <q>Probabilités.</q> <pubtitle>Dictionnaire de Franck</pubtitle>.</biblio>
+        <biblio type="raw"><q>Sur la probabilité des jugements et la statistique.</q> <pubtitle>Journal de Liouville</pubtitle>, t. iii. p. 257.</biblio>
+        <biblio type="raw"><q>Mémoire sur les applications du calcul des chances à la statistique judiciaire.</q> <pubtitle>Liouv. J.</pubtitle> (1) iii., 1838.<!-- Faint: no comma is visible after "(1)". --></biblio>
+        <biblio type="raw"><pubtitle>Exposition de la théorie des chances et des probabilités</pubtitle>. Pp. viii + 448. Paris, 1843.<!-- Faint line. --></biblio>
+        <biblio type="raw">German translation by C. H. Schnuse. 8vo. Braunschweig, 1849.</biblio>
+        <biblio type="raw" xml:id="bibliography-couturat">Couturat, L. <pubtitle>La Logique de Leibniz d'après des documents inédits</pubtitle>. Pp. xiv + 608. Paris, 1901.
+            <!-- page 440 (PDF 462): continuation head "Couturat, L.—continued.", not transcribed. -->
+            <note><p>[See especially chap. vi. for references to Leibniz's views on Probability.]</p></note></biblio>
+        <biblio type="raw"><pubtitle>Opuscules et fragments inédits de Leibniz</pubtitle>. Paris, 1903.</biblio>
+        <biblio type="raw" xml:id="bibliography-craig">Craig. <pubtitle>Theologiae Christianae principia mathematica</pubtitle>. 4to. London, 1699. Reprinted Leipzig, 1755.</biblio>
+        <biblio type="raw" xml:id="bibliography-craig-2">[Craig (?).] <q>A Calculation of the Credibility of Human Testimony.</q> <pubtitle>Phil. Trans.</pubtitle> vol. xxi. pp. 359-365, 1699.
+            <note><p>[Also attributed to <xref ref="bibliography-halley" text="custom">Halley</xref>.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-crakanthorpe">Crakanthorpe, R. <pubtitle>Logica</pubtitle>. 1st ed. London, 1622. 2nd ed. London, 1641 (auctior et emendatior). 3rd ed. Oxon., 1677.
+            <note><p>[Book v. <q>De syllogismo probabili.</q>]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-crofton">Crofton, M. W. <q>On the Theory of Local Probability, applied to Straight Lines drawn at random in a Plane.</q> <pubtitle>Phil. Trans.</pubtitle> vol. 158, pp. 181-199, 1869.
+            <note><p>[Summarised in <pubtitle>Proc. Lond. Math. Soc.</pubtitle> vol. 2, pp. 55-57, 1868.]</p></note></biblio>
+        <biblio type="raw"><q>Probability.</q> <pubtitle>Encycl. Brit.</pubtitle> 9th ed., 1885.</biblio>
+        <biblio type="raw"><q>Geometrical Theorems relating to Mean Values.</q> <pubtitle>Proc. Lond. Math. Soc.</pubtitle> vol. 8, pp. 304-309, 1877.</biblio>
+        <biblio type="raw" xml:id="bibliography-czuber">Czuber, E. <pubtitle>Zum Gesetz der grossen Zahlen</pubtitle>. Prag, 1889.</biblio>
+        <biblio type="raw"><pubtitle>Geometrische Wahrscheinlichkeiten und Mittelwerte</pubtitle>. Pp. vii + 244. Leipzig, 1884.</biblio>
+        <biblio type="raw"><pubtitle>Theorie der Beobachtungsfehler</pubtitle>. Pp. xiv + 418. Leipzig, 1891.</biblio>
+        <biblio type="raw"><pubtitle>Die Entwicklung der Wahrscheinlichkeitstheorie und ihrer Anwendungen</pubtitle>. Pp. viii + 279. Leipzig, 1899.</biblio>
+        <biblio type="raw"><pubtitle>Wahrscheinlichkeitsrechnung und ihre Anwendung auf Fehlerausgleichung, Statistik und Lebensversicherung</pubtitle>. Leipzig, 1903.</biblio>
+        <biblio type="raw">Ditto. 2 vols, 8vo. x + 410 + x + 470. Leipzig, 1908-10. Second edition, revised and enlarged. Vol. i. Warscheinlichkeitstheorie, Fehlerausgleichung, Kollektivmasslehre, 1908. Vol. ii. Mathematische Statistik, mathematische Grundlagen der Lebensversicherung, 1910.</biblio>
+        <!-- A wider space before the first entry under D. -->
+        <biblio type="raw" xml:id="bibliography-dalembert">D'Alembert. <pubtitle>Opuscules mathématiques</pubtitle>: Paris, 1761-1780.
+            <note>
+                <p>[Réflexions sur le calcul des probabilités, ii. pp. 1-25, 1761.</p>
+                <p>Sur l'application du c. des p. à l'inoculation, ii. pp. 26-95.</p>
+                <p>Sur le calcul des probabilités, etc., iv. pp. 73-105; iv. pp. 283-341; v. pp. 228-231; v. pp. 508-510; vii. pp. 39-60.]</p>
+            </note></biblio>
+        <biblio type="raw"><pubtitle>Mélanges de littérature, d'histoire et de philosophie</pubtitle>. Amsterdam, 1770.
+            <note>
+                <p>[Doutes et questions sur le calcul des probabilités, vol. v. pp. 223-246.</p>
+                <p>Réflexions sur l'inoculation. Vol. v. (These two papers were reprinted in the first volume of D'Alembert's collected works published at Paris in 1821 (pp. 451-514).)]</p>
+            </note></biblio>
+        <biblio type="raw">Articles in <pubtitle>Encyclopédie ou Dictionnaire raisonné</pubtitle>:
+            <note>
+                <p><q>Croix ou Pile,</q> 1754.</p>
+                <p><q>Gageure,</q> 1757.</p>
+            </note></biblio>
+        <biblio type="raw">Article in <pubtitle>Encyclopédie méthodique</pubtitle>: <q>Cartes.</q></biblio>
+        <biblio type="raw" xml:id="bibliography-danieres">D'Anières. <q>Réflexions sur les jeux de hasard.</q> <pubtitle>Mém. de l'Acad.</pubtitle> pp. 391-398. Berlin, 1784.</biblio>
+        <biblio type="raw" xml:id="bibliography-dantec">Dantec, Félix le. <q>Le Hasard et la question d'échelle.</q> <pubtitle>Revue du Mois</pubtitle>, vol. 4, pp. 257-288, 1907.</biblio>
+        <biblio type="raw"><pubtitle>Le Chaos et l'harmonie universelle</pubtitle>. Paris, 1911.</biblio>
+        <biblio type="raw" xml:id="bibliography-darbishire">Darbishire, A. D. <pubtitle>Some Talks illustrating Statistical Correlation</pubtitle>. (Reprinted from <pubtitle>Memoirs of the Manchester Literary and Philosophical Society</pubtitle>.) 21 pp. and plates. 8vo. 1907.</biblio>
+        <biblio type="raw" xml:id="bibliography-darbon">Darbon, A. <pubtitle>Le Concept du hasard dans la philosophie de Cournot. Étude critique</pubtitle>. Pp. 60. Paris, 1911.</biblio>
+        <biblio type="raw" xml:id="bibliography-davenport">Davenport, C. B. <pubtitle>Statistical Methods</pubtitle>. 1904.</biblio>
+        <!-- page 441 (PDF 463) -->
+        <biblio type="raw" xml:id="bibliography-de-moivre">De Moivre, A. <q>De mensura sortis, seu, de probabilitate eventuum in ludis a casu fortuito pendentibus.</q> <pubtitle>Phil. Trans.</pubtitle> vol. xxvii. pp. 213-264, 1711.</biblio>
+        <biblio type="raw"><pubtitle>Doctrine of Chances, or A Method of Calculating the Probabilities of Events in Play</pubtitle>. 1st ed. 4to. Pp. xiv + 175. 1718. 2nd ed. Large 4to. Pp. xiv + 258. 1738. 3rd ed. Large 4to. Pp. xii + 348. 1756.</biblio>
+        <biblio type="raw"><pubtitle>La dottrina d. azzardi applic. ai problemi d. probabilità di vita, di pensi, ecc.</pubtitle>, trad. da R. Gaeta e G. Fontana. Milan, 1776.</biblio>
+        <biblio type="raw"><pubtitle>Miscellanea analytica de seriebus et quadraturis</pubtitle>. 4to. Pp. 250 + 22. London, 1730.</biblio>
+        <biblio type="raw" xml:id="bibliography-de-morgan">De Morgan, A. <pubtitle>Essay on Probabilities and their Application to Life Contingencies and Insurance Offices</pubtitle>. 1838.</biblio>
+        <biblio type="raw"><pubtitle>Formal Logic: or the Calculus of Inference Necessary and Probable</pubtitle>. 1847.</biblio>
+        <biblio type="raw"><pubtitle>Theory of Probabilities</pubtitle>. 4to. 1849.
+            <note><p>[From the <pubtitle>Encyclopaedia Metropolitana</pubtitle>.]</p></note></biblio>
+        <biblio type="raw">On the Structure of the Syllogism and on the Application of the Theory of Probabilities to Questions of Argument and Authority. 4to. <pubtitle>Camb. Phil. Soc.</pubtitle> pp. 393-405, 1847 (read Nov. 9, 1846).</biblio>
+        <biblio type="raw">On the Symbols of Logic, the Theory of the Syllogism, and in particular of the Copula, and the Application of the Theory of Probabilities to some Questions of Evidence. 4to. <pubtitle>Camb. Phil. Soc.</pubtitle> vol. ix. pp. 116-125, 1851.</biblio>
+        <biblio type="raw" xml:id="bibliography-de-witt">De Witt, John. <pubtitle>De vardye van de lif-renten na proportie van de los-renten</pubtitle>. La Haye, 1671.</biblio>
+        <biblio type="raw">English transl.: Contributions to the History of Insurance, by Frederick Hendriks in the <pubtitle>Assurance Magazine</pubtitle>, vol. 2, p. 231 (1852).
+            <note><p>[For an abstract see N. Struyck, <pubtitle>Inleiding tot het algemeine geography, etc.</pubtitle> 4to. Amsterdam, 1740. P. 345.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-dedekind">Dedekind, R. Bemerkungen zu einer Aufgabe der Wahrscheinlichkeitsrechnung. Pp. 268-271. <pubtitle>Crelle J.</pubtitle> vol. l., 1855.</biblio>
+        <biblio type="raw" xml:id="bibliography-degen">Degen, C. F. <pubtitle>Tabularum ad faciliorem probabilitatis computationem utilem Enneas</pubtitle>. Kiobenhavn, 1824.</biblio>
+        <biblio type="raw" xml:id="bibliography-diderot">Diderot. Art. <q>Probabilité</q> in the <pubtitle>Encyclopédie</pubtitle>.<!-- Faint line. --></biblio>
+        <biblio type="raw" xml:id="bibliography-didion">Didion, J. <pubtitle>Calcul des probabilités appliqué au tir des projectiles</pubtitle>. 8vo. 1858.</biblio>
+        <biblio type="raw" xml:id="bibliography-dodson">Dodson, James. <pubtitle>Mathematical Repository</pubtitle>. 3 vols. 1753. Vol. ii. pp. 82-136.</biblio>
+        <biblio type="raw" xml:id="bibliography-donkin">Donkin, W. F. <q>Sur la théorie de la combinaison des observations.</q> <pubtitle>Liouv. J.</pubtitle> (1), vol. xv. 1850.</biblio>
+        <biblio type="raw"><q>On Certain Questions relating to the Theory of Probabilities.</q> <pubtitle>Phil. Mag.</pubtitle>, May 1851.</biblio>
+        <biblio type="raw" xml:id="bibliography-dormoy">Dormoy, E. <pubtitle>Théorie mathématique des assurances sur la vie</pubtitle>. 2 vols. Paris, 1878.</biblio>
+        <biblio type="raw" xml:id="bibliography-drobisch-a">Drobisch, A.<!-- Faint: the name is read from its letter shapes; the initial looks like "A.", though the next entry is M. W. Drobisch. --> <q>Über die nach der Wahrscheinlichkeitsrechnung zu erwartende Dauer der Ehen.</q> <pubtitle>Berichte über die Verhandlungen der Königl. Sächsischen Gesellschaft der Wissenschaften mathem.-physik.</pubtitle> 1880.</biblio>
+        <biblio type="raw" xml:id="bibliography-drobisch">Drobisch, M. W. <pubtitle>Neue Darstellung der Logik</pubtitle>. 2nd ed. Leipzig, 1851. 3rd ed. 1863. 4th ed. 1875. 5th ed. 1887.
+            <note><p>[Probability, pp. 181-209, §§ 145-157 (references to 4th ed).]</p></note></biblio>
+        <!-- A wider space before the first entry under E. -->
+        <biblio type="raw" xml:id="bibliography-edgeworth">Edgeworth, F. Y. <q>Calculus of Probability applied to Psychical Research.</q> <pubtitle>Proceedings of Soc. for Psych. Res.</pubtitle> Parts viii. and x.</biblio>
+        <biblio type="raw"><q>On the Method of ascertaining a Change in the Value of Gold.</q> <pubtitle>Roy. Stat. Soc. J.</pubtitle> xlvi. pp. 714-718. 1883.</biblio>
+        <biblio type="raw"><q>Law of Error.</q> <pubtitle>Phil. Mag.</pubtitle> (5) vol. xvi. pp. 300-309, 1883.</biblio>
+        <biblio type="raw"><q>Method of least Squares.</q> <pubtitle>Phil. Mag.</pubtitle> (5) vol. xvi. pp. 360-375, 1883.</biblio>
+        <biblio type="raw"><q>Physical Basis of Probability.</q> <pubtitle>Phil. Mag.</pubtitle> vol. xvi. pp. 433-435, 1883.</biblio>
+        <!-- page 442 (PDF 464): continuation head "Edgeworth, F. Y.—continued.", not transcribed. -->
+        <biblio type="raw"><q>Chance and Law.</q> <pubtitle>Hermathene</pubtitle> (Dublin), 1884.</biblio>
+        <biblio type="raw"><q>On the Reduction of Observations.</q> <pubtitle>Phil. Mag.</pubtitle> (5) vol. xvii. pp. 135-141, 1884.</biblio>
+        <biblio type="raw"><q>Philosophy of Chance.</q> <pubtitle>Mind</pubtitle>, April 1884.</biblio>
+        <biblio type="raw"><q><em>A priori</em> Probabilities.</q> <pubtitle>Phil. Mag.</pubtitle> (5) vol. xviii. pp. 209-210, 1884.</biblio>
+        <biblio type="raw"><q>On Methods of Statistics.</q> <pubtitle>Stat. Journ.</pubtitle> Jub. vol. pp. 181-217, 1885.
+            <note><p>[Criticised by Bortkiewicz and defended by Edgeworth, <pubtitle>Jahrb. f. nat. Ök. u. Stat.</pubtitle> (3), vol. 10, pp. 343-347; vol. 11, pp. 274-277, 701-705, 1896.]</p></note></biblio>
+        <biblio type="raw"><q>Observations and Statistics.</q> <pubtitle>Phil. Soc.</pubtitle> 1885.</biblio>
+        <biblio type="raw"><q>Law of Error and Elimination of Chance.</q> <pubtitle>Phil. Mag.</pubtitle>, 1886, vol. xxi. pp. 308-324.</biblio>
+        <biblio type="raw"><q>Problems in Probabilities.</q> <pubtitle>Phil. Mag.</pubtitle>, 1886, vol. xxii. pp. 371-384, and 1890, vol. xxx. pp. 171-188.</biblio>
+        <biblio type="raw"><pubtitle>Metretike: or the Method of Measuring Probability and Utility</pubtitle>. 8vo. 1887.</biblio>
+        <biblio type="raw"><q>On Discordant Observations.</q> <pubtitle>Phil. Mag.</pubtitle> (5) vol. xxiii. pp. 1887.<!-- As printed: no page numbers after "pp." --></biblio>
+        <biblio type="raw"><q>The Empirical Proof of the Law of Error.</q> <pubtitle>Phil. Mag.</pubtitle> (5) vol. xxiv. pp. 330-342, 1887.</biblio>
+        <biblio type="raw"><q>The Element of Chance in Competitive Examinations.</q> <pubtitle>Roy. Stat. Soc. Journ.</pubtitle> liii. pp. 460-475 and 644-663, 1890.</biblio>
+        <biblio type="raw"><q>The Law of Error and Correlated Averages.</q> <pubtitle>Phil. Mag.</pubtitle> (5) vol. xxxv. pp. 63-64, 1893.</biblio>
+        <biblio type="raw"><q>Statistical Correlation between Social Phenomena.</q> <pubtitle>Roy. Stat. Soc. Journ.</pubtitle> lvi. pp. 670-675, 1893.</biblio>
+        <biblio type="raw"><q>The Asymmetrical Probability-Curve.</q> 1896. <pubtitle>Phil. Mag.</pubtitle> vol. xli. pp. 90-99.</biblio>
+        <biblio type="raw"><q>Miscellaneous Applications of the Calculus of Probabilities.</q> <pubtitle>Roy. Stat. Soc. Journ.</pubtitle> lx. pp. 681-698, 1897; lxi. pp. 119-131 and 534-544, 1898.</biblio>
+        <biblio type="raw"><q>Law of Error.</q> <pubtitle>Phil. Trans.</pubtitle> vol. xx.</biblio>
+        <biblio type="raw"><q>The Generalised Law of Error.</q> <pubtitle>Stat. Journ.</pubtitle> vol. lxix., 1906.</biblio>
+        <biblio type="raw"><q>On the Probable Errors of Frequency-Constants.</q> <pubtitle>Stat. Journ.</pubtitle> vol. lxxi. pp. 381-397, 499-512, 651-678, 1908; and vol. lxxii. pp. 81-90, 1909.</biblio>
+        <biblio type="raw"><q>On the Application of the Calculus of Probabilities to Statistics.</q> <pubtitle>Bulletin</pubtitle> xviii. of the International Statistical Institute, Paris, 1910, 32 pp.</biblio>
+        <biblio type="raw"><q>Applications of Probabilities to Economics.</q> <pubtitle>Economic Journal</pubtitle>, vol. xx. pp. 284-304, 441-465, 1910.</biblio>
+        <biblio type="raw"><q>Probability.</q> <pubtitle>Encyclopaedia Britannica</pubtitle>, 11th ed. vol. 22, pp. 376-403, 1911.</biblio>
+        <biblio type="raw"><q>On the Application of Probabilities to the Movement of Gas-Molecules.</q> <pubtitle>Phil. Mag.</pubtitle>, vol. xl., pp. 249-272, 1920.</biblio>
+        <biblio type="raw"><q>Molecular Statistics.</q> <pubtitle>Roy Stat. Soc. Journ.</pubtitle>, vol. lxxxiv. pp. 71-89, 1921.</biblio>
+        <biblio type="raw" xml:id="bibliography-eggenberger">Eggenberger, J. <q>Beiträge zur Darstellung des bernoullischen Theorems.</q> <pubtitle>Berner Mitth.</pubtitle> vol. 50 (1894); and <pubtitle>Zeitschr. f. Math. u. Ph.</pubtitle> 45 (1900), p. 43.</biblio>
+        <biblio type="raw" xml:id="bibliography-elderton">Elderton, W. P. <pubtitle>Frequency-Curves and Correlation</pubtitle>. 8vo. London, 1907. xiii + 172.
+            <note><p>[Contains a useful list of papers on Correlation, p. 163.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-ellis">Ellis, R. L. <q>On the Foundations of the Theory of Probability.</q> 4to. <pubtitle>Camb. Phil. Soc.</pubtitle> vol. viii., 1843.
+            <note><p>[Reprinted in <q><pubtitle>Mathematical and other Writings</pubtitle>,</q> 1863.]</p></note></biblio>
+        <biblio type="raw"><q>On a Question in the Theory of Probabilities.</q> <pubtitle>Camb. Math. Journ.</pubtitle> No. xxi. vol. iv., 1844.
+            <note><p>[Reprinted in <q><pubtitle>Mathematical and other Writings</pubtitle>,</q> 1863.]</p></note></biblio>
+        <!-- page 443 (PDF 465): continuation head "Ellis, R. L.—continued.", not transcribed. -->
+        <biblio type="raw"><q>On the Method of Least Squares.</q> <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> vol. viii., 1844.
+            <note><p>[Reprinted in <q><pubtitle>Mathematical and other Writings</pubtitle>,</q> 1863.]</p></note></biblio>
+        <biblio type="raw"><q>Remarks on an alleged Proof of the <sq>Method of Least Squares.</sq></q> <pubtitle>Phil. Mag.</pubtitle> (3) vol. xxxvii., 1850.
+            <note><p>[Reprinted in <q><pubtitle>Mathematical and other Writings</pubtitle>,</q> 1863.]</p></note></biblio>
+        <biblio type="raw"><q>Remarks on the Fundamental Principle of the Theory of Probabilities.</q> <pubtitle>Trans. Camb. Phil. Soc.</pubtitle> vol. ix., 1854.
+            <note><p>[Reprinted in <q><pubtitle>Mathematical and other Writings</pubtitle>,</q> 1863.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-elsas">Elsas, A. <q>Kritische Betrachtungen über die Wahrscheinlichkeitsrechnung.</q> <pubtitle>Philos. Monatssch.</pubtitle> vol. xxv. pp. 557-584, 1889.</biblio>
+        <biblio type="raw" xml:id="bibliography-emerson">Emerson, William. <pubtitle>Miscellanies</pubtitle>, 1776. [See espec. pp. 1-48.]</biblio>
+        <biblio type="raw" xml:id="bibliography-encke">Encke, J. F. <pubtitle>Methode der kleinsten Quadrate. Fehler theoret. Untersuchungen</pubtitle>. Berlin, 1888.</biblio>
+        <biblio type="raw" xml:id="bibliography-engel">Engel, G. <q>Über Möglichkeit und Wirklichkeit.</q> <pubtitle>Philos. Monatssch.</pubtitle> vol. v. pp. 241-271, 1875.</biblio>
+        <biblio type="raw" xml:id="bibliography-ermakoff">Ermakoff, W. P. <pubtitle>Wahrscheinlichkeitslehre</pubtitle> (in Russian).</biblio>
+        <biblio type="raw" xml:id="bibliography-euler">Euler. <q>Calcul de la probabilité dans le jeu de rencontre.</q> <pubtitle>Hist. Ac. Berl.</pubtitle> (1751), pp. 255-270, 1753.</biblio>
+        <biblio type="raw"><q>Sur l'avantage du banquier au jeu de pharaon.</q> <pubtitle>Hist. Ac. Berl.</pubtitle> (1764), pp. 144-164, 1766.</biblio>
+        <biblio type="raw"><q>Sur la probabilité des séquences dans la loterie génoise.</q> <pubtitle>Hist. Ac. Berl.</pubtitle> (1765), pp. 191-230, 1767.</biblio>
+        <biblio type="raw"><q>Solution d'une question très difficile dans le calcul des probabilités.</q> <pubtitle>Hist. Ac. Berl.</pubtitle> (1769), pp. 285-302, 1771.</biblio>
+        <biblio type="raw"><q>Solutio quarundam quaestionum difficiliorum in calculo probabilium.</q> <pubtitle>Opuscula analytica</pubtitle>, vol. ii. pp. 331-346, 1785.</biblio>
+        <biblio type="raw"><q>Solutio quaestionis ad calculum probabilitatis pertinentis: Quantum duo conjuges persolvere debeant, ut suis haeredibus post utriusque mortem certa argenti summa persolvatur.</q> <pubtitle>Opuscula analytica</pubtitle>, vol. ii., pp. 315-330, 1785.</biblio>
+        <biblio type="raw"><q>Wahrscheinlichkeitsrechnung.</q> <pubtitle>Opera omnia</pubtitle>, ser. 1, A, vol. iv. Leipzig.</biblio>
+        <!-- A wider space before the first entry under F. -->
+        <biblio type="raw" xml:id="bibliography-fahlbeck">Fahlbeck. <q>La Régularité dans les choses humaines, ou les types statistiques et leurs variations.</q> <pubtitle>Journ. Soc. Stat. de Paris</pubtitle>, pp. 188-200, 1900.</biblio>
+        <biblio type="raw" xml:id="bibliography-fechner">Fechner, G. Th. <pubtitle>Kollektivmasslehre</pubtitle>. (Edited by G. F. Lipps.) 1897.</biblio>
+        <biblio type="raw" xml:id="bibliography-fick">Fick, A. <pubtitle>Philosophischer Versuch über die Wahrscheinlichkeiten</pubtitle>. Pp. 46. Würzburg, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-fisher">Fisher, A. <pubtitle>The Mathematical Theory of Probabilities</pubtitle>. Translated from the Danish. Pp. xx + 171. New York, 1915.</biblio>
+        <biblio type="raw" xml:id="bibliography-forbes">Forbes, J. D. <q>On the alleged Evidence for a Physical Connexion between Stars forming Binary or Multiple Groups, deduced from the Doctrine of Chances.</q> <pubtitle>Phil. Mag.</pubtitle>, Dec. 1850. (See also <pubtitle>Phil. Mag.</pubtitle>, Aug. 1849.)</biblio>
+        <biblio type="raw" xml:id="bibliography-forncey">Forncey. <pubtitle>The Logic of Probabilities</pubtitle>. Transl. from the French. 8vo. London, n.d. (? 1760.)</biblio>
+        <biblio type="raw" xml:id="bibliography-forster">Förster, W. <pubtitle>Wahrheit und Wahrscheinlichkeit</pubtitle>. Pp. 40.<!-- Faint: the first figure of "40" and the last of "1875" are barely visible. --> Berlin, 1875.</biblio>
+        <biblio type="raw" xml:id="bibliography-fries">Fries, J. J. <pubtitle>Versuch einer Kritik der Principien der Wahrscheinlichkeitsrechnung</pubtitle>. Braunschweig, 1842.<!-- Faint line. --></biblio>
+        <biblio type="raw" xml:id="bibliography-frommichen">Frömmichen. <pubtitle>Über Lehre der Wahrscheinlichkeit</pubtitle>. 4to. Braunschweig, 1773.<!-- Faint line. --></biblio>
+        <biblio type="raw" xml:id="bibliography-fuss">Fuss, N. <q>Recherches sur un problème du calcul des probabilités.</q> <pubtitle>Act. Ac. Petr.</pubtitle> (1779), pars posterior, pp. 81-92, 1783.</biblio>
+        <biblio type="raw"><q>Supplément au mémoire sur un problème du calcul des probabilités.</q> <pubtitle>Act. Ac. Petr.</pubtitle> (1780), pars posterior, pp. 91-96, 1784.</biblio>
+        <!-- page 444 (PDF 466) -->
+        <!-- A wider space before the first entry under G falls at the head of the page. -->
+        <biblio type="raw" xml:id="bibliography-galileo">Galileo, G. <q>Considerazioni sopra il giuoci dei dadi.</q> <pubtitle>Opere</pubtitle>, vol. iii. pp. 119-121, 1718. Also, <pubtitle>Opere</pubtitle>, vol. xiv. pp. 293-296. Firenze, 1855.</biblio>
+        <biblio type="raw"><q>Lettere intorno le<!-- As printed: "le stima" (Italian "la stima"). --> stima di un cavallo.</q> <pubtitle>Opere</pubtitle>, vol. xiv. pp. 231-284. Firenze, 1855.</biblio>
+        <biblio type="raw" xml:id="bibliography-galloway">Galloway, T. <pubtitle>A Treatise on Probability</pubtitle>. 8vo. Edinburgh, 1839. (From the 7th edition of the <pubtitle>Encyclopaedia Britannica</pubtitle>.)</biblio>
+        <biblio type="raw" xml:id="bibliography-galton">Galton, F. <q>Correlations and their Measurement.</q> <pubtitle>Proc. Roy. Soc.</pubtitle>, vol. xlv. pp. 136-145.</biblio>
+        <biblio type="raw"><pubtitle>Probability, the Foundation of Eugenics</pubtitle>. Herbert Spencer Lecture, 1907. (Reprinted<mdash/><pubtitle>Essays in Eugenics</pubtitle>. 8vo. ii + 109 pp. London, 1909.)</biblio>
+        <biblio type="raw" xml:id="bibliography-gardon">Gardon, C. <pubtitle>Antipathies des 90 nombres, probabilités, et observations comparatives, sur les loteries de France et de Bruxelles</pubtitle>. 8vo. Paris, 1801.</biblio>
+        <biblio type="raw"><pubtitle>Traité élémentaire des probabilités, etc.</pubtitle> Paris, 1805.</biblio>
+        <biblio type="raw"><pubtitle>L'investigateur des chances <ellipsis/> pour obtenir souvent des succès aux loteries impériales de France</pubtitle>. Paris.</biblio>
+        <biblio type="raw" xml:id="bibliography-garve">Garve, C. <pubtitle>De nonnullis quae pertinent ad logicam probabilium</pubtitle>. 4to. Halae, 1766.</biblio>
+        <biblio type="raw" xml:id="bibliography-gataker">Gataker, T. <pubtitle>On the Nature and Use of Lots</pubtitle>. 4to. 1619.</biblio>
+        <biblio type="raw" xml:id="bibliography-gauss">Gauss, C. F. <pubtitle>Theoria motus corporum coelestium</pubtitle>. 4to. Hamburg, 1809.</biblio>
+        <biblio type="raw"><q>Theoria combinationis observationum erroribus minimis obnoxiae.</q> <pubtitle>Comm. Soc. Göttingen</pubtitle>, vol. v. pp. 33-90. 1823.</biblio>
+        <biblio type="raw"><pubtitle>Méthode des moindres carrés</pubtitle>. Traduit en français par J. Bertrand. 8vo. 1855.
+            <note><p>[A translation of part of the above.]</p></note></biblio>
+        <biblio type="raw">Wahrscheinlichkeitsrechnung. <pubtitle>Werke</pubtitle>, vol. iv. pp. 1-53. 4to. Göttingen, 1873.</biblio>
+        <biblio type="raw" xml:id="bibliography-geisenheimer">Geisenheimer, L. <pubtitle>Über Wahrscheinlichkeitsrechnung</pubtitle>. 8vo. Berlin, 1880.</biblio>
+        <biblio type="raw" xml:id="bibliography-gilman">Gilman, B. I. <q>Operations in Relative Number with Applications to Theory of Probability.</q> <pubtitle>Johns Hopkins Studies in Logic</pubtitle>, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-gladstone">Gladstone, W. E. <q>Probability as a Guide to Conduct.</q> <pubtitle>Nineteenth Cent.</pubtitle> vol. v. pp. 908-934, 1879; and in <q><pubtitle>Gleanings</pubtitle>,</q> vol. ii. pp. 153-200.</biblio>
+        <biblio type="raw" xml:id="bibliography-glaisher">Glaisher, J. W. L. <q>On the Rejection of Discordant Observations.</q> <pubtitle>Monthly Notices R. Astr. S.</pubtitle> vol. xxiii., 1873.</biblio>
+        <biblio type="raw"><q>On the Law of Facility of Errors of Observation, and on the Method of Least Squares.</q> <pubtitle>Mem. R. Astr. S.</pubtitle> vol. xxxix., 1872.</biblio>
+        <biblio type="raw" xml:id="bibliography-goldschmidt">Goldschmidt, L. <q>Wahrscheinlichkeit und Versicherung.</q> <pubtitle>Bull. du Comité permanent des Congrès Internationaux d'Actuaires</pubtitle>, 1897.</biblio>
+        <biblio type="raw"><pubtitle>Die Wahrscheinlichkeitsrechnung: Versuch einer Kritik</pubtitle>. Pp. 279. Hamb., 1897.
+            <note><p>[Cf. <pubtitle>Zeitschr. f. Philos. u. phil. Kr.</pubtitle>, cxiv., pp. 116-119.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-gonzalez">Gonzalez, T. <pubtitle>Fundamentum theologiae moralis, id est tractatus theologicus de recto usu opinionum probabilium</pubtitle>. 4to. Dillingen, 1689. Naples, 1694.
+            <note><p>[An abridgement entitled: <pubtitle>Synopsis tract. theol. de recto usu opin. prob., concinnata a theologo quodam Soc. Jesu: cui accessit logistica probabilitatum</pubtitle>. 3rd ed. 8vo. Venice, 1696. See Migne, <pubtitle>Theol. Cur. Compl.</pubtitle>, vol. xi., p. 1397.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-gourand">Gourand, Ch. <pubtitle>Histoire du calcul des probabilités depuis ses origines jusqu'à nos jours</pubtitle>. 8vo. Paris, 1848, 148 pp.
+            <note><p>[His history seems to be a portion of a very extensive essay in 3 folio volumes containing 1929 pp., written when he was very young, in competition for a prize proposed by the Fr. Acad. on a subject entitled <q>Théorie de la certitude</q>; see <pubtitle>Séances et Travaux de l'Académie des Sciences morales et politiques</pubtitle>, vol. x. pp. 372, 382, vol. xi. p. 137. See <xref ref="bibliography-todhunter" text="custom">Todhunter</xref>.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-gravesande">Gravesande, W. J. 'S. <pubtitle>Introductio ad philosophiam, metaphysicam et logicam continens</pubtitle>. 8vo. Venetiis, 1737.</biblio>
+        <!-- page 445 (PDF 467): continuation head "Gravesande, W. J. 'S.—continued.", not transcribed. Much of this page is faintly printed. -->
+        <biblio type="raw"><pubtitle>Œuvres philosophiques et mathématiques</pubtitle>. 4to. Amsterdam, 1774, 2 vols. 4to. ii. pp. 82-93, 221-248.</biblio>
+        <biblio type="raw" xml:id="bibliography-grellings">Grellings, K. <q>Die philosophischen Grundlagen der Wahrscheinlichkeitsrechnung.</q> <pubtitle>Abhandlungen der Friesschen Schule</pubtitle>, N.F., vol. iii., 1910.</biblio>
+        <biblio type="raw" xml:id="bibliography-grimsehl">Grimsehl, E. <q>Untersuchungen zur Wahrscheinlichkeitslehre. (Mit besonderer Beziehung auf Marbes Schrift (<em>q.v.</em>).)</q> <pubtitle>Zeitschrift für Philosophie und philosophische Kritik</pubtitle>. Band 118, pp. 154-167. Leipzig, 1901.
+            <note><p>[See also <xref ref="bibliography-bromse" text="custom">Brömse</xref>, <xref ref="bibliography-marbe" text="custom">Marbe</xref>, and <xref ref="bibliography-bortkiewicz" text="custom">v. Bortkiewicz</xref>.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-grolous">Grolous. <q>Sur une question de probabilité appliquée à la théorie des nombres.</q> <pubtitle>Journal de l'Institut</pubtitle>, 1872.</biblio>
+        <biblio type="raw" xml:id="bibliography-groschius">Groschius, J. A. <pubtitle>Logica probabilium in artium practicarum subsidium adornata</pubtitle>. Sm. 8vo. Halae, 1764. Pp. xvi + 352.</biblio>
+        <biblio type="raw" xml:id="bibliography-grunbaum">Grünbaum, H. <pubtitle>Isolierte und reine Gruppen und die Marbesche Zahl <q>p.</q></pubtitle> Würzburg, 1904.</biblio>
+        <biblio type="raw" xml:id="bibliography-guibert">Guibert, A. <q>Solution d'une question relative à la probabilité des jugements rendus à une majorité quelconque.</q> <pubtitle>Liouv. J.</pubtitle> (1) vol. iii., 1838.</biblio>
+        <!-- A wider space before the first entry under H. -->
+        <biblio type="raw" xml:id="bibliography-hack">Hack. <pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>. Leipzig, 1911.</biblio>
+        <biblio type="raw" xml:id="bibliography-hagen-gf">Hagen, G. F. <pubtitle>Meditationes philosophicae de methodo mathematico</pubtitle>. Norimbergae, 1734.</biblio>
+        <biblio type="raw"><pubtitle>Fortsetzung einiger aus der Mathematic abgenommenen Regeln, nach welchen sich der menschliche Verstand bei Erfindung der Wahrheiten richtet</pubtitle>. Halle, 1737.<!-- The first two lines are faint. --></biblio>
+        <biblio type="raw" xml:id="bibliography-hagen-g">Hagen, G. <pubtitle>Grundzüge der Wahrscheinlichkeitsrechnung</pubtitle>. Berlin, 1837. (2nd ed. 1867, 3rd ed. 1882.)</biblio>
+        <biblio type="raw"><pubtitle>Der constante wahrscheinliche Fehler: Nachtrag zur 3ten Auflage der Grundzüge der Wahrscheinlichkeitsrechnung</pubtitle>. 38 pp. Berlin, 1884.</biblio>
+        <biblio type="raw" xml:id="bibliography-halley">Halley. See <xref ref="bibliography-craig-2" text="custom">Craig</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-hans">Hans, John. See <xref ref="bibliography-arbuthnot" text="custom">J. Arbuthnot</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-hansdorff">Hansdorff, F. <q>Beiträge zur Wahrscheinlichkeitsrechnung.</q> <pubtitle>Leipz. Ber.</pubtitle>, vol. 53, pp. 152-178, 1901.</biblio>
+        <biblio type="raw"><q>Das Risiko bei Zufallsspielen.</q> <pubtitle>Leipz. Ber.</pubtitle>, vol. 49, pp. 497-548, 1897.</biblio>
+        <biblio type="raw" xml:id="bibliography-hansen">Hansen, P. A. <q>Über die Anwendung der Wahrscheinlichkeitsrechnung auf geodätische Vermessungen.</q> <pubtitle>Astr. N.</pubtitle> vol. ix. 1831.</biblio>
+        <biblio type="raw" xml:id="bibliography-hartmann">Hartmann, E. von. <q>Die Grundlage der Wahrscheinlichkeitsurteils.</q> <pubtitle>Vierteljahrsschr. f. wiss. Phil. u. Soz.</pubtitle>, vol. xxviii., 1904.</biblio>
+        <biblio type="raw" xml:id="bibliography-hauteserve">Hauteserve, Gauthier d'. <pubtitle>Traité élémentaire sur les probabilités</pubtitle>. Paris, 1834.</biblio>
+        <biblio type="raw"><pubtitle>Application de l'algèbre élémentaire au calcul des probabilités</pubtitle>. Paris, 1840.<!-- Faint line; the accents are read as on the line above. --></biblio>
+        <biblio type="raw" xml:id="bibliography-helie">Hélie. <pubtitle>Mémoire sur la probabilité du tir</pubtitle>. 8vo. 1854.<!-- Faint line: the accent of "Mémoire" is not visible. --></biblio>
+        <biblio type="raw" xml:id="bibliography-helm">Helm. <q>Eine Anwendung der Theorie des Tauschwerthes auf die Wahrscheinlichkeitsrechnung.</q> <pubtitle>Zeitschr. f. Math. u. Phys.</pubtitle>, vol. 38, pp. 374-376. Leipzig, 1893.</biblio>
+        <biblio type="raw"><q>Die Wahrscheinlichkeitslehre als Theorie der Kollektiv-begriffe.</q> <pubtitle>Annalen der Naturphilosophie</pubtitle>, vol. 1.</biblio>
+        <biblio type="raw" xml:id="bibliography-henry">Henry, Charles. <pubtitle>La Loi des petits nombres. Recherches sur le sens de l'écart probable dans les chances simples à la roulette, au trente-et-quarante etc., en général dans les phénomènes dépendant de causes purement accidentales</pubtitle>. 72 pp. 8vo. Paris, 1908.</biblio>
+        <biblio type="raw" xml:id="bibliography-herschel">Herschel, W. <q>On the Theory of Probabilities.</q> <pubtitle>Journal of Actuaries</pubtitle>, 1869.</biblio>
+        <biblio type="raw"><q>Quetelet on Probabilities.</q> <pubtitle>Edin. Rev.</pubtitle>, 1850.
+            <note><p>[Reprinted in Quetelet's <pubtitle>Physique Sociale</pubtitle>, vol. i. pp. 1-89, 1869.]</p></note></biblio>
+        <biblio type="raw"><q>On an Application of the Rule of Succession.</q> <pubtitle>Edin. Rev.</pubtitle>, 1850.</biblio>
+        <!-- page 446 (PDF 468) -->
+        <biblio type="raw" xml:id="bibliography-herz">Herz, N. <pubtitle>Wahrscheinlichkeits- und Ausgleichungsrechnung</pubtitle>. Pp. iv + 381. Leipzig, 1900.</biblio>
+        <biblio type="raw" xml:id="bibliography-hibben">Hibben, J. G. <pubtitle>Inductive Logic</pubtitle>. London, 1896.
+            <note><p>[See chaps. xv., xvi.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-hobhouse">Hobhouse, L. T. <pubtitle>Theory of Knowledge</pubtitle>.
+            <note><p>[See Part II., chaps. x., xi.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-hoyle">Hoyle. <pubtitle>An Essay towards making the Doctrine of Chances easy to those who understand vulgar Arithmetic only</pubtitle>. Pp. viii + 73, 1754, 1758, 1764.</biblio>
+        <biblio type="raw" xml:id="bibliography-huberdt">Huberdt, A. <pubtitle>Die Principien der Wahrscheinlichkeitsrechnung</pubtitle>. 4to. Berlin, 1845.</biblio>
+        <biblio type="raw" xml:id="bibliography-hume">Hume, David. <pubtitle>Treatise on Human Nature</pubtitle>. 1st ed. 1739.
+            <note><p>[See especially Part III.]</p></note></biblio>
+        <biblio type="raw"><pubtitle>An Enquiry concerning Human Understanding</pubtitle>.
+            <note><p>[See specially Section vi.]</p></note></biblio>
+        <biblio type="raw"><pubtitle>Essays</pubtitle>, Part I., XIV. On the Rise and Progress of the Arts and Sciences, pp. 115, 116, 1742.</biblio>
+        <biblio type="raw" xml:id="bibliography-huygens">Huygens, Ch. <q>De ratiociniis in ludo aleae.</q> Schooten's <pubtitle>Exercitat. math.</pubtitle> pp. 519-534. 4to. Lugd. Bat., 1657.
+            <note><p>[Written by Huygens in Dutch and translated into Latin by Schooten.]</p></note></biblio>
+        <biblio type="raw">Engl. transl. by W. Browne. Sm. 8vo, pp. 24. London, 1714.
+            <note><p>[See also <xref ref="bibliography-bernoulli-jac" text="custom">Jac. Bernoulli</xref>, <xref ref="bibliography-arbuthnot" text="custom">Arbuthnot</xref> (Engl. Transl.), and <xref ref="bibliography-vastel" text="custom">Vastel</xref> (Fr. Transl.).]</p></note></biblio>
+        <!-- A wider space before the first entry under J (there is no entry under I). -->
+        <biblio type="raw" xml:id="bibliography-jahn">Jahn, G. A. <pubtitle>Die Wahrscheinlichkeitsrechnung und ihre Anwendung auf das wissenschaftliche und praktische Leben</pubtitle>. Leipzig, 1839.</biblio>
+        <biblio type="raw" xml:id="bibliography-janet">Janet. <pubtitle>La Morale</pubtitle>. Paris, 1874. [See Bk. iii. chap. 3 for Probabilism.]</biblio>
+        <biblio type="raw">Engl. transl. <pubtitle>The Theory of Morals</pubtitle>. New York, 1883, pp. 292-308.</biblio>
+        <biblio type="raw" xml:id="bibliography-jevons">Jevons, W. S. <pubtitle>Principles of Science</pubtitle>. 2 vols. 1874.</biblio>
+        <biblio type="raw" xml:id="bibliography-jordan">Jordan, C. <q>De quelques formules de probabilité (sur les causes).</q> <pubtitle>Comptes rendus</pubtitle>, 1867.</biblio>
+        <biblio type="raw" xml:id="bibliography-jourdain">Jourdain, P. E. B. <q>Causality, Induction, and Probability.</q> <pubtitle>Mind</pubtitle>, vol. xxviii. pp. 162-179, 1919.</biblio>
+        <!-- A wider space before the first entry under K. -->
+        <biblio type="raw" xml:id="bibliography-kahle">Kahle, L. M. <pubtitle>Elementa logicae probabilium methodo mathematica, in usu scientiarum et vitae adornata</pubtitle>. Pp. 10 + xxii + 245. Sm. 8vo. Halae, 1735.</biblio>
+        <biblio type="raw" xml:id="bibliography-kanner">Kanner, M. <q>Allgemeine Probleme der Wahrscheinlichkeitsrechnung und ihre Anwendung auf Fragen der Statistik.</q> <pubtitle>Journ. des Collegiums für Lebens-Versicherungs-Wissenschaft</pubtitle>. Berlin, 1870.</biblio>
+        <biblio type="raw" xml:id="bibliography-kaufmann">Kaufmann, Al. <pubtitle>Theorie und Methoden der Statistik</pubtitle>. [Translated from the Russian.] Pp. xii + 540. Tübingen, 1913.</biblio>
+        <biblio type="raw" xml:id="bibliography-kepler">Kepler, J. <q>De stella nova in pede serpentarii.</q> 1606. See J. Kepler's <pubtitle>Astr. Op. Omn.</pubtitle> edidit Frisch, ii. pp. 714-716.</biblio>
+        <biblio type="raw" xml:id="bibliography-kirchmann">Kirchmann, J. H. von. <pubtitle>Über die Wahrscheinlichkeit</pubtitle>. Pp. 60. Leipzig, 1878.</biblio>
+        <biblio type="raw" xml:id="bibliography-knapp">Knapp. <q>Quetelet als Theoretiker.</q> <pubtitle>Jahrb. f. nat. Ök. und Stat.</pubtitle> (New Series), vol. xviii.</biblio>
+        <biblio type="raw" xml:id="bibliography-kozak">Kozák, Josef. <pubtitle>Grundlehren der Wahrscheinlichkeitsrechnung als Vorstufe für das Studium der Fehlerausgleichung, Schiesstheorie, und Statistik</pubtitle>. Vienna, 1912.</biblio>
+        <biblio type="raw"><pubtitle>Theorie des Schiesswesens auf Grundlage der Wahrscheinlichkeitsrechnung und Fehlertheorie</pubtitle>. Vienna, 1908.</biblio>
+        <biblio type="raw" xml:id="bibliography-kries">Kries, J. von. <pubtitle>Die Principien der Wahrscheinlichkeitsrechnung. Eine logische Untersuchung</pubtitle>. Pp. 298. 8vo. Freiburg, 1886.
+            <note><p>[See also <xref ref="bibliography-lexis" text="custom">Lexis</xref>, <xref ref="bibliography-meinong" text="custom">Meinong</xref> and <xref ref="bibliography-sigwart" text="custom">Sigwart</xref>.]</p></note></biblio>
+        <!-- page 447 (PDF 469) -->
+        <!-- A wider space before the first entry under L falls at the head of the page. -->
+        <biblio type="raw" xml:id="bibliography-lacroix">Lacroix, S. F. <pubtitle>Traité élémentaire du calcul des probabilités</pubtitle>. Pp. viii + 299. 8vo. Paris, 1816.
+            <note>
+                <p>[2nde éd., revue et augmentée, 1822; 4th ed. 1864.]</p>
+                <p>[Translated into German: E. S. Unger, Erfurt, 1818.]</p>
+            </note></biblio>
+        <biblio type="raw" xml:id="bibliography-lagrange">Lagrange. <q>Mémoire sur l'utilité de la méthode de prendre le milieu entre les résultats de plusieurs observations, dans lequel on examine les avantages de cette méthode par le calcul des probabilités, et où l'on résout différents problèmes relatifs à cette matière.</q> <pubtitle>Misc. Taurinensia</pubtitle>, vol. 5, pp. 167-232, 1770-1773. <pubtitle>Œuvres complètes</pubtitle>, vol. 2, Paris, 1867-1877.</biblio>
+        <biblio type="raw"><q>Recherches sur les suites recurrentes <ellipsis/> et sur l'usage de ces équations dans la théorie des hasards.</q> <pubtitle>Nouv. Mém. Ac. Berl.</pubtitle> (1775), pp. 183-272, 1777. <pubtitle>Œuvres complètes</pubtitle>, vol. 4. Paris, 1867-1877.</biblio>
+        <biblio type="raw" xml:id="bibliography-laisant">Laisant, C. A. <pubtitle>Algèbre. Théorie des nombres, probabilités, géométrie de situation</pubtitle>. Paris, 1895.</biblio>
+        <biblio type="raw" xml:id="bibliography-lambert">Lambert, J. H. <q>Examen d'une espèce de superstition ramenée au calcul des probabilités.</q> <pubtitle>Nouv. Mém. Ac. Berl.</pubtitle>, 1771, pp. 411-420.</biblio>
+        <biblio type="raw" xml:id="bibliography-lammel">Lämmel, R. <pubtitle>Untersuchungen über die Ermittelung von Wahrscheinlichkeiten</pubtitle>. (Inaug.-Dissert.) Pp. 80. Zürich, 1904.<!-- The name is faint; a mark over the A is visible. --></biblio>
+        <biblio type="raw" xml:id="bibliography-lampe">Lampe, E. <q>Über eine Aufgabe aus der Wahrscheinlichkeitsrechnung.</q> <pubtitle>Grun. Arch.</pubtitle>, vol. 70, 1884.</biblio>
+        <biblio type="raw" xml:id="bibliography-lange">Lange, F. A. <pubtitle>Logische Studien</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="bibliography-laplace">Laplace. <pubtitle>Essai philosophique sur les probabilités</pubtitle>. (Printed as introduction to <pubtitle>Théorie analytique des probabilités</pubtitle>, from 2nd ed. of the latter onwards.) 4to. Paris, 1814.</biblio>
+        <biblio type="raw">German translation by Tönnies. Heidelberg, 1819. German translation by N. Schwaiger. Leipzig, 1886.</biblio>
+        <biblio type="raw"><pubtitle>A Philosophical Essay on Probabilities</pubtitle>: transl. from the 6th French ed. by E. W. Truscott and F. L. Emory. 8vo. New York, 1902, 196 pp.</biblio>
+        <biblio type="raw"><pubtitle>Théorie analytique des probabilités</pubtitle>.
+            <note><p>1st ed. 4to. Paris, 1812. 1st and 2nd Suppl., 1812-1820. 2nd ed. 4to. cxi + 506 + 2, Paris, 1814. 3rd Suppl. 1820. 3rd ed. Paris, 1820. 4th Suppl. after 1820. <pubtitle>Œuvres complètes</pubtitle>, vol. 7, pp. cxcv + 691, Paris, 1847. <pubtitle>Œuvres complètes</pubtitle>, vol. 7, pp. 832, Paris, 1886.</p></note></biblio>
+        <biblio type="raw"><q>Recherches sur l'intégration des équations différentielles aux différences finies, et sur leur usage dans la théorie des hasards.</q> <pubtitle>Mém. prés. à l'Acad. des Sc.</pubtitle>, pp. 113-163, 1773.</biblio>
+        <biblio type="raw"><q>Mémoire sur les suites récurro-récurrentes et sur leurs usages dans la théorie des hasards.</q> <pubtitle>Mém. prés. à l'Acad. des Sc.</pubtitle>, vol. 6, pp. 353-371, 1774.</biblio>
+        <biblio type="raw"><q>Mémoire sur la probabilité des causes par les événements.</q> <pubtitle>Mém. prés. à l'Acad. des Sc.</pubtitle>, vol. 6, pp. 621-656, 1774.</biblio>
+        <biblio type="raw"><q>Mémoire sur les probabilités.</q> <pubtitle>Mém. prés. à l'Acad. des Sc.</pubtitle>, pp. 227-332, 1780.</biblio>
+        <biblio type="raw"><q>Mémoire sur les approximations des formules qui sont fonctions de très grands nombres, et sur leurs applications aux probabilités.</q> <pubtitle>Mém. de l'Inst.</pubtitle>, pp. 353-415, 539-565, 1810.</biblio>
+        <biblio type="raw"><q>Mémoire sur les intégrales définies, et leur application aux probabilités.</q> <pubtitle>Mém. de l'Inst.</pubtitle>, pp. 279-347, 1810.
+            <note><p>[The above memoirs are reprinted in <pubtitle>Œuvres complètes</pubtitle>, vols. 8, 9, and 12, Paris, 1891-1898.]</p></note></biblio>
+        <biblio type="raw">Sur l'application du calcul des probabilités appliqué à la philosophie naturelle. <pubtitle>Conn. des temps</pubtitle>. <pubtitle>Œuvres complètes</pubtitle>, vol. 13. Paris, 1904.</biblio>
+        <biblio type="raw"><q>Applications du calcul des probabilités aux observations et spécialement aux opérations du nivellement.</q> <pubtitle>Annales de Chimie</pubtitle>. <pubtitle>Œuvres complètes</pubtitle>, vol. 14, Paris, 1913.</biblio>
+        <biblio type="raw" xml:id="bibliography-la-placette">La Placette, J. <pubtitle>Traité des jeux de hasard</pubtitle>. 18mo. 1714.<!-- Faint line. --></biblio>
+        <!-- page 448 (PDF 470) -->
+        <biblio type="raw" xml:id="bibliography-laurent">Laurent, H. <pubtitle>Traité du calcul des probabilités</pubtitle>. Paris, 1873.
+            <note><p>[A la fin une liste des principaux ouvrages (320) ou mémoires publiés sur le calcul des probabilités.]</p></note></biblio>
+        <biblio type="raw"><q>Application du calcul des probabilités à la vérification des répartitions.</q> <pubtitle>Journ. des Actuaires français</pubtitle>, vol. i.</biblio>
+        <biblio type="raw"><q>Sur le théorème de J. Bernoulli.</q> <pubtitle>Journ. des Actuaires français</pubtitle>, vol. i.</biblio>
+        <biblio type="raw" xml:id="bibliography-lechalas">Lechalas, G. <q>Le Hasard.</q> <pubtitle>Rev. Néo-scolastique</pubtitle>, 1903.</biblio>
+        <biblio type="raw"><q>A propos de Cournot: hasard et déterminisme.</q> <pubtitle>Rev. de Mét. et de Mor.</pubtitle>, 1906.</biblio>
+        <biblio type="raw" xml:id="bibliography-legendre">Legendre. <q>Méthode des moindres carrés.</q> <pubtitle>Mém. de l'Inst.</pubtitle>, 1810, 1811.</biblio>
+        <biblio type="raw"><pubtitle>Nouvelles méthodes pour la détermination des orbites des comètes</pubtitle>. Paris, 1805-6.</biblio>
+        <biblio type="raw" xml:id="bibliography-lehr">Lehr. <q>Zur Frage der Wahrscheinlichkeit von weiblichen Geburten und von Totgeburten.</q> <pubtitle>Zeitschrift f. des ges. Staatsw.</pubtitle>, vol. 45, p. 172, and p. 524, 1889.</biblio>
+        <biblio type="raw" xml:id="bibliography-leibniz">Leibniz. <pubtitle>Nouveaux Essais</pubtitle>. Liv. ii. chap. xxi.; liv. iv. chaps. ii. § 14, xv., xvi., xviii., xx.</biblio>
+        <biblio type="raw"><pubtitle>Opera omnia</pubtitle>, ed. Dutens, v. 17, 22, 28, 29, 203, 206; vi. pt. i., 271, 304, 36, 217; iv. pt. iii. 264.</biblio>
+        <biblio type="raw">Correspondence between Leibnitz and Jac. Bernoulli. L.'s <pubtitle>Gesammelte Werke</pubtitle> (ed. Pertz and Gerhardt), vol. 3, pp. 71-97, <em>passim</em>. Halle, 1855.
+            <note>
+                <p>[These letters were written between 1703 and 1705.]</p>
+                <p>See also s.v. <xref ref="bibliography-couturat" text="custom">Couturat</xref>.</p>
+            </note></biblio>
+        <biblio type="raw" xml:id="bibliography-lemoine">Lemoine, E. <q>Solution d'un problème sur les probabilités.</q> <pubtitle>Bulletin de la Soc. math. de Paris</pubtitle>, 1873.</biblio>
+        <biblio type="raw"><pubtitle>Questions de probabilités et valeurs relatives des pièces du jeu des échecs</pubtitle>. 8vo. 1880.</biblio>
+        <biblio type="raw"><q>Quelques questions de probabilités résolues géométriquement.</q> <pubtitle>Bull. de la Soc. math. de France</pubtitle>, 1883.</biblio>
+        <biblio type="raw"><q>Divers problèmes de probabilité.</q> <pubtitle>Ass. française pour l'Avancement des Sciences</pubtitle>, 1885.</biblio>
+        <biblio type="raw" xml:id="bibliography-lexis">Lexis, W. <pubtitle>Abhandlungen zur Theorie der Bevölkerungs- und Moral-statistik</pubtitle>. Pp. 253. Jena, 1903.</biblio>
+        <biblio type="raw"><pubtitle>Zur Theorie der Massenerscheinungen in der menschlichen Gesellschaft</pubtitle>. Pp. 95. Freiburg, 1877.</biblio>
+        <biblio type="raw"><lq/>Über die Wahrscheinlichkeitsrechnung und deren Anwendung auf die Statistik.<!-- As printed: the closing quotation mark is missing. --> <pubtitle>Jahrb. f. nat. Ök. u. Stat.</pubtitle> (2), vol. 13, pp. 433-450, 1886.
+            <note><p>[Contains a review of v. Kries's <q><pubtitle>Principien</pubtitle>.</q>]</p></note></biblio>
+        <biblio type="raw"><q>Über die Theorie der Stabilität statistischer Reihen.</q> <pubtitle>Jahrb. f. nat. Ök. u. Stat.</pubtitle> (1), vol. 32, p. 604, 1879.
+            <note><p>[Reprinted in <pubtitle>Abhandlungen</pubtitle>.]</p></note></biblio>
+        <biblio type="raw"><q>Das Geschlechtsverhältnis der Geborenen und die Wahrscheinlichkeitsrechnung.</q> <pubtitle>Jahrb. f. nat. Ök. u. Stat.</pubtitle> (1), vol. 27, p. 209, 1876.
+            <note><p>[Reprinted in <pubtitle>Abhandlungen</pubtitle>.]</p></note></biblio>
+        <biblio type="raw"><pubtitle>Einleitung in die Theorie der Bevölkerungsstatistik</pubtitle>. Strassburg, 1875.</biblio>
+        <biblio type="raw" xml:id="bibliography-liagre">Liagre, J. B. J. <pubtitle>Calcul des probabilités et théorie des erreurs avec des applications aux sciences d'observation en général et à la géodésie en particulier</pubtitle>. 416 pp. Brussels, 1852. 2nd ed. 8vo. 1879.</biblio>
+        <biblio type="raw"><q>Sur la probabilité d'une cause d'erreur régulière, etc.</q> <pubtitle>Bull. de l'Acad. de Belgique</pubtitle>, 1855.</biblio>
+        <biblio type="raw" xml:id="bibliography-liapounoff">Liapounoff, A. <q>Sur une proposition de la théorie des probabilités.</q> <pubtitle>Bull. de l'Acad. des Sc. de Saint-Pét.</pubtitle>, v. série, vol. xiii.</biblio>
+        <biblio type="raw"><q>Nouvelle Forme du théorème sur la limite de probabilité.</q> <pubtitle>Mém. de l'Acad. des Sc. de Saint-Pét.</pubtitle>, viii. série, vol. xiii. (1901).</biblio>
+        <biblio type="raw" xml:id="bibliography-liebermeister">Liebermeister, C. <q>Über Wahrscheinlichkeitsrechnung in Anwendung auf therapeutische Statistik.</q> <pubtitle>Sammlung klinische Vorträge</pubtitle>, Nr. 110. 1877.</biblio>
+        <!-- page 449 (PDF 471): much of this page is faintly printed; faint words are read from their letter shapes, checked against both OCR readings. -->
+        <biblio type="raw" xml:id="bibliography-lilienfeld">Lilienfeld, J. <q>Versuch einer strengen Fassung des Begriffs der mathematischen Wahrscheinlichkeit.</q> <pubtitle>Zeitschr. f. Philos. u. phil. Kr.</pubtitle>, vol. cxx, pp. 58-65, 1902.</biblio>
+        <biblio type="raw" xml:id="bibliography-lipps">Lipps, G. F. <pubtitle>Kollectivmasslehre</pubtitle>. 1897.</biblio>
+        <biblio type="raw" xml:id="bibliography-littrow">Littrow, J. J. <pubtitle>Die Wahrscheinlichkeitsrechnung in ihrer Anwendung auf das wissenschaftliche und praktische Leben</pubtitle>. 8vo. Wien, 1833.</biblio>
+        <biblio type="raw" xml:id="bibliography-lobatchewsky">Lobatchewsky, N. J. <q>Probabilité des résultats moyens tirés d'observations répétées.</q> <pubtitle>Crelle J.</pubtitle> 1824.</biblio>
+        <biblio type="raw">Reprinted. <pubtitle>Liouv. J.</pubtitle> vol. 24. 1842.</biblio>
+        <biblio type="raw" xml:id="bibliography-lottin">Lottin, J. <pubtitle>Le Calcul des probabilités et les régularités statistiques</pubtitle>. 32 pp. 8vo. Louvain, 1910. (Originally published in the <pubtitle>Revue Néo-scolastique</pubtitle>, Feb. 1910.)</biblio>
+        <biblio type="raw"><pubtitle>Quetelet, statisticien et sociologue</pubtitle>. Louvain, 1912. Pp. xxx + 564.
+            <note><p>[Contains a very full discussion of Quetelet's Work on Probability.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-lotze">Lotze, H. <pubtitle>Logik</pubtitle>. 1st ed. 1874, 2nd ed. 1880.</biblio>
+        <biblio type="raw">Engl. transl. by B. Bosanquet. Oxford, 1884.
+            <note><p>[See Bk. ii. chap. ix.: Determination of Single Facts and Calculus of Chances.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-lourie">Lourié, S. <pubtitle>Die Prinzipien der Wahrscheinlichkeitsrechnung</pubtitle>. Tübingen, 1910.</biblio>
+        <biblio type="raw" xml:id="bibliography-lubbock">Lubbock, J. W., and Drinkwater. <pubtitle>Treatise on Probability</pubtitle>. [<pubtitle>Library of Useful Knowledge</pubtitle>.]
+            <note><p>[Often wrongly ascribed to <xref ref="bibliography-de-morgan" text="custom">De Morgan</xref>.]</p></note></biblio>
+        <!-- A wider space before the first entry under M. -->
+        <biblio type="raw" xml:id="bibliography-macalister">Macalister, Donald. The Law of the Geometric Mean. <pubtitle>Phil. Trans.</pubtitle>, 1879.</biblio>
+        <biblio type="raw" xml:id="bibliography-mccoll">McColl, Hugh. <pubtitle>Symbolic Logic</pubtitle>. 1906. [Especially chaps. xvii., xviii.]</biblio>
+        <biblio type="raw">The Calculus of Equivalent Statements. <pubtitle>Proc. Lond. Math. Soc.</pubtitle> Six papers.
+            <note><p>[See particularly 1877, vol. ix. pp. 9-20; 1880, xi. 113-121, 4th paper; 1897, xxviii. p. 556, 6th paper.]</p></note></biblio>
+        <biblio type="raw"><q>Growth and Use of a Symbolical Language.</q> <pubtitle>Memoirs Manchester Lit. Phil. Soc.</pubtitle> series iii. vol. 7, 1881.</biblio>
+        <biblio type="raw"><q>Symbolical or Abbreviated Language with an Application to Mathematical Probability.</q> <pubtitle>Math. Questions</pubtitle>, vol. 28, pp. 20-23.</biblio>
+        <biblio type="raw">Various Papers in <pubtitle>Mathematical Questions from the Journal of Education</pubtitle>, vols. 29, 33, etc.</biblio>
+        <biblio type="raw"><q>A Note on Prof. C. S. Peirce's Probability Notation of 1867.</q> <pubtitle>Proc. Lond. Math. Soc.</pubtitle> vol. xii. p. 102.</biblio>
+        <biblio type="raw" xml:id="bibliography-macfarlane">Macfarlane, Alexander. <pubtitle>Principles of the Algebra of Logic</pubtitle>.
+            <note><p>[See especially chaps. ii., iii., v., xx., xxi., xxii., xxiii., and the examples.]</p></note></biblio>
+        <biblio type="raw">Various Papers in <pubtitle>Mathematical Questions from the Journal of Education</pubtitle>, vols. 32, 36, etc.</biblio>
+        <biblio type="raw" xml:id="bibliography-macmahon">MacMahon, P. A. <q>On the Probability that the Successful Candidate at an Election by Ballot may never at any time have fewer Votes than the one who is unsuccessful, etc.</q> <pubtitle>Phil. Trans.</pubtitle> (A), vol. 209, pp. 153-175, 1909.</biblio>
+        <biblio type="raw" xml:id="bibliography-maldidier">Maldidier, Jules. <q>Le Hasard.</q> <pubtitle>Rev. Philos.</pubtitle> xliii., 1897, pp. 561-588.</biblio>
+        <biblio type="raw" xml:id="bibliography-malfatti">Malfatti, G. F. <q>Esame critico di un problema di probabilità del Sig. Daniele Bernoulli e soluzione d'un altro problema analogo al bernulliano.</q> <pubtitle>Memorie di Matematica e Fisica della Società Italiana</pubtitle>, vol. 1, pp. 768-824, 1782.</biblio>
+        <biblio type="raw" xml:id="bibliography-mallet">Mallet. <q>Sur le calcul des probabilités.</q> <pubtitle>Act. Helv.</pubtitle> Basileae, 1772, vii. pp. 133-163.</biblio>
+        <biblio type="raw" xml:id="bibliography-mansions">Mansions, P. <q>Sur la portée objective du calcul des probabilités.</q> <pubtitle>Bulletin de l'Académie de Belgique</pubtitle> (Classe des sciences), pp. 1235-1294, 1903.</biblio>
+        <biblio type="raw" xml:id="bibliography-marbe">Marbe, Dr. Karl. <pubtitle>Naturphilosophische Untersuchungen zur Wahrscheinlichkeitslehre</pubtitle>. 50 pp. Leipzig, 1899.</biblio>
+        <biblio type="raw"><pubtitle>Die Gleichförmigkeit in der Welt</pubtitle>. Munich, 1916.</biblio>
+        <!-- page 450 (PDF 472) -->
+        <biblio type="raw" xml:id="bibliography-markoff">Markoff, A. A. <q>Über die Wahrscheinlichkeit <em>à posteriori</em></q> (in Russian). <pubtitle>Mitteilungen der Charkowv<!-- As printed: "Charkowv" (for "Charkow"). --> Math. Gesell.</pubtitle> 2 Serie, vol. iii. 1900.</biblio>
+        <biblio type="raw"><q>Untersuchung eines wichtigen Falles abhängiger Proben</q> (in Russian). <pubtitle>Abh. der K. Russ. Ak. d. W.</pubtitle>, 1907.</biblio>
+        <biblio type="raw"><q>Über einige Fälle der Theoreme vom Grenzwert der mathematischen Hoffnungen und vom Grenzwert der Wahrscheinlichkeiten</q> (in Russian). <pubtitle>Abh. der K. Russ. Ak. d. W.</pubtitle>, 1907.</biblio>
+        <biblio type="raw"><q>Erweiterung des Gesetzes der grossen Zahlen auf von einander abhängige Grössen</q> (in Russian). <pubtitle>Mitt. d. phys.-math. Ges. Kazan</pubtitle>, 1907.</biblio>
+        <biblio type="raw"><q>Über einige Fälle des Theorems vom Grenzwert der Wahrscheinlichkeiten</q> (in Russian). <pubtitle>Abh. der K. Russ. Ak. d. W.</pubtitle>, 1908.</biblio>
+        <biblio type="raw"><q>Erweiterung gewisser Sätze der Wahrscheinlichkeitsrechnung auf eine Summe verketteter Grössen</q> (in Russian). <pubtitle>Abh. der K. Russ. Ak. d. W.</pubtitle>, 1908.</biblio>
+        <biblio type="raw"><q>Untersuchung des allgemeinen Falles verketteter Ereignisse</q> (in Russian). <pubtitle>Abh. der K. Russ. Ak. d. W.</pubtitle>, 1910.</biblio>
+        <biblio type="raw"><q>Über einen Fall von Versuchen, die eine komplizierte zusammenhängendes Kette bilden,</q> and <q>Über zusammenhängende Grössen, die keine echte Kette bilden</q> (both in Russian). <pubtitle>Bull. de l'Acad des Sciences</pubtitle>. Petersburg, 1911.<!-- The full stop after 1911 is not visible. --></biblio>
+        <biblio type="raw"><pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>. Transl. from 2nd Russian edition by H. Liebmann. Leipzig, 1912. Pp. vii + 318.</biblio>
+        <biblio type="raw"><pubtitle>Démonstration du second théorème<mdash/>limite du calcul des probabilités par la méthode des moments</pubtitle>. Saint-Pétersbourg, 1913. Pp. 66.
+            <note><p>[Supplement to the 3rd Russian edition of <pubtitle>Wahrscheinlichkeitsrechnung</pubtitle>, in honour of the bicentenary of the Law of Great Numbers, with a Portrait of Jacques Bernoulli.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-masaryk">Masaryk, T. G. <pubtitle>David Hume's Skepsis und die Wahrscheinlichkeitsrechnung</pubtitle>. Wien, 1884.</biblio>
+        <biblio type="raw" xml:id="bibliography-maseres">Maseres, F. <pubtitle>The Doctrine of Permutations and Combinations, being an Essential and Fundamental Part of the Doctrine of Chances: As it is delivered by Mr. James Bernoulli, in his excellent Treatise on the Doctrine of Chances, intitled, Ars conjectandi <ellipsis/></pubtitle> 8vo. London, 1795.</biblio>
+        <biblio type="raw" xml:id="bibliography-meinong">Meinong, A. Review of Von Kries's <q><pubtitle>Die Principien der Wahrscheinlichkeitsrechnung</pubtitle>.</q> <pubtitle>Göttingische Gelehrte Anzeigen</pubtitle>, vol. 2, pp. 56-75, 1890.</biblio>
+        <biblio type="raw"><pubtitle>Über Möglichkeit und Wahrscheinlichkeit: Beiträge zur Gegenstandstheorie und Erkenntnistheorie</pubtitle>. Pp. xvi. + 760. Leipzig, 1915.</biblio>
+        <biblio type="raw" xml:id="bibliography-meissner">Meissner (Otto). <pubtitle>Wahrscheinlichkeitsrechnung: I. Grundlehren; II. Anwendungen</pubtitle>. Leipzig, 1912; 2nd ed., 1919. Pp. 56 + 52.
+            <note><p>[An elementary primer.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-mendelssohn">Mendelssohn, Moses. <pubtitle>Philos. Schriften</pubtitle>, 2 Tle. 12mo. Pp. xxii + 278 + 283. Berlin, 1771. (<em>Vide</em> especially vol. ii. pp. 243-283, entitled <q>Ueber die Wahrscheinlichkeit.</q>)</biblio>
+        <biblio type="raw" xml:id="bibliography-mentre">Mentrè, F. <q>Rôle du hasard dans les inventions et découvertes.</q> <pubtitle>Rev. de Phil.</pubtitle>, 1904.</biblio>
+        <biblio type="raw"><q>Les Racines historiques du probabilisme rationnel de Cournot.</q> <pubtitle>Rev. de Métaphysique et de Morale</pubtitle>, pp. 485-508, May 1905.</biblio>
+        <biblio type="raw"><pubtitle>Cournot et la renaissance du probabilisme au xixe siècle</pubtitle>. Paris, 1908.</biblio>
+        <biblio type="raw" xml:id="bibliography-merriman">Merriman, M. <pubtitle>A Text-book of the Method of Least Squares</pubtitle>. New York, 1884. Pp. vii + 198. 6th ed., 1894.</biblio>
+        <biblio type="raw"><q>List of Writings relating to the Method of Least Squares, with Historical and Critical Notes.</q> <pubtitle>Trans. Connecticut Acad.</pubtitle> vol. 4, pp. 151-232, 1877.</biblio>
+        <biblio type="raw" xml:id="bibliography-mertz">Mertz. <pubtitle>Die Wahrscheinlichkeitsrechnung und ihre Anwendung, etc.</pubtitle> Frankfort, 1854.</biblio>
+        <biblio type="raw" xml:id="bibliography-messina">Messina, I. <q>Intorno a un nuovo teorema di calcolo delle probabilità.</q> 20 pp. 4to. <pubtitle>Giornale di Matematiche di Battaglini</pubtitle>, vol. lvi. (1918). Naples.
+            <!-- page 451 (PDF 473): continuation head "Messina, I.—continued.", not transcribed. Several lines of this page are faint. -->
+            <note><p>[Described <pubtitle>Stat. Jl.</pubtitle> vol. lxxxii. (1919), p. 612.]</p></note></biblio>
+        <biblio type="raw"><q>Su di un nuovo teorema di calcolo delle probabilità, sul teorema di Bernoulli e sui postulati empirici per la loro applicazione.</q> <pubtitle>Boll. del Lavoro et della Presidenza</pubtitle>, vol. xxxiii. (1920).</biblio>
+        <biblio type="raw" xml:id="bibliography-meyer">Meyer, A. <pubtitle>Essai sur une exposition nouvelle de la théorie analytique des probabilités <em>à posteriori</em></pubtitle>. 4to. Pp. 122. Liége, 1857.</biblio>
+        <biblio type="raw"><pubtitle>Cours de calcul des probabilités fait à l'université de Liége de 1849 à 1857</pubtitle>. Publié sur les mss. de l'auteur par F. Folie. Bruxelles, 1874.</biblio>
+        <biblio type="raw"><pubtitle>Vorlesungen über Wahrscheinlichkeitsrechnung</pubtitle>. (Translation of the above by E. Czuber.) Pp. xii + 554. Leipzig, 1879.</biblio>
+        <biblio type="raw" xml:id="bibliography-michell">Michell. <q>An Inquiry into the Probable Parallax and Magnitude of the Fixed Stars, from the Quantity of Light which they afford us, and the particular Circumstances of their Situation.</q> <pubtitle>Phil. Trans.</pubtitle> vol. 57, pp. 234-264, 1767.</biblio>
+        <biblio type="raw" xml:id="bibliography-milhaud">Milhaud, G. <q>Le Hasard chez Aristote et chez Cournot.</q> <pubtitle>Revue de Méta. et de Mor.</pubtitle> vol. x. pp. 667-681, 1902.</biblio>
+        <biblio type="raw" xml:id="bibliography-mill">Mill, J. S. <pubtitle>System of Logic</pubtitle>. Bk. iii. chaps. 18, 23.</biblio>
+        <biblio type="raw" xml:id="bibliography-mondesir">Mondésir. <q>Solution d'une question qui se présente dans le calcul des probabilités.</q> <pubtitle>Liouville Journ.</pubtitle> vol. ii.</biblio>
+        <biblio type="raw" xml:id="bibliography-monro">Monro, C. J. <q>Note on the Inversion of Bernoulli's Theorem in Probabilities.</q> <pubtitle>Proc. Lond. Math. Soc.</pubtitle> vol. 5, pp. 74-78 and 145, 1874.</biblio>
+        <biblio type="raw" xml:id="bibliography-montessus">Montessus, R. de. <pubtitle>Leçons élémentaires sur le calcul des probabilités</pubtitle>. Pp. 191. Paris, 1908. (Reviewed <pubtitle>Stat. Journ.</pubtitle>, 1909, p. 113.)</biblio>
+        <biblio type="raw"><q>Le Hasard.</q> <pubtitle>Rev. du Mois</pubtitle>, March 1907.</biblio>
+        <biblio type="raw" xml:id="bibliography-montessus-lechalas">Montessus, R. de, and Lechalas, G. <q>Un Paradoxe du calcul des probabilités.</q> <pubtitle>Nouv. Ann.</pubtitle> iv. (3), 1903.</biblio>
+        <biblio type="raw" xml:id="bibliography-montmort">Montmort, P. de. <pubtitle>Essai d'analyse sur les jeux de hasard</pubtitle>. 4to. Pp. xxiv + 189. Paris, 1708.</biblio>
+        <biblio type="raw">Ditto. 4to. pp. 414. Paris, 1714. (The 2nd ed. is increased by a treatise on Combinations, and the correspondence between M. and Nicholas Bernoulli.)</biblio>
+        <biblio type="raw" xml:id="bibliography-montucla">Montucla, J. T. <pubtitle>Histoire des mathématiques</pubtitle>. 4 vols. 4to. Paris, 1799-1802.
+            <note><p>Vol. iii. pp. 380-426.</p></note></biblio>
+        <!-- A wider space before the first entry under N. -->
+        <biblio type="raw" xml:id="bibliography-newcomb">Newcomb, Simon. <pubtitle>A Statistical Inquiry into the Probability of Causes of the Production of Sex in Human Offspring</pubtitle>. (Published by the Carnegie Institution of Washington.) Pp. 34. 8vo. Washington, 1904.</biblio>
+        <biblio type="raw" xml:id="bibliography-nicole">Nicole, F. <q>Examen et résolution de quelques questions sur les jeux.</q> <pubtitle>Hist. Ac. Par.</pubtitle> pp. 45-56, 331-344, 1730.</biblio>
+        <biblio type="raw" xml:id="bibliography-nieuport">Nieuport, C. F. de. <pubtitle>Un peu detort ou amusemens d'un sexagenaire</pubtitle>. 8vo. Bruxelles, 1818. Containing <q>Conversations sur la théorie des probabilités.</q></biblio>
+        <biblio type="raw" xml:id="bibliography-nitsche">Nitsche, A. <q>Die Dimensionen der Wahrscheinlichkeit und die Evidenz der Ungewissheit.</q> <pubtitle>Vierteljahrsschr. f. wissensch. Philos.</pubtitle>, vol. 16, pp. 20-35, 1892.<!-- The whole entry is faint; read from its letter shapes and the library's OCR. --></biblio>
+        <biblio type="raw" xml:id="bibliography-nixon">Nixon, J. W. <q>An Experimental Test of the Normal Law of Error.</q> <pubtitle>Stat. Journ.</pubtitle> vol. 76, pp. 702-706, 1913.</biblio>
+        <!-- A wider space before the first entry under O. -->
+        <biblio type="raw" xml:id="bibliography-oettinger">Oettinger, L. <pubtitle>Die Wahrscheinlichkeitslehre</pubtitle>. 4to. Berlin, 1852.
+            <note><p>[Reprinted from <pubtitle>Crelle, J.</pubtitle>, vols. 26, 30, 34, 36, under the title, Untersuchungen über Wahrscheinlichkeitsrechnung.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-ostrogradsky">Ostrogradsky. <q>Probabilité des jugements.</q> <pubtitle>Acad. de St-Pétersbourg</pubtitle>, 1834.<!-- Faint line. --></biblio>
+        <biblio type="raw"><q>Sur la probabilité des hypothèses.</q> <pubtitle>Mélanges math. et astr.</pubtitle>, 1859.</biblio>
+        <!-- page 452 (PDF 474) -->
+        <!-- A wider space before the first entry under P falls at the head of the page. -->
+        <biblio type="raw" xml:id="bibliography-pagano">Pagano, F. <pubtitle>Logica dei probabili</pubtitle>. Napoli, 1806.</biblio>
+        <biblio type="raw" xml:id="bibliography-parisot">Parisot, S. A. <pubtitle>Traité du calcul conjectural ou l'art de raisonner sur les choses futures et inconnues</pubtitle>. 4to. Paris, 1810.</biblio>
+        <biblio type="raw" xml:id="bibliography-pascal">Pascal, B. <q>Letters to Fermat.</q> <pubtitle>Varia opera mathematica D. Petri de Fermat.</pubtitle> pp. 179-188, Toulouse, 1678.</biblio>
+        <biblio type="raw"><pubtitle>Œuvres</pubtitle>, vol. 4, pp. 360-388, Paris, 1819.</biblio>
+        <biblio type="raw" xml:id="bibliography-patavio">Patavio. <pubtitle>Probabilismus methodo mathematico demonstratus</pubtitle>. 1840.</biblio>
+        <biblio type="raw" xml:id="bibliography-paulhan">Paulhan, Fr. <q>L'erreur et la sélection.</q> <pubtitle>Rev. Philos.</pubtitle> vol. viii. pp. 72-86, 179-190, 290-306, 1879.</biblio>
+        <biblio type="raw" xml:id="bibliography-peabody">Peabody, A. P. <q>Religious Aspect of the Logic of Chance and Probability.</q> <pubtitle>Princeton Rev.</pubtitle> vol. v. pp. 303-320, 1880.</biblio>
+        <biblio type="raw" xml:id="bibliography-pearson">Pearson, K. <q>On a Form of Spurious Correlation which may arise when Indices are used, etc.</q> <pubtitle>Proc. Roy. Soc.</pubtitle> vol. lx. pp. 489-498.</biblio>
+        <biblio type="raw"><q>On the Criterion that a given System of Deviations from the Probable in the case of a Correlated System of Variables is such that it can be reasonably supposed to have arisen from Random Sampling.</q> <pubtitle>Phil. Mag.</pubtitle> (5), vol. 50, pp. 157-160, 1900.</biblio>
+        <biblio type="raw"><q>On some Applications of the Theory of Chance to Racial Differentiation.</q> <pubtitle>Phil. Mag.</pubtitle> (6), vol. 1, pp. 110-124, 1901.</biblio>
+        <biblio type="raw">Contributions to the Mathematical Theory of Evolution.
+            <note>
+                <p>[The main interest of the twelve elaborate memoirs published in the <pubtitle>Phil. Trans.</pubtitle> under the above title is in every case statistical. References are given below to those of them which have most reference to the theory of Probability and in which Professor Pearson's general theory is mainly developed.]</p>
+                <p>II. <q>Skew Variation in Homogeneous Material.</q> <pubtitle>Phil. Trans.</pubtitle> (A), vol. 186, Part i. pp. 343-414, 1895.</p>
+                <p>III. <q>Regression, Heredity, and Panmixia.</q> <pubtitle>Phil. Trans.</pubtitle> (A), vol. 187, pp. 253-318, 1897.</p>
+                <p>IV. <q>On the Probable Errors of Frequency Constants and on the Influence of Random Selection on Variation and Correlation.</q> <pubtitle>Phil. Trans.</pubtitle> (A), vol. 191, pp. 229-311, 1898. (With L. N. G. Filon.)</p>
+                <p>VII. <q>On the Correlation of Characters not quantitatively measurable.</q> <pubtitle>Phil. Trans.</pubtitle> (A), vol. 195, pp. 1-47, 1901.</p>
+            </note></biblio>
+        <biblio type="raw"><q>Mathematical Contributions to the Theory of Evolution.</q> <pubtitle>Roy. Stat. Soc. Journ.</pubtitle> lvi., 1893, pp. 675-679; lix., 1896, pp. 398-402; lx., 1897, pp. 440-449.</biblio>
+        <biblio type="raw"><q>On the Mathematical Theory of Errors of Judgment, with special reference to the Personal Equation.</q> <pubtitle>Phil. Trans.</pubtitle> (A), vol. 198, pp. 235-299, 1902.</biblio>
+        <biblio type="raw"><pubtitle>On the Theory of Contingency and its relation to Association and Normal Correlation</pubtitle>. Pp. 35. 4to. London, 1904.</biblio>
+        <biblio type="raw"><pubtitle>On the General Theory of Skew Correlation and Non-linear Regression</pubtitle>. Pp. 54. 4to. London, 1905.</biblio>
+        <biblio type="raw"><pubtitle>On further Methods of determining Correlation</pubtitle>. London, 1907. (Reviewed by G. U. Yale <pubtitle>Journ. Roy. Stat. Soc.</pubtitle>, Dec. 1907.)</biblio>
+        <biblio type="raw"><q>On the Influence of Past Experience on Future Expectation.</q> <pubtitle>Phil. Mag.</pubtitle> (6), vol. 13, pp. 365-378, 1907.</biblio>
+        <biblio type="raw"><q>The Fundamental Problem of Practical Statistics.</q> <pubtitle>Biometrika</pubtitle>, vol. xiii. pp. 1-16, 1920.
+            <note><p>[On Inverse Probability.]</p></note></biblio>
+        <biblio type="raw"><q>Notes on the History of Correlation.</q> <pubtitle>Biometrika</pubtitle>, vol. xiii. pp. 25-45, 1920.</biblio>
+        <biblio type="raw"><q><pubtitle>The Chances of Death</pubtitle></q> and other essays. 2 vols. 8vo, London, 1897.</biblio>
+        <biblio type="raw"><pubtitle>The Grammar of Science</pubtitle>. London, 1892.</biblio>
+        <!-- page 453 (PDF 475) -->
+        <biblio type="raw" xml:id="bibliography-peirce">Peirce, C. S. <q>A Theory of Probable Inference.</q> Johns Hopkins <q><pubtitle>Studies in Logic</pubtitle>,</q> 1883.</biblio>
+        <biblio type="raw"><q>On an Improvement in Boole's Calculus of Logic.</q> <pubtitle>Proc. Amer. Acad. Arts and Sci.</pubtitle> vol. vii. pp. 250-261, 1867. Pp. 62. Camb., 1870.</biblio>
+        <biblio type="raw" xml:id="bibliography-perozzo">Perozzo. <q>Nuove applicazioni del calcolo delle probabilità allo studio dei fenomeni statistici.</q> <pubtitle>Proceedings of Academia dei Lincei</pubtitle>, 1881-82.</biblio>
+        <biblio type="raw">Germ. transl. by O. Elb. <pubtitle>Neue Anwendungen der Wahrscheinlichkeitsrechnung in der Statistik</pubtitle>. Pp. 33. 4to. Dresden, 1883.</biblio>
+        <biblio type="raw" xml:id="bibliography-pieron">Pièron, H. <q>Essai sur le hasard. La Psychologie d'un concept.</q> <pubtitle>Rev. de Méta. et de Mor.</pubtitle> vol. x. pp. 682-693, 1902.</biblio>
+        <biblio type="raw" xml:id="bibliography-pinard">Pinard, H. <q>Sur la Convergence des Probabilités.</q> <pubtitle>Rev. Néo Schol. de Phil.</pubtitle> No. 84 (1919) and No. 85 (1920).</biblio>
+        <biblio type="raw" xml:id="bibliography-pincherle">Pincherle, S. <q>Il calcolo delle probabilità e l' intuizione.</q> <pubtitle>Scientia</pubtitle>, vol. xix. pp. 417-426, 1916.</biblio>
+        <biblio type="raw" xml:id="bibliography-pizzetti">Pizzetti, P. I fondamenti matematici per la critica dei risultati sperimentali. <pubtitle>Atti della R. Univ.</pubtitle>, Genova, 1892.</biblio>
+        <biblio type="raw" xml:id="bibliography-plaats">Plaats, J. D. van der. <pubtitle>Over de toepassing der waarschijnlijkheidsrekening op medische statistick</pubtitle>. 1895.</biblio>
+        <biblio type="raw" xml:id="bibliography-plana">Plana, G. <q>Mémoire sur divers problèmes de probabilité.</q> <pubtitle>Mémoires de l'Académie de Turin</pubtitle> for 1811-12, vol. xx. pp. 355-408, 1813.</biblio>
+        <biblio type="raw" xml:id="bibliography-poincare">Poincaré, H. <pubtitle>Calcul des probabilités</pubtitle>. Pp. 274. Paris, 1896.</biblio>
+        <biblio type="raw">2nd edition (with additions). Pp. 333. Paris, 1912.</biblio>
+        <biblio type="raw"><pubtitle>Science et hypothèse</pubtitle>. Paris.</biblio>
+        <biblio type="raw">Engl. transl., London, 1905.</biblio>
+        <biblio type="raw"><pubtitle>Science et méthode</pubtitle>. Paris. (Includes a chapter on <q>Le Hasard.</q>)</biblio>
+        <biblio type="raw">Eng. transl. (by F. Maitland). Pp. 288. London, 1914.</biblio>
+        <biblio type="raw"><q>Le Hasard.</q> <pubtitle>Rev. du Mois</pubtitle>, March 1907.</biblio>
+        <biblio type="raw" xml:id="bibliography-poisson">Poisson, S. D. <pubtitle>Recherches sur la probabilité des jugements en matière criminelle et en matière civile, précédées des règles générales du calcul des probabilités</pubtitle>. 4to. Pp. ix + 415. Paris, 1837.</biblio>
+        <biblio type="raw"><pubtitle>Lehrbuch der Wahrscheinlichkeitsrechnung</pubtitle>. German translation of the above by H. Schnuse. Braunschweig. 8vo. 1841.</biblio>
+        <biblio type="raw"><q>Sur la probabilité des résultats moyens des observations.</q> <pubtitle>Conn. des Temps</pubtitle>. Pp. 273-302, 1827. Pp. 3-22, 1832.</biblio>
+        <biblio type="raw"><q>Formules relatives aux probabilités qui dépendent de très grand nombres.</q> <pubtitle>Compt. Rend., Acad. Paris</pubtitle>, vol. 2, pp. 603-613, 1836.</biblio>
+        <biblio type="raw"><q>Sur le jeu de trente et quarante.</q> <pubtitle>Annal. de Gergonne</pubtitle>, xv.</biblio>
+        <biblio type="raw"><q>Solution d'un problème de probabilité.</q> <pubtitle>Liouv. J.</pubtitle> (1), vol. 2, 1837.</biblio>
+        <biblio type="raw"><q>Mémoire sur la proportion des naissances des filles et des garçons.</q> <pubtitle>Mém. Acad. Paris</pubtitle>, vol. 9, pp. 239-308, 1830.</biblio>
+        <biblio type="raw" xml:id="bibliography-pondra">Pondra et Hossard. <pubtitle>Question de probabilité résolue par la géométrie</pubtitle>. 8vo. Paris, 1819.</biblio>
+        <biblio type="raw" xml:id="bibliography-poretzki">Poretzki, Platon. S. <q>Solution of the general Problem of the Theory of Probability by means of Mathematical Logic.</q> (In Russian.) <pubtitle>Bull. of the physico-mathematical Academy of Kasan</pubtitle>, 1887.</biblio>
+        <biblio type="raw" xml:id="bibliography-prevost">Prevost, P. <q>Sur les principes de la théorie des gains fortuits.</q> <pubtitle>Nouv. Mém.</pubtitle> Pp. 430-472. Berlin, 1780.</biblio>
+        <biblio type="raw" xml:id="bibliography-prevost-lhuilier">Prevost, P., and Lhuilier, S. A. <q>Sur les probabilités.</q> <pubtitle>Mém. Ac. Berl.</pubtitle> (1796), pp. 117-142, 1799.</biblio>
+        <biblio type="raw"><q>Sur l'art d'estimer la probabilité des causes par les effets.</q> <pubtitle>Mém. Ac. Berl.</pubtitle> (1796), pp. 3-24, 1799.</biblio>
+        <biblio type="raw"><q>Remarques sur l'utilité et l'étendue du principe par lequel on estime la probabilité des causes.</q> <pubtitle>Mém. Ac. Berl.</pubtitle> (1796), pp. 25-41, 1799.</biblio>
+        <biblio type="raw">Note on last. <pubtitle>Mém. Ac. Berl.</pubtitle> (1797), p. 152, 1800.</biblio>
+        <biblio type="raw"><q>Mémoire sur l'application du calcul des probabilités à la valeur du témoignage.</q> <pubtitle>Mém. Ac. Berl.</pubtitle> (1797), pp. 120-151, 1800.</biblio>
+        <!-- page 454 (PDF 476) -->
+        <biblio type="raw" xml:id="bibliography-price">Price, R. See <xref ref="bibliography-bayes" text="custom">Bayes</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-pringsheim">Pringsheim, A. See <xref ref="bibliography-bernoulli-daniel" text="custom">Daniel Bernoulli</xref>.</biblio>
+        <biblio type="raw"><q>Weiteres zur Geschichte des Petersburger Problems.</q> <pubtitle>Grunert, Archiv</pubtitle>, 77, 1881.</biblio>
+        <biblio type="raw" xml:id="bibliography-proctor">Proctor, R. A. <pubtitle>Chance and Luck. A Discussion of the Laws of Luck, Coincidences, Wagers, Lotteries, and the Fallacies of Gambling, with Notes on Poker and Martingales</pubtitle>. Pp. vii + 263. London, 1887.</biblio>
+        <biblio type="raw" xml:id="bibliography-protimalethes">Protimalethes. <pubtitle>Miracle <em>versus</em> Nature: being an Application of Certain Propositions in the Theory of Chances to the Christian Miracles</pubtitle>. 8vo. Cambridge, 1847.</biblio>
+        <!-- A wider space before the first entry under Q. -->
+        <biblio type="raw" xml:id="bibliography-quetelet">Quetelet, A. <pubtitle>Instructions populaires sur le calcul des probabilités</pubtitle>. 12mo. Bruxelles, 1828.</biblio>
+        <biblio type="raw">Engl. transl.: <pubtitle>Popular Instructions on the Calculation of Probabilities</pubtitle>, transl. with notes by R. Beamish. 1839.</biblio>
+        <biblio type="raw">Dutch transl. by H. Strootman. Breda, 1834.</biblio>
+        <biblio type="raw"><pubtitle>Lettres sur la théorie des probabilités appliquée aux sciences, morales et politiques</pubtitle>. Bruxelles, 1846.</biblio>
+        <biblio type="raw">Engl. transl.: <pubtitle>Letters on the Theory of Probabilities as applied to the Moral and Political Sciences</pubtitle>, transl. by O. G. Downes. 8vo. 1849.</biblio>
+        <biblio type="raw"><q>Sur la possibilité de mesurer l'influence des causes qui modifient les élémens sociaux.</q> <pubtitle>Corresp. mathém. et phys.</pubtitle> vol. vii. pp. 321-346. Bruxelles, 1832.</biblio>
+        <biblio type="raw"><q>Sur la constance qu'on observe dans le nombre des crimes qui se committent.</q> <pubtitle>Corresp. mathém. et phys.</pubtitle> vol. vi. pp. 214-217. Brussels, 1830.</biblio>
+        <biblio type="raw"><q>Théorie des probabilités.</q> (In the <pubtitle>Encycl. populaire</pubtitle>.) Brussels, 1853.</biblio>
+        <biblio type="raw"><q>Sur le calcul des probabilités appliqué à la science de l'homme.</q> <pubtitle>Bull. de l'Acad. roy.</pubtitle> vol. xxvi. pp. 19-32. Brussels, 1873.
+            <note><p>[For a full bibliography and discussion of Quetelet's writings on these topics see Lottin's <pubtitle>Quetelet</pubtitle>.]</p></note></biblio>
+        <!-- A wider space before the first entry under R. -->
+        <biblio type="raw" xml:id="bibliography-rayleigh">Rayleigh, Lord. <q>On James Bernouilli's<!-- As printed: "Bernouilli's" (for "Bernoulli's"). --> Theorem in Probabilities.</q> <pubtitle>Phil. Mag.</pubtitle> (5), vol. 47, pp. 246-251, 1899.</biblio>
+        <biblio type="raw" xml:id="bibliography-regnault">Regnault. <pubtitle>Calcul des chances et philosophie de la bourse</pubtitle>. 8vo. Paris, 1863.</biblio>
+        <biblio type="raw" xml:id="bibliography-renouvier">Renouvier, Ch. <pubtitle>L'Homme: la raison, la passion, la liberté, la certitude, la probabilité morale</pubtitle>. 8vo. 1859.</biblio>
+        <biblio type="raw" xml:id="bibliography-revel">Revel, P. Camille. <pubtitle>Esquisse d'un système de la nature fondé sur la loi du hasard</pubtitle>. 1890. 2nd ed. (corrigée), 1892.</biblio>
+        <biblio type="raw"><pubtitle>Le Hasard, sa loi et ses conséquences dans les sciences et en philosophie</pubtitle>. Paris, 1905. 2nd ed. (corrigée et augmentée). Pp. 249. Paris, 1909.</biblio>
+        <biblio type="raw" xml:id="bibliography-rizzetti">Rizzetti, J. <q>Ludorum scientia, sive artis conjectandi elementa ad alias applicata.</q> <pubtitle>Act. Erud. Suppl.</pubtitle> vol. 9, pp. 215-229, 295-307. Leipzig, 1729.</biblio>
+        <biblio type="raw" xml:id="bibliography-roberts">Roberts, Hon. Francis. <q>An Arithmetical Paradox concerning the Chances of Lotteries.</q> <pubtitle>Phil. Trans.</pubtitle> vol. xvii. pp. 677-681, 1693.</biblio>
+        <biblio type="raw" xml:id="bibliography-roger">Roger. <q>Solution d'un problème de probabilité.</q> <pubtitle>Liouv. J.</pubtitle> (1), vol. 17, 1852.</biblio>
+        <biblio type="raw" xml:id="bibliography-rouse">Rouse, W. <pubtitle>Doctrine of Chances, or the Theory of Gaming made easy to every Person<mdash/>Lotteries, Cards, Horse-Racing, Dice, etc.</pubtitle> 1814.</biblio>
+        <biblio type="raw" xml:id="bibliography-rudiger">Rudiger, Andreas. <pubtitle>De sensu falsi et veri libri iv</pubtitle>. [Lib. i. cap. xii. et lib. iii.] Editio Altera. 4to. Lipsiae, 1722.</biblio>
+        <biblio type="raw" xml:id="bibliography-ruffini">Ruffini. Critical Reflexions on the <pubtitle>Essai philosophique</pubtitle> of Laplace (in Italian). Modena, 1821.</biblio>
+        <!-- page 455 (PDF 477): much of this page is faintly printed; faint words are read from their letter shapes at 600 dpi, checked against both OCR readings. -->
+        <biblio type="raw" xml:id="bibliography-sabudski-eberhard">Sabudski-Eberhard. <pubtitle>Die Wahrscheinlichkeitsrechnung, ihre Anwendung auf das Schiessen und auf die Theorie des Einschiessens</pubtitle>. Stuttgart, 1906.</biblio>
+        <biblio type="raw" xml:id="bibliography-sawitsch">Sawitsch, A. <pubtitle>Die Anwendung der Wahrscheinlichkeitstheorie auf die Berechnung der Beobachtungen und geodätischen Messungen oder die Methode der kleinsten Quadrate</pubtitle>. (Translated into German from the Russian by Lais.) Leipzig, 1863.</biblio>
+        <biblio type="raw" xml:id="bibliography-schell">Schell, W. <pubtitle>Über Wahrscheinlichkeit</pubtitle>. 8vo.</biblio>
+        <biblio type="raw" xml:id="bibliography-schnuse">Schnuse, H. Vid. <xref ref="bibliography-poisson" text="custom">Poisson</xref>.</biblio>
+        <biblio type="raw" xml:id="bibliography-schweggler">Schweggler<!-- Faint: the letters after "Schw" are barely visible; "Schweggler" fits their shapes. -->, F. <pubtitle>Berechnung der Wahrscheinlichkeit beim Würfeln</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="bibliography-scott">Scott, John. <pubtitle>The Doctrine of Chance: the Arithmetic of Gambling</pubtitle>. 56 pp. 8vo. 1908.</biblio>
+        <biblio type="raw" xml:id="bibliography-segueri">Segueri<!-- Faint: the letter after G looks like U, as both OCR readings have it (the author of these Lettere is Paolo Segneri). -->, Paolo. <pubtitle>Lettere sulla materia del probabile</pubtitle>. 12mo. Colonia, 1732.</biblio>
+        <biblio type="raw" xml:id="bibliography-sextus">Sextus Empiricus. Works.<!-- Faint line. --></biblio>
+        <biblio type="raw" xml:id="bibliography-sheldon">Sheldon, W. H. <q>Chance.</q> <pubtitle>Journal of Phil., Psych., and Sci. Meth.</pubtitle>, vol. ix. pp. 281-290. 1912.</biblio>
+        <biblio type="raw" xml:id="bibliography-sheppard">Sheppard, W. F. <q>On the Application of the Theory of Error to Cases of Normal Distribution and Normal Correlation.</q> <pubtitle>Phil. Trans.</pubtitle> A. vol. 192, pp. 101-167, 1899.</biblio>
+        <biblio type="raw"><q>On the Calculation of the most Probable Values of the Frequency Constants for Data arranged according to Equidistant Divisions of a Scale.</q> <pubtitle>Proc. Lond. Math. Soc.</pubtitle> vol. xxix. pp. 353-380.</biblio>
+        <biblio type="raw"><q>Normal Correlation.</q> <pubtitle>Camb. Phil. Soc.</pubtitle> vol. xix.</biblio>
+        <biblio type="raw"><lq/>Normal Distribution and Correlation.<!-- As printed: the closing quotation mark is missing. --> <pubtitle>Roy. Soc. Trans.</pubtitle>, 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-sigwart">Sigwart, C. Review of von Kries in <pubtitle>Vierteljahrsschr. für Wiss. Phil.</pubtitle> xiv. p. 90.</biblio>
+        <biblio type="raw"><pubtitle>Logik</pubtitle>. Tübingen, 1878.
+            <note>
+                <p>2nd ed. Freiburg, i. B., 1893. English ed., 1895.</p>
+                <p>Vol. ii. Part 3, chap. 3, § 85, Die Wahrscheinlichkeitsrechnung; 5, § 102. Die Wahrscheinlichkeit auf statischem<!-- As printed: "statischem" (for "statistischem"). --> Boden.</p>
+                <p>References in English ed.:</p>
+                <p>Probability, vol. ii. pp. 216-230, 261-271 (errors of observation), 303-309 (induction), 504-507 (statistics).</p>
+            </note></biblio>
+        <biblio type="raw" xml:id="bibliography-simmons">Simmons, T. C. <q>A New Theorem in Probability.</q> <pubtitle>Proc. Lond. Math. Soc.</pubtitle> vol. 26, pp. 290-323, 1895.</biblio>
+        <biblio type="raw"><q>Sur la probabilité des événements composés.</q> <pubtitle>Ass. Franc. pour l'Avancement des Sciences</pubtitle>. 1896.</biblio>
+        <biblio type="raw" xml:id="bibliography-simon">Simon. <q>Exposition des principes du calcul des probabilités.</q> <pubtitle>Journ. des Actuaires français</pubtitle>, i.<!-- The first line is faint. --></biblio>
+        <biblio type="raw" xml:id="bibliography-simpson">Simpson, T. <q>A Letter to the Right Honourable George, Earl of Macclesfield, President of the Royal Society, as to the Advantage of taking the Mean of a Number of Observations in Practical Astronomy.</q> <pubtitle>Phil. Trans.</pubtitle> vol. xlix. pp. 82-93, 1755.</biblio>
+        <biblio type="raw"><q>An Attempt to show the Advantage arising by taking the Mean of a Number of Observations in Practical Astronomy.</q> (<pubtitle>Miscellaneous tracts on some curious subjects</pubtitle>, pp. 64-75). London, 4to, 1757.
+            <note><p>[A reprint of the above with some new matter. The probability, assuming positive and negative errors to be equally likely, that the mean is nearer to the truth than a single observation taken at random, is here investigated for the first time.]</p></note></biblio>
+        <biblio type="raw"><pubtitle>Treatise on the Nature and Laws of Chance</pubtitle>. 4to. London, 1740.</biblio>
+        <biblio type="raw">Another edition. 8vo. 1792.</biblio>
+        <biblio type="raw" xml:id="bibliography-sorel">Sorel, G. <q>Le Calcul des probabilités et l'expérience.</q> <pubtitle>Rev. Philos.</pubtitle> vol. xxiii. pp. 50-66, 1887.<!-- The first line is faint. --></biblio>
+        <biblio type="raw" xml:id="bibliography-stehr">Stehr, F. W. <pubtitle>Vollständiger Lehrbegriff der reinen Combinationslehre mit Anwendungen derselben auf Analysis und Wahrscheinlichkeitsrechnung</pubtitle>. 2. wohlfeile Ausg. 4to. Braunschweig, 1840.<!-- The first two lines are faint. --></biblio>
+        <!-- page 456 (PDF 478) -->
+        <biblio type="raw" xml:id="bibliography-spinoza">Spinoza. <q>Letter to Jan van der Meer.</q> <pubtitle>Opera</pubtitle> ed. Van Vloten and Land, vol. ii. pp. 145-149, Ep. 38 (in Latin and Dutch).
+            <note><p>See also Spinoza's <pubtitle>Briefwechsel</pubtitle> in J. H. v. Kirchmann's <pubtitle>Philos. Bibliothek</pubtitle>, vol. xlvi. pp. 145-147.</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-sprague">Sprague, T. B. <pubtitle>On Probability and Chance and their Connexion with the Business of Insurance</pubtitle>. 8vo. 1892.</biblio>
+        <biblio type="raw" xml:id="bibliography-stamkart">Stamkart, F. J. <pubtitle>Over de waarschijnlijkheidsrekening</pubtitle>. 8vo.</biblio>
+        <biblio type="raw" xml:id="bibliography-sterzinger">Sterzinger, O. <pubtitle>Zur Logik und Naturphilosophie der Wahrscheinlichkeitslehre</pubtitle>. Leipzig, 1911.</biblio>
+        <biblio type="raw" xml:id="bibliography-stewart">Stewart, Dugald. <q>On the Calculus of Probabilities, in reference to the Preceding Argument for the Existence of God, from Final Causes.</q> <pubtitle>Philosophy of the Moral Powers</pubtitle>, vol. ii. pp. 108-119. (Sir W. Hamilton's ed., Edin., 1860.) 1st ed., 1828.</biblio>
+        <biblio type="raw" xml:id="bibliography-stieda">Stieda, L. Über die Anwendung der Wahrscheinlichkeitsrechnung in der anthropologischen Statistik. <pubtitle>Arch. f. Anthrop.</pubtitle>, 1882.</biblio>
+        <biblio type="raw">2nd ed. 8vo. Braunschweig, 1892.</biblio>
+        <biblio type="raw" xml:id="bibliography-streeter">Streeter, T. E. <pubtitle>The Elements of the Theory of Probabilities</pubtitle>. 31 pp. 8vo. 1908.</biblio>
+        <biblio type="raw" xml:id="bibliography-struve">Struve. <pubtitle>Catalogus novus stellarum duplicium et multiplicium</pubtitle>. Dorpati, 1827, pp. xxxvii-xlviii.</biblio>
+        <biblio type="raw" xml:id="bibliography-stumpf-c">Stumpf, C. <q>Bemerkung zur Wahrscheinlichkeitslehre.</q> <pubtitle>Jahrb. f. national. Ök. u. Stat.</pubtitle> (3), vol. 17, pp. 671, 672, 1899; vol. 18, p. 243, 1899.
+            <note><p>[In criticism of <xref ref="bibliography-bortkiewicz" text="custom">Bortkiewicz</xref>, <em>q.v.</em>]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-stumpf-k">Stumpf, K. <q>Über den Begriff der mathematischen Wahrscheinlichkeit.</q> <pubtitle>Ber. bayr. Ak.</pubtitle> (Phil. Cl.), pp. 37-120, 1892.</biblio>
+        <biblio type="raw"><q>Über<!-- The umlaut is not visible on the page here ("Uber"). --> die Anwendung des mathematischen Wahrscheinlichkeitsbegriffes auf Teile eines Continuums.</q> <pubtitle>Ber. bayr. Ak.</pubtitle> (Phil. Cl.), pp. 681-691, 1892.</biblio>
+        <biblio type="raw" xml:id="bibliography-suppantschitsch">Suppantschitsch. <pubtitle>Einführung in die Wahrscheinlichkeitsrechnung</pubtitle>. Leipzig.</biblio>
+        <!-- A wider space before the first entry under T. -->
+        <biblio type="raw" xml:id="bibliography-tait">Tait, P. G. <q>Law of Frequency of Error.</q> <pubtitle>Edin. Phil. Trans.</pubtitle> vol. 4, 1865.</biblio>
+        <biblio type="raw">On a Question of Arrangement and Probabilities. 1873.</biblio>
+        <biblio type="raw" xml:id="bibliography-tchebychef">Tchebychef, P. L. <pubtitle>Essai d'analyse élémentaire de la théorie des probabilités</pubtitle>. 4to. Moscow, 1845 (in Russian, degree thesis). Pp. ii + 61 + iii.</biblio>
+        <biblio type="raw"><q>Démonstration élémentaire d'une proposition générale de la théorie des probabilités.</q> <pubtitle>Crelle J.</pubtitle> vol. 33, pp. 259-267, 1846.</biblio>
+        <biblio type="raw"><q>Des valeurs moyennes.</q> <pubtitle>Liouv. J.</pubtitle> (2), vol. 12, pp. 177-184, 1867.
+            <note><p>(Extrait du <pubtitle>Recueil des Sciences mathématiques</pubtitle>, vol. ii.)</p></note></biblio>
+        <biblio type="raw"><q>Sur deux théorèmes relatifs aux probabilités.</q> <pubtitle>Petersb. Abh.</pubtitle> vol. 55, 1887. (In Russian.) French translation by J. Lyon: <pubtitle>Act. Math. Petr.</pubtitle> vol. 14, pp. 305-315, 1891.</biblio>
+        <biblio type="raw"><pubtitle>Œuvres</pubtitle>. 2 vols. 4to. St-Pétersbourg, 1907.
+            <note><p>(The three memoirs preceding are here reprinted in French.)</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-terrot">Terrot, Bishop. <q>Summation of a Compound Series and its Application to a Problem in Probabilities.</q> <pubtitle>Edin. Phil. Trans.</pubtitle>, 1853, vol. xx. pp. 541-545.</biblio>
+        <biblio type="raw"><q>On the Possibility of combining two or more Probabilities of the same Event, so as to form one Definite Probability.</q> <pubtitle>Edin. Phil. Trans.</pubtitle>, 1856, vol. xxi. pp. 369-376.</biblio>
+        <biblio type="raw" xml:id="bibliography-thiele">Thiele, T. N. <pubtitle>Theory of Observations</pubtitle>. Pp. 6 + 143. 4to. London, 1903.</biblio>
+        <biblio type="raw" xml:id="bibliography-thomson">Thomson, Archbishop. <pubtitle>Laws of Thought</pubtitle>. § 124, Syllogisms of Chance (13 pp.).</biblio>
+        <biblio type="raw" xml:id="bibliography-thubeuf">Thubeuf. <pubtitle>Élémens et principes de la royale arithmétique aux jettons, etc.</pubtitle> 12mo. Paris, 1661.</biblio>
+        <biblio type="raw" xml:id="bibliography-timerding">Timerding. <pubtitle>Die Analyse des Zufalls</pubtitle>. Pp. ix + 168. Braunschweig, 1915.</biblio>
+        <biblio type="raw" xml:id="bibliography-todhunter">Todhunter, I. <q>On the Method of Least Squares.</q> <pubtitle>Camb. Phil. Trans.</pubtitle> vol. ii.</biblio>
+        <biblio type="raw"><pubtitle>A History of the Mathematical Theory of Probability from the Time of Pascal to that of Laplace</pubtitle>. Lge. 8vo. pp. xvi + 624, Camb. and Lond., 1865.</biblio>
+        <!-- page 457 (PDF 479): several lines of this page are faint; faint words are read from their letter shapes, checked against both OCR readings. -->
+        <biblio type="raw" xml:id="bibliography-tozer">Tozer, J. On the Measure of the Force of Testimony in Cases of Legal Evidence. 4to. <pubtitle>Camb. Phil. Soc.</pubtitle> vol. viii. Part II. 16 pp. (read Nov. 27, 1843). 1844.</biblio>
+        <biblio type="raw" xml:id="bibliography-trembley">Trembley. <q>Observations sur le calcul d'un jeu de hasard.</q> <pubtitle>Mém. Ac. Berl.</pubtitle> (1802), pp. 86-102.</biblio>
+        <biblio type="raw"><q>Recherches sur une question relative au calcul des probabilités.</q> <pubtitle>Mém. Ac. Berl.</pubtitle> (1794-5), pp. 69-108, 1799.
+            <note><p>(On Euler's memoir, <q>Solutio quarundam quaestionum difficiliorum in calculo probabilitatum.</q>)</p></note></biblio>
+        <biblio type="raw"><q>De probabilitate causarum ab effectibus oriunda.</q> <pubtitle>Comm. Soc. Reg. Gott.</pubtitle> (1795-8), vol. 13, pp. 64-119, 1799.</biblio>
+        <biblio type="raw"><q>Observations sur la méthode de prendre les milieux entre les observations.</q> <pubtitle>Mém. Ac. Berl.</pubtitle> (1801), pp. 29-58, 1804.</biblio>
+        <biblio type="raw"><q>Disquisitio elementaris circa calculum probabilium.</q> <pubtitle>Comm. Soc. Reg. Gott.</pubtitle> (1793-4), vol. 12, pp. 99-136, 1796.</biblio>
+        <biblio type="raw" xml:id="bibliography-tschuprow">Tschuprow, A. A. <q>Die Aufgaben der Theorie der Statistik.</q> <pubtitle>Jahrb. f. gesetzg. Verwalt. u. Volkswirtsch.</pubtitle> vol. 29, pp. 421-480, 1905.</biblio>
+        <biblio type="raw"><q>Zur Theorie der Stabilität statistischer Reihen.</q> <pubtitle>Skandinavisk Aktuarietidskrift</pubtitle>, pp. 199-256, 1918; pp. 80-133, 1919.</biblio>
+        <biblio type="raw" xml:id="bibliography-twardowski">Twardowski, K. <q>Über sogenannte relative Wahrheiten.</q> <pubtitle>Arch. f. syst. Philos.</pubtitle> vol. viii. pp. 439-447, 1902.</biblio>
+        <!-- A wider space before the first entry under U. -->
+        <biblio type="raw" xml:id="bibliography-urban">Urban, F. M. <q>Über den Begriff der mathematischen Wahrscheinlichkeit.</q> <pubtitle>Vierteljahrsschr. f. wiss. Phil. und Soz.</pubtitle>, vol. x. (N.S.), 1911.<!-- Faint entry; the full stop inside the closing quotation mark is barely visible. --></biblio>
+        <!-- A wider space before the first entry under V. -->
+        <biblio type="raw" xml:id="bibliography-vastel">Vastel, L. G. F. <pubtitle>L'Art de conjecturer. Traduit du latin de J. Bernoulli, avec observations, éclaircissemens et additions</pubtitle>. Caen, 1801.
+            <note><p>[Translation of Part I. only of Bernoulli's <pubtitle>Ars Conjectandi</pubtitle> (<em>q.v.</em>) containing a commentary on and reprint of Huygens, <pubtitle>De ratiociniis in ludo aleae</pubtitle>.]</p></note></biblio>
+        <biblio type="raw" xml:id="bibliography-venn">Venn, J. <pubtitle>The Logic of Chance</pubtitle>. 1866. 2nd ed., 1876. 3rd ed., 1888.</biblio>
+        <biblio type="raw"><q>The Foundations of Chance.</q> <pubtitle>Princeton Rev.</pubtitle> vol. 2, pp. 471-510, 1872.</biblio>
+        <biblio type="raw"><q>On the Nature and Uses of Averages.</q> <pubtitle>Stat. Journ.</pubtitle> vol. 54, pp. 429-448, 1891.</biblio>
+        <!-- A wider space before the first entry under W. -->
+        <biblio type="raw" xml:id="bibliography-wagner">Wagner, A. <pubtitle>Die Gesetzmässigkeit in den scheinbar willkürlichen Handlungen des Menschen</pubtitle>. Hamburg, 1864.</biblio>
+        <biblio type="raw"><q>Wahrscheinlichkeitsrechnung und Lebensversicherung.</q> <pubtitle>Zeitschr. f. d. ges. Versicherungswissenschaft</pubtitle>. Berlin, 1906.</biblio>
+        <biblio type="raw" xml:id="bibliography-waring">Waring, E.<!-- Faint: the initial could be E or F; the author is Edward Waring. --> (M.D. Lucasian Prof.) <pubtitle>On the Principles of translating Algebraic Quantities into Probable Relations and Annuities, etc.</pubtitle> Pp. 59. Cambridge, 1792.</biblio>
+        <biblio type="raw"><pubtitle>An Essay on the Principles of Human Knowledge</pubtitle>. Pp. 244. Cambridge, 1794.</biblio>
+        <biblio type="raw" xml:id="bibliography-welton">Welton, J. <pubtitle>Manual of Logic</pubtitle>. (Probability, vol. ii. pp. 165-185.) London, 18<!-- UNREADABLE: PDF page 479, the third figure of the year is too faint to read (the year reads "18?6"). -->6.</biblio>
+        <biblio type="raw" xml:id="bibliography-westergaard">Westergaard. <pubtitle>Grundzüge der Theorie der Statistik</pubtitle>.</biblio>
+        <biblio type="raw" xml:id="bibliography-whitaker">Whitaker, Lucy. <q>On the Poisson Law of Small Numbers.</q> <pubtitle>Biometrika</pubtitle>, vol. x. 1914.<!-- Faint line. --></biblio>
+        <biblio type="raw" xml:id="bibliography-whittaker">Whittaker (E. T.). <q>On Some Disputed Questions of Probability.</q> <pubtitle>Transactions of the Faculty of Actuaries in Scotland</pubtitle>, vol. viii. (1920), pp. 163-206.<!-- The first line is faint. -->
+            <note><p>[Problems of Inverse Probability including the Law of Succession. This paper is followed by others on the same subject by various writers.]</p></note></biblio>
+        <!-- page 458 (PDF 480) -->
+        <biblio type="raw" xml:id="bibliography-whitworth">Whitworth, W. A. <pubtitle>Choice and Chance, An Elementary Treatise on Permutations, Combinations, and Probability, with 300 Exercises</pubtitle>. 1867. 2nd ed., 1870. 3rd ed. pp. viii + 244. Cambridge, 1878.</biblio>
+        <biblio type="raw"><pubtitle>Expectations of Parts into which a Magnitude is divided at Random</pubtitle>. 1898.</biblio>
+        <biblio type="raw" xml:id="bibliography-wicksell">Wicksell, S. D. <q>Some Theorems in the Theory of Probabilities.</q> <pubtitle>Skandinavisk Aktuarietidskrift</pubtitle>, p. 196 (1910).</biblio>
+        <biblio type="raw" xml:id="bibliography-wijnne">Wijnne, H. A. <pubtitle>De leer der waarschijnlijkheid in hare toepassing op het dagelijksche leven</pubtitle>. 1862.</biblio>
+        <biblio type="raw" xml:id="bibliography-wilbraham">Wilbraham, H. <q>On the Theory of Chances developed in Prof. Boole's <sq>Laws of Thought.</sq></q> <pubtitle>Phil. Mag.</pubtitle>, 1854.</biblio>
+        <biblio type="raw" xml:id="bibliography-wild">Wild, A. <pubtitle>Die Grundsätze der Wahrscheinlichkeitsrechnung und ihre Anwendungen</pubtitle>. München, 1862.</biblio>
+        <biblio type="raw" xml:id="bibliography-windelband">Windelband, W. <pubtitle>Die Lehren vom Zufall</pubtitle>. Berlin, 1870.</biblio>
+        <biblio type="raw" xml:id="bibliography-wolf-a">Wolf, A. <q>The Philosophy of Probability.</q> <pubtitle>Proc. Arist. Soc.</pubtitle> vol. xiii. pp. 29. London, 1913.</biblio>
+        <biblio type="raw" xml:id="bibliography-wolf-r">Wolf, R. <q>Über eine neue Serie von Würfelversuchen.</q> <pubtitle>Vierteljs. Naturforsch. Gesellsch. in Zürich</pubtitle>, vol. 26, pp. 126-136 and 201-224, 1881; vol. 27, pp. 241-262, 1882; vol. 28, pp. 118-124, 1883.</biblio>
+        <biblio type="raw"><q>Neue Serie von Würfelsversuchen.</q> <em>Ibid.</em> vol. 38, pp. 10-32, 1893.</biblio>
+        <biblio type="raw"><q>Versuche zur Vergleichung der Erfahrungswahrscheinlichkeit mit der mathematischen Wahrscheinlichkeit.</q> <pubtitle>Mitth. d. Naturforsch. Gesellsch.</pubtitle>, Bern, 1849-1851, 1853.</biblio>
+        <biblio type="raw" xml:id="bibliography-wolff">Wolff, Christian. <pubtitle>Philosophia rationalis sive logica</pubtitle>. Leipzig, 1732.</biblio>
+        <biblio type="raw" xml:id="bibliography-woodward">Woodward, R. S. <pubtitle>Higher Mathematics</pubtitle>, chap. x. pp. 467, 507. <q>Probability and Theory of Error.</q> New York, 1900.</biblio>
+        <biblio type="raw"><pubtitle>Probability and Theory of Errors</pubtitle>. New York, 1906.</biblio>
+        <biblio type="raw" xml:id="bibliography-wyrouboff">Wyrouboff, G. <q>Le Certain et le probable.</q> <pubtitle>La Philos. posit.</pubtitle> p. 165, 1867.</biblio>
+        <!-- A wider space before the first entry under Y. -->
+        <biblio type="raw" xml:id="bibliography-young-jr">Young, J. R. <pubtitle>Elementary Treatise on Algebra, Theoretical and Practical, with an Appendix on Probabilities and Life Annuities</pubtitle>. 4th ed. enlarged, post 8vo. 1844.</biblio>
+        <biblio type="raw" xml:id="bibliography-young-m">Young, Rev. M. <q>On the Force of Testimony in establishing Facts contrary to Analogy.</q> <pubtitle>Trans. Roy. Ir. Acad.</pubtitle> vol. vii. pp. 79-118, 1800.</biblio>
+        <biblio type="raw" xml:id="bibliography-young-t">Young, T. <q>Remarks on the Probabilities of Error in Physical Observations, etc.</q> <pubtitle>Phil. Trans.</pubtitle>, 1819.</biblio>
+        <biblio type="raw" xml:id="bibliography-yule">Yule, G. U. <q>On the Theory of Correlation.</q> <pubtitle>Journ. Stat. Soc.</pubtitle> vol. lx. p. 812, 1897.</biblio>
+        <biblio type="raw"><q>On the Association of Attributes in Statistics.</q> <pubtitle>Phil. Trans.</pubtitle> (A), vol. 194, pp. 257-319, 1900.</biblio>
+        <biblio type="raw"><q>On the Theory of Consistence of Logical Class-frequencies.</q> <pubtitle>Phil. Trans.</pubtitle> (A), vol. 197, pp. 91-132, 1901.</biblio>
+        <biblio type="raw"><pubtitle>An Introduction to the Theory of Statistics</pubtitle>. Pp. xiii. + 376. London, 1911.</biblio>
+        <biblio type="raw" xml:id="bibliography-yule-galton">Yule and Galton. <q>The Median.</q> <pubtitle>Stat. Journ.</pubtitle> pp. 392-398, 1896.</biblio>
+    </references>
 </appendix>
