@@ -40,15 +40,12 @@
         </theorem>
         <p>
             In <xref ref="ch12-def-IX" text="custom">IX.</xref> write <m>(a+b)</m> for
-            <m>a</m>, and <m>\bar{a}b</m> for <m>b</m>.
+            <m>a</m>, and <m>\bar{a}b</m> for <m>b</m>.<fn xml:id="ch14-reading-1">The original prints <m>(a+b)\bar{a}b/h+(a+b)\bar{a}b/h</m>, perhaps a misprint for <m>(a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h</m>. Writing <m>\bar{a}b</m> for <m>b</m> in IX. puts the contradictory of <m>\bar{a}b</m> in the second term, and the next line, <m>(a+b)(a+\bar{b})/h</m>, takes that term as <m>(a+b)\overline{\bar{a}b}/h</m>. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/23" visual="the question on GitHub">See the question on GitHub</url></fn>
             <md>
                 <mrow>\text{Then} \amp (a+b)\bar{a}b/h+(a+b)\bar{a}b/h=(a+b)/h\text{,}</mrow>
                 <mrow>\text{whence} \amp \bar{a}b/h+(a+b)(a+\bar{b})/h=(a+b)/h \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{,}</mrow>
                 <mrow>\amp \bar{a}/bh\cdot b/h+a/h=(a+b)/h \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{ and }<xref ref="ch12-def-IX" text="custom">IX.</xref></mrow>
             </md>
-            <!-- As printed: the second term of the first line is "(a+b)āb/h", the same as the
-                 first term, with only a speck over the b; writing āb for b in IX. should give
-                 the contradictory of āb (a long bar over āb) there. Kept as printed. -->
             That is to say,
             <md>
                 <mrow>(a+b)/h \amp =a/h+(1-a/bh)\cdot b/h\text{,}</mrow>
@@ -381,7 +378,7 @@
             <!-- As printed: "As in (20)", clearly; the step repeats the first two lines of
                  the proof of (29), so "As in (29)" would be expected. The xref follows the
                  printed number. -->
-            whence the result.
+            whence the result.<fn xml:id="ch14-reading-2">The proof of (29.1) begins <q>As in (20)</q>, as printed. Proposition (20) of Chapter XIII, <m>(a+\bar{a})/h=1</m>, does not bear on this step, which follows the pattern of the proof of (29) above; <q>(29)</q> was probably meant. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/23" visual="the question on GitHub">See the question on GitHub</url></fn>
         </p>
 
         <!-- Original: (29.2) -->
@@ -738,7 +735,7 @@
             <term>Inverse Principle of Probability</term> is obvious.
             The causal problems to which the Calculus of Probability has been applied are
             naturally divided into two classes<mdash/>the <term>direct</term> in which, given
-            the cause, we deduce the effect: the <term>indirect</term> or
+            the cause, we deduce the effect; the <term>indirect</term> or
             <term>inverse</term> in which, given the effect, we investigate the cause.
             The Inverse Principle has been usually employed to deal with the latter class of
             problem.
@@ -755,11 +752,8 @@
         </p>
         <p>
             The Multiplication Theorems given above deal with the combination of
-            <em>conclusions</em>: given <m>a/h_1</m> and <m>a/h_2</m> we considered the
+            <em>conclusions</em>: given <m>a_1/h</m> and <m>a_2/h</m><fn xml:id="ch14-corrected-1">The original prints <m>a/h_1</m> and <m>a/h_2</m>, an apparent misprint. The Multiplication Theorems combine conclusions <m>a_1/h</m> and <m>a_2/h</m> into <m>a_1a_2/h</m>; <m>a/h_1</m> and <m>a/h_2</m> are the premisses that the next sentence contrasts with them.</fn> we considered the
             relation of <m>a_1a_2/h</m> to these probabilities.
-            <!-- Faint: "a/h1 and a/h2" is how the page appears (the subscripts after the h);
-                 the sense (the Multiplication Theorems, and "a1a2/h" after) would expect
-                 a1/h and a2/h, the next sentence's a/h1 and a/h2. Kept as it appears. -->
             In this paragraph the corresponding problem of the combination of
             <em>premisses</em> will be
             <!-- page 150 (PDF 170) -->
@@ -1345,16 +1339,14 @@
                 <mrow>\amp \geq x/h\cdot\prod a/xh\cdot b/xh\dots+\bar{x}/h\prod a/\bar{x}h\cdot b/\bar{x}h\dots</mrow>
             </md>
             (since <m>\{a^{xh}b^{xh}c\dots\}</m> and <m>\{a^{\bar{x}h}b^{\bar{x}h}c\dots\}</m>
-            are not less than unity),
+            are not less than unity),<fn xml:id="ch14-corrected-2">The original prints <m>x/bx</m>, an apparent misprint. The factor comes from <m>\frac{bx/h}{x/h}=b/h\cdot\frac{x/bh}{x/h}</m> in the line before, as the first factor comes from <m>\frac{ax/h}{x/h}</m>, and the matching factor of the second product is <m>\bar{x}/bh</m>.</fn>
             <md>
                 <mrow>\geq x/h\cdot\prod\left[\frac{ax/h}{x/h}\cdot\frac{bx/h}{x/h}\dots\right]+\bar{x}/h\cdot\prod\left[\frac{a\bar{x}/h}{\bar{x}/h}\cdot\frac{b\bar{x}/h}{\bar{x}/h}\dots\right]\text{,}</mrow>
             </md>
             <md>
-                <mrow>\therefore \frac{abc\dots/h}{\prod[a/h\cdot b/h\dots]}\geq x/h\cdot\prod\left[\frac{x/ah}{x/h}\cdot\frac{x/bx}{x/h}\dots\right]+\bar{x}/h\cdot</mrow>
+                <mrow>\therefore \frac{abc\dots/h}{\prod[a/h\cdot b/h\dots]}\geq x/h\cdot\prod\left[\frac{x/ah}{x/h}\cdot\frac{x/bh}{x/h}\dots\right]+\bar{x}/h\cdot</mrow>
                 <mrow>\prod\left[\frac{\bar{x}/ah}{\bar{x}/h}\cdot\frac{\bar{x}/bh}{\bar{x}/h}\dots\right]\text{.}</mrow>
             </md>
-            <!-- As printed: "x/bx" in the second fraction of the last display (seen
-                 plainly); "x/bh" would be expected, as in the parallel x̄/bh. -->
         </p>
         <p>
             We can show that each additional piece of evidence <m>a</m>, <m>b</m>, <m>c</m>
@@ -1393,12 +1385,13 @@
                 <mrow>\text{For} \amp \{a^hb^hc\dots\}</mrow>
                 <mrow>\amp =x/h\cdot\{a^{xh}b^{xh}c\dots\}\{a^hx\}\{b^hx\}\{c^hx\}\dots</mrow>
                 <mrow>\amp +x'/h\cdot\{a^{x'h}b^{x'h}c\dots\}\{a^hx'\}\{b^hx'\}\{c^hx'\}\dots</mrow>
-                <mrow>\amp +x''/h\cdot\{a^{x''h}b^{x''h}c\dots\}\{a^hx''\}\{b^hx''\}\{c^hx''\}\dots+\dots\text{,}</mrow>
+                <mrow>\amp +x''/h\cdot\{a^{x''h}b^{x''h}c\dots\}\{a^hx''\}\{b^hx''\}\{c^hx''\}\dots+\dots\text{:}</mrow>
             </md>
             <!-- Very faint: the rows of braces, "x/h", "+ x'/h" and "+ ... + . . ." are seen;
                  the letters inside the braces are read with the library's OCR ("= ,-//,.
                  <„"'//'<,... \{a\r} (b^}{c\c}... + x'/h. X^'V... \ |,iV) {/'V !('V} ...") and
-                 the superscripts supplied after (46.2) and XV. -->
+                 the superscripts supplied after (46.2) and XV. The line ends in a raised dot
+                 over a baseline dot, read as a colon; a semicolon's tail may be worn away. -->
             from which it follows that, if <m>\{a^{xh}b^{xh}c\dots\}</m> etc.
             <m>\nless 1</m>, and if <m>\{a^hx-1\}</m>, <m>\{b^hx-1\}</m>,
             <m>\{c^hx-1\}</m>, etc., have the same sign, then <m>\{a^hb^hc\dots\}</m> is
@@ -1517,7 +1510,7 @@
             <m>E</m> by <m>W(E)</m>, and the probability of the event <m>E</m> given the
             occurrence of an event <m>F</m> by <m>W_F(E)</m>.
             He uses this symbol to give <m>W_F(E)=W_{\bar{F}}(E)</m> as the criterion of the
-            independence of the events <m>E</m> and <m>F</m> (<m>\bar{F}</m> denoting the
+            independence of the events <m>E</m> and <m>F</m> (<m>F</m><fn xml:id="ch14-reading-3">The original prints <q><m>F</m> denoting the non-occurrence of <m>F</m></q>, perhaps a misprint for <q><m>\bar{F}</m> denoting the non-occurrence of <m>F</m></q>. The parenthesis explains the symbol <m>\bar{F}</m> in <m>W_{\bar{F}}(E)</m> just before it. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/23" visual="the question on GitHub">See the question on GitHub</url></fn> denoting the
             non-occurrence of <m>F</m>); <m>W_F(E)=1</m>, as the expression of the fact that
             <m>E</m> is a necessary consequence of <m>F</m>; and one or two other similar
             results.
