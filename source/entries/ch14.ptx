@@ -40,9 +40,9 @@
         </theorem>
         <p>
             In <xref ref="ch12-def-IX" text="custom">IX.</xref> write <m>(a+b)</m> for
-            <m>a</m>, and <m>\bar{a}b</m> for <m>b</m>.<fn xml:id="ch14-reading-1">The original prints <m>(a+b)\bar{a}b/h+(a+b)\bar{a}b/h</m>, perhaps a misprint for <m>(a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h</m>. Writing <m>\bar{a}b</m> for <m>b</m> in IX. puts the contradictory of <m>\bar{a}b</m> in the second term, and the next line, <m>(a+b)(a+\bar{b})/h</m>, takes that term as <m>(a+b)\overline{\bar{a}b}/h</m>. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/23" visual="the question on GitHub">See the question on GitHub</url></fn>
+            <m>a</m>, and <m>\bar{a}b</m> for <m>b</m>.
             <md>
-                <mrow>\text{Then} \amp (a+b)\bar{a}b/h+(a+b)\bar{a}b/h=(a+b)/h\text{,}</mrow>
+                <mrow>\text{Then} \amp (a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h=(a+b)/h\text{,}</mrow>
                 <mrow>\text{whence} \amp \bar{a}b/h+(a+b)(a+\bar{b})/h=(a+b)/h \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{,}</mrow>
                 <mrow>\amp \bar{a}/bh\cdot b/h+a/h=(a+b)/h \amp\amp \text{by }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{ and }<xref ref="ch12-def-IX" text="custom">IX.</xref></mrow>
             </md>
@@ -1510,7 +1510,7 @@
             <m>E</m> by <m>W(E)</m>, and the probability of the event <m>E</m> given the
             occurrence of an event <m>F</m> by <m>W_F(E)</m>.
             He uses this symbol to give <m>W_F(E)=W_{\bar{F}}(E)</m> as the criterion of the
-            independence of the events <m>E</m> and <m>F</m> (<m>F</m><fn xml:id="ch14-reading-3">The original prints <q><m>F</m> denoting the non-occurrence of <m>F</m></q>, perhaps a misprint for <q><m>\bar{F}</m> denoting the non-occurrence of <m>F</m></q>. The parenthesis explains the symbol <m>\bar{F}</m> in <m>W_{\bar{F}}(E)</m> just before it. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/23" visual="the question on GitHub">See the question on GitHub</url></fn> denoting the
+            independence of the events <m>E</m> and <m>F</m> (<m>\bar{F}</m> denoting the
             non-occurrence of <m>F</m>); <m>W_F(E)=1</m>, as the expression of the fact that
             <m>E</m> is a necessary consequence of <m>F</m>; and one or two other similar
             results.

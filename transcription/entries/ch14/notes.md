@@ -67,9 +67,9 @@ better copy of the book:
 
 ## Looks wrong in the original (kept as printed, with `As printed` comments)
 
-1. **PDF 164, proof of (24), line 1.** The second term is printed "(a+b)āb/h", the same as
-   the first term. Writing āb for b in IX. requires the contradictory of āb there: a long
-   bar over āb. All the zoom shows is a speck over the b.
+1. **PDF 164, proof of (24), line 1.** The second term has a thin long bar over āb, as IX.
+   requires. First read without it; corrected 2026-12-30 from the full-size photograph. The
+   original is right.
 2. **PDF 166, (29.1).** The page plainly prints "As in (20)", but the step repeats the proof
    of (29). The xref follows the print (to ch13's (20)).
 3. **PDF 174, (49), last display.** It prints "x/bx" where "x/bh" is expected (the parallel

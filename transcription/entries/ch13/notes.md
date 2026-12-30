@@ -63,8 +63,8 @@ A reviewer with a better scan should check every line of PDF 161 and 163 in part
 1. PDF 160, (8): "by (5)". The step from a/bh . b/h = 0 is (6). The page shows (5) clearly.
 2. PDF 161, (15): "by II.", and PDF 163, (23): "by II. and (iv.)". Both are seen plainly as II.
    The step is Definition X.
-3. PDF 162, (16), third line: "∴ h̄₁h₂/h = 1" with a short bar over h₁ only (checked at 600
-   dpi). By (1.3) it should be the contradictory of h̄₁h₂ as a whole (a long bar).
+3. PDF 162, (16), third line: a thin long bar over the whole of h̄₁h₂, above the short bar on h₁. First read
+   without it; corrected 2026-12-30 from the full-size photograph. The original is right.
 4. PDF 162, after (16.2): "This is the converse of (14)." One would expect (16). The page shows (14).
 5. PDF 163, (20), first line: "(aā ≡ a + ā)/h = 1", printed plainly with no long bar. It
    follows axiom (iii.) as printed (with ā for b), and so carries the same question as the reader's
