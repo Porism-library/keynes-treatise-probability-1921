@@ -556,7 +556,7 @@
             probabilités de l'évènement prises de chacune de ces causes.</foreign></q>
         </p>
         <p>
-            He speaks as if he intended to prove this principle, but he only gives<fn xml:id="ch16-corrected-1">The original prints <q>give</q>, an apparent typo.</fn> explanations
+            He speaks as if he intended to prove this principle, but he only gives<fn xml:id="ch16-corrected-1">The original prints <q>give</q>, an apparent typo for <q>gives</q>.</fn> explanations
             and instances without proof.
             The principle is not strictly true in the form in which he enunciates it, as will be
             seen on reference to <xref ref="ch14-thm-38" text="custom">theorems (38)</xref> of
@@ -848,7 +848,7 @@
             asserted by the witnesses, should be irrelevant to one another and also each of them
             irrelevant to the fact of the assertion of the other by a witness.
             If a knowledge of <m>a</m> affects the probability either of <m>b</m> or of
-            <m>b_2</m><fn xml:id="ch16-corrected-2">The original prints <m>b_1</m>, an apparent misprint. The text defines no <m>b_1</m>. The witness who asserts <m>b</m> is <m>b_2</m>, and the sentence before requires <m>a</m> to be irrelevant to <q>the assertion of the other by a witness</q>, that is, to <m>b_2</m>.</fn>, it is evident that the formula breaks down.
+            <m>b_2</m><fn xml:id="ch16-corrected-2">The original prints <m>b_1</m>, an apparent misprint for <m>b_2</m>. The text defines no <m>b_1</m>. The witness who asserts <m>b</m> is <m>b_2</m>, and the sentence before requires <m>a</m> to be irrelevant to <q>the assertion of the other by a witness</q>, that is, to <m>b_2</m>.</fn>, it is evident that the formula breaks down.
             In the one extreme case, where the assertions of the two contradict one another,
             <m>ab/a_1b_2h=0</m>.
             In the other extreme, where the two agree in the same assertion, <em>i.e.</em> where
@@ -895,7 +895,7 @@
             <m>a</m> is, in fact, true or false, as the case may be.
         </p>
         <p>
-            The probability that, if the witnesses agree, their assertion is true is<fn xml:id="ch16-corrected-3">The original prints <m>a_2/a_1\bar{a}h \cdot (1-x_2)</m>, an apparent misprint. The term is <m>a_2\bar{a}/a_1h = a_2/a_1\bar{a}h \cdot \bar{a}/a_1h</m>, and <m>\bar{a}/a_1h = 1 - a/a_1h = 1 - x_1</m>. The condition that follows, <m>(a_2/a_1ah)/(a_2/a_1\bar{a}h) = x_2/(1-x_2)</m>, gives the conventional formula only with <m>1 - x_1</m> here.</fn>
+            The probability that, if the witnesses agree, their assertion is true is<fn xml:id="ch16-corrected-3">The original prints <m>a_2/a_1\bar{a}h \cdot (1-x_2)</m>, an apparent misprint for <m>a_2/a_1\bar{a}h\cdot(1-x_1)</m>. The term is <m>a_2\bar{a}/a_1h = a_2/a_1\bar{a}h \cdot \bar{a}/a_1h</m>, and <m>\bar{a}/a_1h = 1 - a/a_1h = 1 - x_1</m>. The condition that follows, <m>(a_2/a_1ah)/(a_2/a_1\bar{a}h) = x_2/(1-x_2)</m>, gives the conventional formula only with <m>1 - x_1</m> here.</fn>
             <md>
                 <mrow>a/a_1a_2h=m_1/a_1a_2h=\frac{m_1a_2/a_1h}{a_2/a_1h}</mrow>
                 <mrow>=\frac{a_2/a_1m_1h\cdot m_1/a_1h}{a_2a/a_1h+a_2\bar{a}/a_1h}=\frac{a_2/a_1ah\cdot x_1}{a_2/a_1ah\cdot x_1+a_2/a_1\bar{a}h\cdot(1-x_1)}\text{.}</mrow>
@@ -971,7 +971,7 @@
             Do we mean by the witness's credibility <m>x_1</m> or <m>x_2</m>?
         </p>
         <p>
-            We require <m>a/a_1h_1h_2</m><fn xml:id="ch16-corrected-4">The original prints <m>a/a_1h_2h_2</m>, an apparent misprint. The probability required is that of <m>a</m> on both bodies of evidence, <m>h_1</m> and <m>h_2</m>, which the display that follows computes as <m>a/a_1h_1h_2</m>.</fn>.
+            We require <m>a/a_1h_1h_2</m><fn xml:id="ch16-corrected-4">The original prints <m>a/a_1h_2h_2</m>, an apparent misprint for <m>a/a_1h_1h_2</m>. The probability required is that of <m>a</m> on both bodies of evidence, <m>h_1</m> and <m>h_2</m>, which the display that follows computes as <m>a/a_1h_1h_2</m>.</fn>.
         </p>
         <p>
             Let <m>a_1/\bar{a}h_1=r</m>, <em>i.e.</em> the probability, apart from our special

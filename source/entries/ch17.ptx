@@ -1550,7 +1550,7 @@
             assume, as it always is assumed in these proofs, that <m>\phi(z)</m> can be expanded
             by Maclaurin's Theorem.
             Then
-            <m>\phi(z)=\phi(0)+z\phi'(0)+\dfrac{z^2}{2!}\phi''(0)+\dfrac{z^3}{3!}\phi'''(0)+\dots</m><fn xml:id="ch17-corrected-1">The original prints <m>\phi(x)</m>, an apparent misprint. The law of error was just introduced as <m>\phi(z)</m>, and the expansion on the right is in powers of <m>z</m>.</fn>
+            <m>\phi(z)=\phi(0)+z\phi'(0)+\dfrac{z^2}{2!}\phi''(0)+\dfrac{z^3}{3!}\phi'''(0)+\dots</m><fn xml:id="ch17-corrected-1">The original prints <m>\phi(x)</m>, an apparent misprint for <m>\phi(z)</m>. The law of error was just introduced as <m>\phi(z)</m>, and the expansion on the right is in powers of <m>z</m>.</fn>
             <!-- The plus signs and the equals sign are faint. -->
             It is also supposed that positive and negative errors are equally probable,
             <em>i.e.</em> <m>\phi(z)=\phi(-z)</m>, so that <m>\phi'(0)</m> and

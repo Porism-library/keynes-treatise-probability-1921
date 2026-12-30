@@ -752,7 +752,7 @@
         </p>
         <p>
             The Multiplication Theorems given above deal with the combination of
-            <em>conclusions</em>: given <m>a_1/h</m> and <m>a_2/h</m><fn xml:id="ch14-corrected-1">The original prints <m>a/h_1</m> and <m>a/h_2</m>, an apparent misprint. The Multiplication Theorems combine conclusions <m>a_1/h</m> and <m>a_2/h</m> into <m>a_1a_2/h</m>; <m>a/h_1</m> and <m>a/h_2</m> are the premisses that the next sentence contrasts with them.</fn> we considered the
+            <em>conclusions</em>: given <m>a_1/h</m> and <m>a_2/h</m><fn xml:id="ch14-corrected-1">The original prints <m>a/h_1</m> and <m>a/h_2</m>, an apparent misprint for <m>a_1/h</m> and <m>a_2/h</m>. The Multiplication Theorems combine conclusions <m>a_1/h</m> and <m>a_2/h</m> into <m>a_1a_2/h</m>; <m>a/h_1</m> and <m>a/h_2</m> are the premisses that the next sentence contrasts with them.</fn> we considered the
             relation of <m>a_1a_2/h</m> to these probabilities.
             In this paragraph the corresponding problem of the combination of
             <em>premisses</em> will be
@@ -1339,7 +1339,7 @@
                 <mrow>\amp \geq x/h\cdot\prod a/xh\cdot b/xh\dots+\bar{x}/h\prod a/\bar{x}h\cdot b/\bar{x}h\dots</mrow>
             </md>
             (since <m>\{a^{xh}b^{xh}c\dots\}</m> and <m>\{a^{\bar{x}h}b^{\bar{x}h}c\dots\}</m>
-            are not less than unity),<fn xml:id="ch14-corrected-2">The original prints <m>x/bx</m>, an apparent misprint. The factor comes from <m>\frac{bx/h}{x/h}=b/h\cdot\frac{x/bh}{x/h}</m> in the line before, as the first factor comes from <m>\frac{ax/h}{x/h}</m>, and the matching factor of the second product is <m>\bar{x}/bh</m>.</fn>
+            are not less than unity),<fn xml:id="ch14-corrected-2">The original prints <m>x/bx</m>, an apparent misprint for <m>x/bh</m>. The factor comes from <m>\frac{bx/h}{x/h}=b/h\cdot\frac{x/bh}{x/h}</m> in the line before, as the first factor comes from <m>\frac{ax/h}{x/h}</m>, and the matching factor of the second product is <m>\bar{x}/bh</m>.</fn>
             <md>
                 <mrow>\geq x/h\cdot\prod\left[\frac{ax/h}{x/h}\cdot\frac{bx/h}{x/h}\dots\right]+\bar{x}/h\cdot\prod\left[\frac{a\bar{x}/h}{\bar{x}/h}\cdot\frac{b\bar{x}/h}{\bar{x}/h}\dots\right]\text{,}</mrow>
             </md>
