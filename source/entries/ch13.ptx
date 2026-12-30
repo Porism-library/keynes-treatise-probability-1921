@@ -221,7 +221,7 @@
             <statement>
                 <p>
                     If <m>a/h=0</m>, <m>ab/h=0</m> and <m>a/bh=0</m> if <m>bh</m> is not
-                    inconsistent.<fn xml:id="ch13-corrected-1">The original prints <q>by (5)</q>, in the last line of the proof, an apparent misprint. The step goes from <m>a/bh\cdot b/h=0</m> to <m>a/bh=0</m> unless <m>b/h=0</m>, which is theorem <xref ref="ch13-thm-6" text="custom">(6)</xref>. Theorem <xref ref="ch13-thm-5" text="custom">(5)</xref> is about the sum <m>P+Q</m>.</fn>
+                    inconsistent.<fn xml:id="ch13-corrected-1">The original prints <q>by (5)</q>, in the last line of the proof, an apparent misprint for <q>by (6)</q>. The step goes from <m>a/bh\cdot b/h=0</m> to <m>a/bh=0</m> unless <m>b/h=0</m>, which is theorem <xref ref="ch13-thm-6" text="custom">(6)</xref>. Theorem <xref ref="ch13-thm-5" text="custom">(5)</xref> is about the sum <m>P+Q</m>.</fn>
                 </p>
             </statement>
         </theorem>
@@ -552,7 +552,7 @@
             <md>
                 <mrow>\amp \therefore h_1/h_2h=1 \amp\amp \text{by }<xref ref="ch13-thm-1-4" text="custom">(1.4)</xref>\text{.}</mrow>
             </md>
-            This is the converse of <xref ref="ch13-thm-16" text="custom">(16)</xref>.<fn xml:id="ch13-corrected-2">The original prints <q>the converse of (14)</q>, an apparent misprint. Theorem <xref ref="ch13-thm-16-2" text="custom">(16.2)</xref> takes the conclusion of <xref ref="ch13-thm-16" text="custom">(16)</xref> as its hypothesis and draws the hypothesis of (16). Theorem <xref ref="ch13-thm-14" text="custom">(14)</xref> is about something else.</fn>
+            This is the converse of <xref ref="ch13-thm-16" text="custom">(16)</xref>.<fn xml:id="ch13-corrected-2">The original prints <q>the converse of (14)</q>, an apparent misprint for <q>the converse of (16)</q>. Theorem <xref ref="ch13-thm-16-2" text="custom">(16.2)</xref> takes the conclusion of <xref ref="ch13-thm-16" text="custom">(16)</xref> as its hypothesis and draws the hypothesis of (16). Theorem <xref ref="ch13-thm-14" text="custom">(14)</xref> is about something else.</fn>
         </p>
 
         <!-- Original: (16.3) -->
