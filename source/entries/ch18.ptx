@@ -2,7 +2,264 @@
 <!-- Original: XVIII. Introduction -->
 <chapter xml:id="ch18" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Introduction</title>
-    <p>
-        Not yet transcribed (printed pages 217-221).
-    </p>
+
+    <!-- page 217 (PDF 237) -->
+    <!-- Epigraph in small type under the chapter title; the attribution, "—Hume.", is in small capitals at the end of the quotation's last line, with the footnote mark on it. -->
+    <introduction>
+        <blockquote>
+            <p>
+                <q>Nothing so like as eggs; yet no one, on account of this apparent similarity,
+                expects the same taste and relish in all of them.
+                'Tis only after a long course of uniform experiments in any kind, that we attain
+                a firm reliance and security with regard to a particular event.
+                Now where is that process of reasoning, which from one instance draws a
+                conclusion, so different from that which it infers from a hundred instances,
+                that are no way different from that single instance?
+                This question I propose as much for the sake of information, as with any
+                intention of raising difficulties.
+                I cannot find, I cannot imagine any such reasoning.
+                But I keep my mind still open to instruction, if any one will vouchsafe to
+                bestow it on me.</q><!-- Original: footnote 1, page 217. The page puts the mark on "Hume." in the attribution; PreTeXt allows no pubtitle in a footnote inside attribution, so the note hangs on the end of the quotation. --><fn xml:id="ch18-fn-217-1"><pubtitle>Philosophical Essays concerning Human Understanding</pubtitle>.</fn>
+            </p>
+            <attribution>Hume</attribution>
+        </blockquote>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="ch18-art-1">
+        <title/>
+        <p>
+            I have described Probability as comprising that part of logic which deals with
+            arguments which are rational but not conclusive.
+            By far the most important types of such arguments are those which are based on the
+            methods of Induction and Analogy.
+            Almost all empirical science rests on these.
+            And the decisions dictated by experience in the ordinary conduct of life generally
+            depend on them.
+            To the analysis and logical justification of these methods the following chapters
+            are directed.
+        </p>
+        <p>
+            Inductive processes have formed, of course, at all times a vital, habitual part of
+            the mind's machinery.
+            Whenever we learn by experience, we are using them.
+            But in the logic of the schools they have taken their proper place slowly.
+            No clear or satisfactory account of them is to be found anywhere.
+            Within and yet beyond the scope of formal logic, on the line, apparently, between
+            mental and natural philosophy, Induction has been admitted into the organon of
+            scientific proof, without much help from the logicians, no one quite knows when.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch18-art-2">
+        <title/>
+        <p>
+            What are its distinguishing characteristics?
+            What are the qualities which in ordinary discourse seem to afford strength to an
+            inductive argument?
+        </p>
+        <!-- page 218 (PDF 238) -->
+        <p>
+            I shall try to answer these questions before I proceed to the more fundamental
+            problem<mdash/>What ground have we for regarding such arguments as rational?
+        </p>
+        <p>
+            Let the reader remember, therefore, that in the first of the succeeding chapters my
+            main purpose is no more than to state in precise language what elements are commonly
+            regarded as adding weight to an empirical or inductive argument.
+            This requires some patience and a good deal of definition and special terminology.
+            But I do not think that the work is controversial.
+            At any rate, I am satisfied myself that the analysis of
+            <xref ref="ch19" text="custom">Chapter XIX.</xref> is fairly adequate.
+        </p>
+        <p>
+            In the next section, Chapters <xref ref="ch20" text="custom">XX.</xref> and
+            <xref ref="ch21" text="custom">XXI.</xref>, I continue in part the same task, but
+            also try to elucidate what sort of assumptions, <em>if</em> we could adopt them, lie
+            behind and are required by the methods just analysed.
+            In <xref ref="ch22" text="custom">Chapter XXII.</xref> the nature of these
+            assumptions is discussed further, and their possible justification is debated.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch18-art-3">
+        <title/>
+        <p>
+            The passage quoted from Hume at the head of this chapter is a good introduction to
+            our subject.
+            Nothing so <em>like</em> as eggs, and after a <em>long</em> course of uniform
+            experiments we can expect with a firm reliance and security the same taste and relish
+            in all of them.
+            The eggs must be like eggs, and we must have tasted many of them.
+            This argument is based partly upon <em>Analogy</em> and partly upon what may be
+            termed <term>Pure Induction</term>.
+            We argue from Analogy in so far as we depend upon the <em>likeness</em> of the eggs,
+            and from Pure Induction when we trust the <em>number</em> of the experiments.
+        </p>
+        <p>
+            It will be useful to call arguments <term>inductive</term> which depend in any way on
+            the methods of Analogy and Pure Induction.
+            But I do not mean to suggest by the use of the term <em>inductive</em> that these
+            methods are necessarily confined to the objects of phenomenal experience and to what
+            are sometimes called empirical questions; or to preclude from the outset the
+            possibility of their use in abstract and metaphysical inquiries.
+            While the term <em>inductive</em> will be employed in this general sense, the
+            expression <em>Pure Induction</em> must be kept for that part of the argument which
+            arises out of the repetition of instances.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch18-art-4">
+        <title/>
+        <p>
+            Hume's account, however, is incomplete.
+            His argument could have been improved.
+            His experiments should not have been too uniform, and ought to have differed from one
+            another
+            <!-- page 219 (PDF 239) -->
+            as much as possible in all respects save that of the likeness of the eggs.
+            He should have tried eggs in the town and in the country,<!-- The mark after "country" looks like a full stop on the page (its tail worn?); read as a comma, since the next line goes on "in January" in lower case. -->
+            in January and in June.
+            He might then have discovered that eggs could be good or bad, however like they
+            looked.
+        </p>
+        <p>
+            This principle of varying those of the characteristics of the instances, which we
+            regard in the conditions of our generalisation as non-essential, may be termed
+            <term>Negative Analogy</term>.
+        </p>
+        <p>
+            It will be argued later on that an increase in the <em>number</em> of experiments is
+            <em>only</em> valuable in so far as, by increasing, or possibly increasing, the
+            variety found amongst the non-essential characteristics of the instances, it
+            strengthens the Negative Analogy.
+            If Hume's experiments had been <em>absolutely</em> uniform, he would have been right
+            to raise doubts about the conclusion.
+            There is no process of reasoning, which from one instance draws a conclusion
+            different from that which it infers from a hundred instances, if the latter are known
+            to be in <em>no</em> way different from the former.
+            Hume has unconsciously misrepresented the typical inductive argument.
+        </p>
+        <p>
+            When our control of the experiments is fairly complete, and the conditions in which
+            they take place are well known, there is not much room for assistance from Pure
+            Induction.
+            If the Negative Analogies are known, there is no need to count the instances.
+            But where our control is incomplete, and we do not know accurately in what ways the
+            instances differ from one another, then an increase in the mere number of the
+            instances helps the argument.
+            For unless we know for certain that the instances are perfectly uniform, each new
+            instance <em>may</em> possibly add to the Negative Analogy.
+        </p>
+        <p>
+            Hume might also have weakened his argument.
+            He expects no more than the same taste and relish from his eggs.
+            He attempts no conclusion as to whether his stomach will always draw from them the
+            same nourishment.
+            He has conserved the force of his generalisation by keeping it narrow.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch18-art-5">
+        <title/>
+        <!-- The letters A, B, C naming groups of characteristics are printed as upright roman capitals, and are kept as plain text. -->
+        <p>
+            In an inductive argument, therefore, we start with a number of instances similar in
+            some respects AB, dissimilar in others C.
+            We pick out one or more respects A in which the instances are similar, and argue that
+            some of the other respects B in which they are also similar are likely to be
+            associated with the characteristics A in other unexamined cases.
+            The more comprehensive the essential characteristics A, the greater the
+            <!-- page 220 (PDF 240) -->
+            variety amongst the non-essential characteristics C, and the less comprehensive the
+            characteristics B which we seek to associate with A, the stronger is the likelihood
+            or probability of the generalisation we seek to establish.
+        </p>
+        <p>
+            These are the three ultimate logical elements on which the probability of an
+            empirical argument depends,<mdash/>the Positive and the Negative Analogies and the
+            scope of the generalisation.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch18-art-6">
+        <title/>
+        <p>
+            Amongst the generalisations arising out of empirical argument we can distinguish two
+            separate types.
+            The first of these may be termed <term>universal induction</term>.
+            Although such inductions are themselves susceptible of any degree of probability,
+            they affirm <em>invariable</em> relations.
+            The generalisations which they assert, that is to say, claim universality, and are
+            upset if a single exception to them can be discovered.
+            Only in the more exact sciences, however, do we aim at establishing universal
+            inductions.<!-- The full stop after "inductions" is smudged on the page. -->
+            In the majority of cases we are content with that other kind of induction which leads
+            up to laws upon which we can generally depend, but which does not claim, however
+            adequately established, to assert a law of more than probable
+            connection.<!-- Original: footnote 1, page 220 --><fn xml:id="ch18-fn-220-1">What Mill calls <sq>approximate generalisations.</sq></fn>
+            This second type may be termed <term>Inductive Correlation</term>.
+            If, for instance, we base upon the data, that this and that and those swans are
+            white, the conclusion that <em>all</em> swans are white, we are endeavouring to
+            establish a universal induction.
+            But if we base upon the data that this and those swans are white and that swan is
+            black, the conclusion that <em>most</em> swans are white, or that the probability of
+            a swan's being white is such and such, then we are establishing an inductive
+            correlation.
+        </p>
+        <p>
+            Of these two types, the former<mdash/>universal induction<mdash/>presents both the
+            simpler and the more fundamental problem.
+            In this part of my treatise I shall confine myself to it almost entirely.
+            In <xref ref="part5" text="custom">Part V.</xref>, on the Foundations of Statistical
+            Inference, I shall discuss, so far as I can, the logical basis of inductive
+            correlation.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch18-art-7">
+        <title/>
+        <p>
+            The fundamental connection between Inductive Method and Probability deserves all the
+            emphasis I can give it.
+            Many writers, it is true, have recognised that the conclusions which we reach by
+            inductive argument are probable and inconclusive.
+            Jevons, for instance, endeavoured to justify inductive processes by means of the
+            principles of inverse probability.
+            And it is true also that much of the work of Laplace and his followers was
+            <!-- page 221 (PDF 241) -->
+            directed to the solution of essentially inductive problems.
+            But it has been seldom apprehended clearly, either by these writers or by others,
+            that the validity of every induction, strictly interpreted, depends, not on a matter
+            of fact, but on the existence of a relation of probability.
+            An inductive argument affirms, not that a certain matter of fact <em>is</em> so, but
+            that <em>relative to certain evidence</em> there is a probability in its favour.
+            The validity of the induction, relative to the original evidence, is not upset,
+            therefore, if, as a fact, the truth turns out to be otherwise.
+        </p>
+        <p>
+            The clear apprehension of this truth profoundly modifies our attitude towards the
+            solution of the inductive problem.
+            The validity of the inductive method does <em>not</em> depend on the success of its
+            predictions.
+            Its repeated failure in the past may, of course, supply us with new evidence, the
+            inclusion of which will modify the force of subsequent inductions.
+            But the force of the old induction <em>relative to the old evidence</em> is
+            untouched.
+            The evidence with which our experience has supplied us in the past may have proved
+            misleading, but this is entirely irrelevant to the question of what conclusion we
+            ought reasonably to have drawn from the evidence then before us.
+            The validity and reasonable nature of inductive generalisation is, therefore, a
+            question of logic and not of experience, of formal and not of material laws.
+            The actual constitution of the phenomenal universe determines the character of our
+            evidence; but it cannot determine what conclusions <em>given</em> evidence
+            <em>rationally</em> supports.
+        </p>
+    </section>
 </chapter>

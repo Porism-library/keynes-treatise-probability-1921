@@ -1,0 +1,11 @@
+entry: ch18
+decisions:
+  - pdf_page: 238
+    pdf_pages: [238, 240]
+    where: "art. 3, first paragraph, 'based partly upon Analogy'; art. 5 (PDF 240), 'the Positive and the Negative Analogies'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page sets 'Analogy' in italics, and the file keeps it italic with em. Only 'Pure Induction' is introduced with 'what may be termed'. Analogy was already named as a method in art. 1, so em is a faithful reading and the rendered output is the same. 'Positive' in art. 5 is in roman type on PDF 240, with no italic or naming formula, so no markup is called for."
+summary: "The single low-confidence finding (term or em for 'Analogy', and term for 'Positive Analogy') is rejected: the italics are already rendered as printed, and 'Positive Analogy' is in roman type. The transcription is unchanged."
