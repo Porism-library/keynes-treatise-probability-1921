@@ -4,7 +4,9 @@ decisions:
     where: "§ 7, second paragraph on the page: \"I will do more than refer\""
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Left as printed, with the reader's note: the sense suggests a missing \"no\", but the sentence can stand."
     note: "The full-size photograph (zoom p190-domore-zoom) shows \"I will do more than refer\" clearly, with even word spacing and no trace of a dropped or damaged word, so what the page prints is settled. What it cannot settle is whether the author meant \"no more than\": that rests on the sense alone (\"therefore\", the subject being left to Chapter XXIX), not on anything printed, and the article then gives a detailed proof, so \"little more than\" is also possible. A word left out that could be repaired in more than one way is not a certain slip. The text keeps what the page prints; a person must decide whether to correct it to \"no more than\" or keep it with the note."
     reading: 1
     reader_note: 'The original prints "I will do more than refer". The word "therefore" suggests that "I will do no more than refer" was meant, since the subject is left to Chapter XXIX.'

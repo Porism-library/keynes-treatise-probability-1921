@@ -18,7 +18,8 @@ decisions:
     where: "Borel, E., \"La Valeur practique du calcul des probabilités\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'La Valeur practique'
     corrected: 'La Valeur pratique'
@@ -29,7 +30,8 @@ decisions:
     where: "Czuber, E., Ditto entry, \"Vol. i. Warscheinlichkeitstheorie\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Warscheinlichkeitstheorie'
     corrected: 'Wahrscheinlichkeitstheorie'
@@ -40,7 +42,8 @@ decisions:
     where: "Edgeworth, F. Y., \"Chance and Law.\" Hermathene (Dublin), 1884"
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Hermathene'
     corrected: 'Hermathena'
@@ -51,7 +54,8 @@ decisions:
     where: "Galileo, G., \"Considerazioni sopra il giuoci dei dadi\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'il giuoci'
     corrected: 'il giuoco'
@@ -62,7 +66,8 @@ decisions:
     where: "entry heading \"Grellings, K.\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Grellings, K.'
     corrected: 'Grelling, K.'
@@ -73,7 +78,8 @@ decisions:
     where: "entry heading \"Hansdorff, F.\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Hansdorff, F.'
     corrected: 'Hausdorff, F.'
@@ -84,7 +90,8 @@ decisions:
     where: "Hartmann, E. von, \"Die Grundlage der Wahrscheinlichkeitsurteils\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'der Wahrscheinlichkeitsurteils'
     corrected: 'des Wahrscheinlichkeitsurteils'
@@ -95,7 +102,8 @@ decisions:
     where: "entry heading \"Mansions, P.\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Mansions, P.'
     corrected: 'Mansion, P.'
@@ -106,7 +114,8 @@ decisions:
     where: "Pearson, K., \"On further Methods of determining Correlation\" (Reviewed by G. U. Yale ...)"
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'G. U. Yale'
     corrected: 'G. U. Yule'
@@ -117,7 +126,8 @@ decisions:
     where: "entry heading \"Pièron, H.\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'Pièron, H.'
     corrected: 'Piéron, H.'
@@ -128,7 +138,8 @@ decisions:
     where: "Plaats, J. D. van der, \"... op medische statistick\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'medische statistick'
     corrected: 'medische statistiek'
@@ -139,7 +150,8 @@ decisions:
     where: "Quetelet, A., \"... des crimes qui se committent\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'se committent'
     corrected: 'se commettent'
