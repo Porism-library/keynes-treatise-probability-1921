@@ -436,10 +436,10 @@
         </p>
         <!-- page 230 (PDF 250) -->
         <p>
-            The formula, therefore, is now as follows:
+            The formula, therefore, is now as follows:<fn xml:id="ch19-corrected-1">The original prints <m>{}_a\phi^1</m>, an apparent misprint. The negative analogy is written <m>\phi'</m> throughout the chapter, and the corresponding term in the display of § 9 is <m>{}_b\phi'</m>.</fn>
             <md>
-                <mrow>g(\phi, f) \Big/ \prod_{a, b \ldots}\Big\{\underset{a_1\ldots a_n}{\mathrm{A}}\,({}_a\phi\,{}_a\phi_1\,{}_af)\;\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,({}_a\phi^1)\Big\}\prod\Big\{\underset{a_r b_s\ldots}{\mathrm{A}}\,(\psi_k)\Big\}.</mrow>
-            </md><!-- As printed: "aφ¹" with a superscript 1, where the negative analogy is φ' everywhere else; probably a misprint for aφ'. -->
+                <mrow>g(\phi, f) \Big/ \prod_{a, b \ldots}\Big\{\underset{a_1\ldots a_n}{\mathrm{A}}\,({}_a\phi\,{}_a\phi_1\,{}_af)\;\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,({}_a\phi')\Big\}\prod\Big\{\underset{a_r b_s\ldots}{\mathrm{A}}\,(\psi_k)\Big\}.</mrow>
+            </md>
         </p>
         <p>
             In this expression <m>{}_a\phi</m>, <m>{}_af</m> are the whole <em>or</em> part of
@@ -483,7 +483,7 @@
             which concludes <xref ref="ch19-art-9" text="custom">§ 9</xref>, not only for sets of
             instances which show analogies <m>{}_a\phi\,{}_af</m>, where <m>{}_a\phi</m> and
             <m>{}_af</m> are parts of <m>\phi</m> and <m>f</m>, but also for sets which show
-            analogies <m>{}_a\phi\,{}_af</m>,<!-- As printed: this second "aφ af" is printed exactly like the first, with no bar over either letter (checked at 1200 dpi); a bar seems to be missing (probably aφ a-f-bar, as in the display above). -->
+            analogies <m>{}_a\bar{\phi}\,{}_af</m>,
             <!-- page 231 (PDF 251) -->
             or analogies <m>{}_a\bar{\phi}\,{}_a\bar{f}</m>,<!-- The bar over φ is visible; the bar over f is not (UNREADABLE: PDF page 251, faint), and is supplied because the text calls these the contradictories of φ and f. --> where <m>{}_a\phi</m> and <m>{}_af</m> are the whole or part of
             <m>\phi</m> and <m>f</m>, and <m>\bar{\phi}\,\bar{f}</m><!-- UNREADABLE: PDF page 251, the bars over φ and f here are worn away; supplied, as the text calls them the contradictories. --> are the contradictories of

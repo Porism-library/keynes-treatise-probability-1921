@@ -1,0 +1,39 @@
+entry: ch19
+decisions:
+  - pdf_page: 250
+    where: "§ 10, after the display A(a'φ a'f̄): \"a'f, part of f, is false of all the set\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Zoomed at 300 dpi, the mark after f is a small point with at most a trace of a tail, on a worn leaf. It reads as a comma whose tail has worn away. A full stop in mid-sentence makes no sense, and either reading leaves the sense unchanged. Under the faint-mark rule the transcription keeps the comma, and its comment already says what the page shows. Nothing to change."
+  - pdf_page: 250
+    where: "§ 9, closing display: the negative-analogy term in the first product"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,({}_a\phi^1)'
+    corrected: "\\underset{a_1\\ldots a_n}{\\bar{\\mathrm{A}}}\\,({}_a\\phi')"
+    prints: '${}_a\phi^1$'
+    means: "${}_a\\phi'$"
+    reason: "The negative analogy is written $\\phi'$ throughout the chapter, and the corresponding term in the display of § 9 is ${}_b\\phi'$."
+    note: "The zoom clearly shows a superscript 1. It is the negative-analogy slot, which is φ′ everywhere else, including the b-set display just before it. The notation φ¹ is used nowhere else, and nothing later relies on it. The old 'As printed' comment is removed, and <!-- CORRECTED 1 --> stands after the words before the display."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 250
+    where: "§ 10, last paragraph, foot of the page: \"but also for sets which show analogies aφ af,\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["{}_a\\phi\\,{}_af", "{}_a\\bar{\\phi}\\,{}_af"]
+    note: "Settled on the full-size photograph (zoom q1-foot-aphi-af-4). It shows a clear short bar centred over the φ of the second pair, and none over the f: the page prints aφ̄ af. This bar has the same shape and height as the bar over f in the display A(a'φ a'f̄) (zoom q1-display-fbar-3). The first pair, aφ af, has clean paper above it (zoom q1-first-pair-2), so the bar is not a speck repeated along the line. The transcription had dropped the bar, and now reads {}_a\\bar{\\phi}\\,{}_af. The decision rests on the photograph alone. The printed reading also makes sense: the sentence lists aφ̄ af beside aφ̄ af̄, after aφ af̄ in the display, so all three negative cases are covered. The later list of these cases on PDF 251 was itself supplied from the sense, and is not used as evidence here. The earlier guess (a bar over f) was wrong. READING 1, its reader_note and the entry's comment are removed."
+  - pdf_page: 252
+    where: "§ 12, second paragraph: \"superficially differing from another\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'differing from another', and the transcription matches it. The phrase reads as English (each mode differing from another), so no word has to be supplied, and it is no errata-worthy slip. Kept as printed, with no note."
+summary: "One misprint goes to correction: the printed aφ¹ in the § 9 formula should be aφ′. The full-size photograph of PDF 250 settles the former question at the foot of the page: the page prints aφ̄ af, with the bar over φ, and the entry is corrected. The full stop after 'part of f' and 'differing from another' were rejected: the first is a worn comma kept at its sensible reading, and the second is the page's own wording."
