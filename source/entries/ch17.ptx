@@ -81,7 +81,7 @@
         </problem>
         <p>
             This problem is of great historical interest and has been called
-            <sq>Boole's <term>Challenge Problem</term>.</sq>
+            Boole's <sq><term>Challenge Problem</term>.</sq>
             Boole originally proposed it for solution to mathematicians in 1851 in the
             <pubtitle>Cambridge and Dublin Mathematical Journal</pubtitle>.
             A result was given by
@@ -89,7 +89,7 @@
             in the <pubtitle>Philosophical Magazine</pubtitle>, which Boole declared to be
             erroneous.<!-- Original: footnote 2, page 187 --><fn xml:id="ch17-fn-187-2">Cayley's solution was defended against Boole by Dedekind (<pubtitle>Crelle's Journal</pubtitle>, vol. l. p. 268). The difference arises out of the extreme ambiguity as to the meaning of the terms as employed by Cayley.</fn>
             He then entered the field with his own
-            solution.<!-- Original: footnote 3, page 187 --><fn xml:id="ch17-fn-187-3"><q>Solution of a Question in the Theory of Probabilities,</q> <pubtitle>Phil. Mag.</pubtitle> 4th series, vol. vii., 1854. This solution is the same as that printed by Boole shortly afterwards in the <pubtitle>Laws of Thought</pubtitle>, pp. 321-326. In the <pubtitle>Phil. Mag.</pubtitle> Wilbraham gave as the solution <m>u=c_1p_1+c_2p_2-z</m>, where <m>z</m> is necessarily less than either <m>c_1p_1</m> or <m>c_2p_2</m>. This solution is correct so far as it goes, but is not complete. The problem is also discussed by Macfarlane, <pubtitle>Algebra of Logic</pubtitle>, p. 154.<!-- The footnote is faint; the equals and minus signs of Wilbraham's solution are barely visible and are read from the sense (z is "necessarily less than either c_1p_1 or c_2p_2"). --></fn>
+            solution.<!-- Original: footnote 3, page 187 --><fn xml:id="ch17-fn-187-3"><q>Solution of a Question in the Theory of Probabilities,</q> <pubtitle>Phil. Mag.</pubtitle> 4th series, vol. vii., 1854. This solution is the same as that printed by Boole shortly afterwards in the <pubtitle>Laws of Thought</pubtitle>, pp. 321<ndash/>326. In the <pubtitle>Phil. Mag.</pubtitle> Wilbraham gave as the solution <m>u=c_1p_1+c_2p_2-z</m>, where <m>z</m> is necessarily less than either <m>c_1p_1</m> or <m>c_2p_2</m>. This solution is correct so far as it goes, but is not complete. The problem is also discussed by Macfarlane, <pubtitle>Algebra of Logic</pubtitle>, p. 154.<!-- The footnote is faint; the equals and minus signs of Wilbraham's solution are barely visible and are read from the sense (z is "necessarily less than either c_1p_1 or c_2p_2"). --></fn>
             <q>Several attempts at its solution,</q> he says, <q>have been forwarded to me, all
             of them by mathematicians of great eminence, all of them admitting of particular
             verification, yet differing from each other and from the
@@ -308,6 +308,14 @@
                  subscripts show; the equals and plus signs are supplied. In the first line
                  the factor after e/a_1h shows only as a letter with subscript 1, read c_1.
                  The final stop of the second line may be a comma. -->
+            <md>
+                <mrow>e\bar{a}_1/a_2h=e/a_2h-ea_1/a_2h=p_2-\frac{1}{c_2}\cdot ea_1a_2/h.</mrow>
+            </md>
+            <!-- This third line stands apart below the other two and is fainter still (zoomed
+                 at 300 dpi): only e ā_1, a_2, a_2h, a_1 a_2h, p_2, a 1 over a subscript 2, and
+                 a_1 a_2 h. show. The signs, the c of 1/c_2 and the dot are supplied from the
+                 working: e/a_2h = p_2 and ea_1/a_2h = ea_1a_2/h / c_2, which gives the
+                 c_2 . eā_1/a_2h = c_2p_2 - ea_1a_2/h used in the next line. -->
             <!-- page 190 (PDF 210) -->
             <md>
                 <mrow>\therefore e/h=e\bar{a}_1\bar{a}_2/h+c_1p_1+c_2p_2-ea_1a_2/h,</mrow>
@@ -351,7 +359,7 @@
                 <mrow>e\bar{a}_1\dots\bar{a}_n/h=0.</mrow>
             </md>
             <md>
-                <mrow xml:id="ch17-eq-ii">\therefore e/h=\sum_1^n c_rp_r-\sum_2^n e\overline{\bar{a}_1\dots\bar{a}_{r-1}}a_r/h \tag{ii.}</mrow>
+                <mrow xml:id="ch17-eq-ii">\therefore e/h=\sum_1^n c_rp_r-\sum_2^n e\overline{\bar{a}_1\dots\bar{a}_{r-1}}a_r/h. \tag{ii.}</mrow>
             </md>
             Let
             <md>
@@ -359,7 +367,7 @@
             </md>
             then
             <md>
-                <mrow xml:id="ch17-eq-iii">e/h=\sum_1^n c_rp_r-\sum_2^n n_r \tag{iii.}</mrow>
+                <mrow xml:id="ch17-eq-iii">e/h=\sum_1^n c_rp_r-\sum_2^n n_r. \tag{iii.}</mrow>
             </md>
             <!-- In these two displays the long bar is faint and stands over the dots and
                  ā_{r-1} (zoomed at 975-1147 dpi). -->
@@ -1542,10 +1550,8 @@
             assume, as it always is assumed in these proofs, that <m>\phi(z)</m> can be expanded
             by Maclaurin's Theorem.
             Then
-            <m>\phi(x)=\phi(0)+z\phi'(0)+\dfrac{z^2}{2!}\phi''(0)+\dfrac{z^3}{3!}\phi'''(0)+\dots</m>
-            <!-- As printed: the argument of the first phi is an italic x (zoomed at 1500 dpi,
-                 the same shape as the x of x_1 x_2 on PDF 228), where z is meant. The plus
-                 signs and the equals sign are faint. -->
+            <m>\phi(z)=\phi(0)+z\phi'(0)+\dfrac{z^2}{2!}\phi''(0)+\dfrac{z^3}{3!}\phi'''(0)+\dots</m><fn xml:id="ch17-corrected-1">The original prints <m>\phi(x)</m>, an apparent misprint. The law of error was just introduced as <m>\phi(z)</m>, and the expansion on the right is in powers of <m>z</m>.</fn>
+            <!-- The plus signs and the equals sign are faint. -->
             It is also supposed that positive and negative errors are equally probable,
             <em>i.e.</em> <m>\phi(z)=\phi(-z)</m>, so that <m>\phi'(0)</m> and
             <m>\phi'''(0)</m> vanish.
@@ -1607,7 +1613,7 @@
             Quetelet<!-- Original: footnote 3, page 208 --><fn xml:id="ch17-fn-208-3">E.g. <pubtitle>Letters on the Theory of Probabilities</pubtitle>, p. 114.</fn>
             was, I think, the first to point this out.
             In England, Galton drew attention to the fact many years ago, and Professor
-            Pearson<!-- Original: footnote 4, page 208 --><fn xml:id="ch17-fn-208-4">On <q>Errors of Judgment, etc.,</q> <pubtitle>Phil. Trans.</pubtitle> A, vol. cxcviii. pp. 235-299. The following quotation is from his memoir <pubtitle>On the General Theory of Skew Correlation and Nonlinear Regression</pubtitle>, where further references are given.</fn>
+            Pearson<!-- Original: footnote 4, page 208 --><fn xml:id="ch17-fn-208-4">On <q>Errors of Judgment, etc.,</q> <pubtitle>Phil. Trans.</pubtitle> A, vol. cxcviii. pp. 235<ndash/>299. The following quotation is from his memoir <pubtitle>On the General Theory of Skew Correlation and Nonlinear Regression</pubtitle>, where further references are given.</fn>
             has shown <q>that the Gaussian-Laplace normal distribution is very far from being a
             general law of frequency distribution either for errors of observation or for the
             distribution of deviations from type such as occur in organic populations.

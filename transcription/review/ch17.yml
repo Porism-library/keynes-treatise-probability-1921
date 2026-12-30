@@ -1,0 +1,53 @@
+entry: ch17
+decisions:
+  - pdf_page: 207
+    where: "§ 2, after problem (56): 'has been called Boole's Challenge Problem.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints Boole's ‘Challenge Problem.’ with the opening quote after Boole's; moved the sq accordingly"
+  - pdf_page: 207
+    pdf_pages: [207, 228]
+    where: "footnote ch17-fn-187-3 'pp. 321-326'; footnote ch17-fn-208-4 'pp. 235-299'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "page ranges set with ndash, as the entry does for its other printed ranges (§§ 3–7, problems I.–VI.); the dash is faint on the page but is a range dash"
+  - pdf_page: 209
+    where: "§ 2, (57), third line of the working at the foot of the page"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: dropped
+    note: "a third display line, set apart and very faint, was left out. Visible at 300 dpi: e ā_1, a_2, a_2h, a_1 a_2h, p_2, 1 over (c)_2, a_1a_2 h. Added as eā_1/a_2h = e/a_2h − ea_1/a_2h = p_2 − (1/c_2)·ea_1a_2/h., signs supplied from the working (it gives the c_2·eā_1/a_2h = c_2p_2 − ea_1a_2/h behind the first line of PDF 210), with a comment"
+  - pdf_page: 210
+    where: "§ 2, (57), displays tagged (ii.) and (iii.)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints '(ii.).' and '(iii.).'; the sentence-ending stop is now put at the end of each formula, before the tag"
+  - pdf_page: 213
+    where: "(58.2), '(by easy algebra);'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "at 300 dpi the lower mark has a comma tail, like the semicolon of 'y_n = 1 ;' in (58.1) on the same page; the semicolon is kept"
+  - pdf_page: 227
+    where: "§ 9, Maclaurin expansion 'Then φ(x) = φ(0) + zφ'(0) + …'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\phi(x)=\phi(0)+z\phi''(0)'
+    corrected: '\phi(z)=\phi(0)+z\phi''(0)'
+    prints: '$\phi(x)$'
+    means: '$\phi(z)$'
+    reason: 'The law of error was just introduced as $\phi(z)$, and the expansion on the right is in powers of $z$.'
+    note: "the zoom shows the italic x (the '.r' shape of this font's x); the sentence before defines φ(z) and every term of the series is in z, so only φ(z) works and nothing after depends on x. The old 'as printed' comment was replaced by the CORRECTED comment"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "Four of the six findings were right and are fixed: a faint third display line at the foot of PDF 209 had been left out, Boole's ‘Challenge Problem.’ had its quote mark in the wrong place, two page ranges now use an ndash, and the stops after (ii.) and (iii.) are restored. The φ(x) for φ(z) slip on PDF 227 goes forward as misprint 1. The colon on PDF 213 was rejected because the page prints a semicolon."
