@@ -2,7 +2,592 @@
 <!-- Original: XIX. The nature of argument by analogy -->
 <chapter xml:id="ch19" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The nature of argument by analogy</title>
-    <p>
-        Not yet transcribed (printed pages 222-232).
-    </p>
+
+    <!-- Notation of the chapter: an upright capital A with the instances set below it ("A" with a1 ... an underneath)
+         states a positive analogy; the same A with a bar over it states a negative analogy. Written
+         \underset{a_1\ldots a_n}{\mathrm{A}} and \underset{a_1\ldots a_n}{\bar{\mathrm{A}}}. A small letter set as a
+         left subscript before a function (a-phi, b-f) names the part of the function shown by a set of instances:
+         written {}_a\phi. The product sign is printed as a heavy "II": \prod. -->
+
+    <!-- page 222 (PDF 242) -->
+    <!-- Epigraph in small type under the chapter title; the attribution, "—Hume.", is in small capitals at the end of the quotation, with the footnote mark on it. -->
+    <introduction>
+        <blockquote>
+            <p>
+                <q>All kinds of reasoning from causes or effects are founded on two particulars,
+                viz. the constant conjunction of any two objects in all past experience, and the
+                resemblance of a present object to any of them.
+                Without some degree of resemblance, as well as union, 'tis impossible there can be
+                any reasoning.</q><!-- Original: footnote 1, page 222. The page puts the mark on "Hume." in the attribution; PreTeXt allows no pubtitle in a footnote inside attribution, so the note hangs on the end of the quotation. --><fn xml:id="ch19-fn-222-1"><pubtitle>A Treatise of Human Nature</pubtitle>.</fn>
+            </p>
+            <attribution>Hume</attribution>
+        </blockquote>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="ch19-art-1">
+        <title/>
+        <p>
+            Hume rightly maintains that some degree of resemblance must always exist between the
+            various instances upon which a generalisation is based.
+            For they must have this, at least, in common, that they are instances of the
+            proposition which generalises them.
+            Some element of analogy must, therefore, lie at the base of every inductive argument.
+            In this chapter I shall try to explain with precision the meaning of Analogy, and to
+            analyse the reasons, for which, rightly or wrongly, we usually regard analogies as
+            strong or weak, without considering at present whether it is possible to find a
+            <em>good</em> reason for our instinctive principle that likeness breeds the
+            expectation of likeness.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch19-art-2">
+        <title/>
+        <p>
+            There are a few technical terms to be defined.
+            We mean by a <term>generalisation</term> a statement that all of a certain definable
+            class of propositions are true.
+            It is convenient to specify this class in the following way.
+            If <m>f(x)</m> is true for all those values of <m>x</m> for which <m>\phi(x)</m> is
+            true, then we have a generalisation about <m>\phi</m> and <m>f</m> which we may write
+            <m>g(\phi, f)</m>.
+            If, for example, we are dealing with the generalisation, <q>All swans are white,</q>
+            this is equivalent to the statement, <q><sq><m>x</m> is white</sq> is true for all
+            those values of <m>x</m> for which <sq><m>x</m> is a swan</sq> is true.</q>
+            The proposition <m>\phi(a).f(a)</m> is an <term>instance</term> of the generalisation
+            <m>g(\phi, f)</m>.
+        </p>
+        <p>
+            By thus defining a generalisation in terms of propositional functions, it becomes
+            possible to deal with all kinds of generalisations in a uniform way; and also to
+            <!-- page 223 (PDF 243) -->
+            bring generalisation into convenient connection with our definition of Analogy.
+        </p>
+        <p>
+            If some one thing is true about both of two objects, if, that is to say, they both
+            satisfy the same propositional function, then to this extent there is an
+            <term>analogy</term> between them.
+            Every generalisation <m>g(\phi, f)</m>, therefore, asserts that one analogy is always
+            accompanied by another, namely, that between all objects having the analogy
+            <m>\phi</m> there is also the analogy <m>f</m>.
+            The set of propositional functions, which are satisfied by both of the two objects,
+            constitute the <term>positive analogy</term>.
+            The analogies, which would be disclosed by complete knowledge, may be termed the
+            <term>total positive analogy</term>; those which are relative to partial knowledge,
+            the <term>known positive analogy</term>.
+        </p>
+        <p>
+            As the positive analogy measures the resemblances, so the negative analogy measures
+            the differences between the two objects.
+            The set of functions, such that each is satisfied by one and not by the other of the
+            objects, constitutes the <term>negative analogy</term>.
+            We have, as before, the distinction between the <term>total negative analogy</term>
+            and the <term>known negative analogy</term>.
+        </p>
+        <p>
+            This set of definitions is soon extended to the cases in which the number of
+            instances exceeds two.
+            The functions which are true of <em>all</em> of the instances constitute the positive
+            analogy of the set of instances, and those which are true of <em>some only</em>, and
+            are false of others, constitute the negative analogy.
+            It is clear that a function, which represents positive analogy for a group of
+            instances taken out of the set, may be a negative analogy for the set as a whole.
+            Analogies of this kind, which are positive for a sub-class of the instances, but
+            negative for the whole class, we may term <term>sub-analogies</term>.
+            By this it is meant that there are resemblances which are common to some of the
+            instances, but not to all.
+        </p>
+        <p>
+            A simple notation, in accordance with these definitions, will be useful.
+            If there is a positive analogy <m>\phi</m> between a set of instances
+            <m>a_1 \ldots a_n</m>, whether or not this is the total analogy between them, let us
+            write this<mdash/>
+            <!-- The instances under the A are too faint to read on this page; written as in the same expression on p. 224. -->
+            <md>
+                <mrow>\underset{a_1\ldots a_n}{\mathrm{A}}\,(\phi).</mrow>
+            </md><!-- Original: footnote 1, page 223 --><fn xml:id="ch19-fn-223-1">Hence <m>\underset{a_1\ldots a_n}{\mathrm{A}}\,(\phi)</m><!-- UNREADABLE: PDF page 243, footnote 1: the rest of the formula is printed too faint to read; what shows is something like "φ(a1) . φ(a2) ... " and, at the end, a product sign "II" with a faint argument. --></fn>
+        </p>
+        <!-- page 224 (PDF 244) -->
+        <p>
+            And if there is a negative analogy <m>\phi'</m>, let us write this<mdash/>
+            <md>
+                <mrow>\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,(\phi').</mrow>
+            </md><!-- Original: footnote 1, page 224 --><!-- The footnote's formula is faint; the limits of the sums are read as x = a_r below and x = a_s above, primed on the second sum, and the bar of the second sum stands over φ'(x). --><fn xml:id="ch19-fn-224-1">Hence <m>\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,(\phi') = \sum_{x=a_r}^{x=a_s} \phi'(x) \,.\, \sum_{x=a_r'}^{x=a_s'} \overline{\phi'(x)}</m>.</fn>
+        </p>
+        <p>
+            Thus <m>\underset{a_1\ldots a_n}{\mathrm{A}}\,(\phi)</m> expresses the fact that there
+            is a set of characteristics <m>\phi</m> which are common to all the instances, and
+            <m>\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,(\phi')</m> that there is a set of
+            characteristics <m>\phi'</m> which is true of at least one of the instances and false
+            of at least one.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch19-art-3">
+        <title/>
+        <p>
+            In the typical argument from analogy we wish to generalise from one part to another
+            of the total analogy which experience has shown to exist between certain selected
+            instances.
+            In all the cases where one characteristic <m>\phi</m> has been found to exist, another
+            characteristic <m>f</m> has been found to be associated with it.
+            We argue from this that any instance, which is known to share the first analogy
+            <m>\phi</m>, is likely to share also the second analogy <m>f</m>.
+            We have found in certain cases, that is to say, that both <m>\phi</m> and <m>f</m> are
+            true of them; and we wish to assert <m>f</m> as true of other cases in which we have
+            only observed <m>\phi</m>.
+            We seek to establish the generalisation <m>g(\phi, f)</m>, on the ground that
+            <m>\phi</m> and <m>f</m> constitute between them an observed positive analogy in a
+            given set of experiences.
+        </p>
+        <p>
+            But while the argument is of this character, the grounds, upon which we attribute
+            more or less weight to it, are often rather complex; and we must discuss them,
+            therefore, in a systematic manner.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch19-art-4">
+        <title/>
+        <p>
+            According to the view suggested in the last chapter, the value of such an argument
+            depends partly upon the nature of the conclusion which we seek to draw, partly upon
+            the evidence which supports it.
+            If Hume had expected the same degree of nourishment as well as the same taste and
+            relish from all of the eggs, he would have drawn a conclusion of weaker probability.
+            Let us consider, then, this dependence of the probability upon the <em>scope</em> of
+            the generalisation <m>g(\phi, f)</m>,<mdash/>upon the comprehensiveness, that is to
+            say, of the condition <m>\phi</m> and the conclusion <m>f</m> respectively.
+        </p>
+        <p>
+            The more comprehensive the condition <m>\phi</m> and the less comprehensive the
+            conclusion <m>f</m>, the greater <em>à priori</em> probability do we attribute to the
+            generalisation <m>g</m>.
+            With every increase in <m>\phi</m> this probability increases, and with every
+            increase in <m>f</m> it will diminish.
+        </p>
+        <!-- page 225 (PDF 245) -->
+        <!-- The relation signs in "φ( = φ1φ2)", "f( = f1f2)", "φ = φ1φ2" and "f = f1f2" on this page are worn almost away; read as "=", as the library's OCR has them (they might be ≡). -->
+        <p>
+            The condition <m>\phi (= \phi_1\phi_2)</m> is more comprehensive than the condition
+            <m>\phi_1</m>, relative to the general evidence <m>h</m>, if <m>\phi_2</m> is a
+            condition independent of <m>\phi_1</m> relative to <m>h</m>, <m>\phi_2</m> being
+            independent of <m>\phi_1</m>, if <m>g(\phi_1, \phi_2)/h \neq 1</m>, <em>i.e.</em> if,
+            relative to <m>h</m>, the satisfaction of <m>\phi_2</m> is not inferrible from that
+            of <m>\phi_1</m>.
+        </p>
+        <p>
+            Similarly the conclusion <m>f (= f_1f_2)</m> is more comprehensive than the conclusion
+            <m>f_1</m>, relative to the general evidence <m>h</m>, if <m>f_2</m> is a conclusion
+            independent of <m>f_1</m>, relative to <m>h</m>, <em>i.e.</em> if
+            <m>g(f_1, f_2)/h \neq 1</m>.
+        </p>
+        <p>
+            If <m>\phi = \phi_1\phi_2</m> and <m>f = f_1f_2</m>, where <m>\phi_1</m> and
+            <m>\phi_2</m> are independent and <m>f_1</m> and <m>f_2</m> are independent relative
+            to <m>h</m>, we have<mdash/>
+            <!-- The display is faint. The signs at the head of its second and fifth lines and the two between the members of its last line are worn away (UNREADABLE: PDF page 245); "<", "<" and ">", ">" are supplied, as the argument requires ("the more comprehensive the condition ... the greater à priori probability"), but whether each was strict cannot be seen. The "=" at the head of the fourth line is also supplied; the "=" in the first and third lines can be seen. -->
+            <md>
+                <mrow>\amp g(\phi_1, f)/h = g(\phi_1\phi_2, f) \,.\, g(\phi_1\bar{\phi}_2, f)/h</mrow>
+                <mrow>\amp \qquad \lt g(\phi, f)/h,</mrow>
+                <mrow>\text{and}\quad \amp g(\phi, f)/h = g(\phi, f_1f_2)/h</mrow>
+                <mrow>\amp \qquad = g(\phi f_1, f_2)/h \,.\, g(\phi, f_1)/h</mrow>
+                <mrow>\amp \qquad \lt g(\phi, f_1)/h,</mrow>
+                <mrow>\text{so that}\quad \amp g(\phi, f_1)/h \gt g(\phi, f)/h \gt g(\phi_1, f)/h.</mrow>
+            </md>
+        </p>
+        <p>
+            This proves the statement made above.
+            It will be noticed that we cannot necessarily compare the <em>à priori</em>
+            probabilities of two generalisations in respect of more and less, unless the
+            condition of the first is included in the condition of the second, and the conclusion
+            of the second is included in that of the first.
+        </p>
+        <p>
+            We see, therefore, that some generalisations stand <em>initially</em> in a stronger
+            position than others.
+            In order to attain a given degree of probability, generalisations require, according
+            to their scope, different amounts of favourable evidence to support them.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch19-art-5">
+        <title/>
+        <p>
+            Let us now pass from the character of the generalisation <em>à priori</em> to the
+            evidence by which we support it.
+            Since, whenever the conclusion <m>f</m> is complex, <em>i.e.</em> resolvable into the
+            form <m>f_1f_2</m> where <m>g(f_1, f_2)/h \neq 1</m>, we can express the probability of
+            the generalisation <m>g(\phi, f)</m> as the product of the probabilities of the two
+            generalisations <m>g(\phi f_1, f_2)</m> and <m>g(\phi, f_1)</m>, we may assume in what
+            follows, that the conclusion <m>f</m> is simple and not capable of further analysis,
+            without diminishing the generality of our argument.
+        </p>
+        <p>
+            We will begin with the simplest case, namely, that which arises in the following
+            conditions.
+            First, let us assume that our knowledge of the examined instances is complete, so
+            that we know of every statement, which is about the examined instances, whether it
+            is true or false of each.<!-- Original: footnote 1, page 225 --><!-- The footnote is faint; the letters chi and psi, and the "=" between chi(a) and h . psi(a), are read as well as the print allows. --><fn xml:id="ch19-fn-225-1">If <m>\chi(a)</m> is a proposition and <m>\chi(a) = h \,.\, \psi(a)</m>, where <m>h</m> is a proposition not involving <m>a</m>, then we must regard <m>\psi(a)</m>, not <m>\chi(a)</m> as the statement <em>about</em> <m>a</m>.</fn>
+            Second, let us assume that
+            <!-- page 226 (PDF 246) -->
+            all the instances which are known to satisfy the condition <m>\phi</m>, are also known
+            to satisfy the conclusion <m>f</m> of the generalisation.
+            And third let us assume that there is nothing which is true of <em>all</em> the
+            examined instances and yet not included either in <m>\phi</m> or in <m>f</m>,
+            <em>i.e.</em> that the positive analogy between the instances is exactly co-extensive
+            with the analogy <m>\phi f</m> which is covered by the generalisation.
+        </p>
+        <p>
+            Such evidence as this constitutes what we may term a <term>perfect analogy</term>.
+            The argument in favour of the generalisation cannot be further improved by a
+            knowledge of additional instances.
+            Since the positive analogy between the instances is exactly coextensive with the
+            analogy covered by the generalisation, and since our knowledge of the examined
+            instances is complete, there is no need to take account of the negative analogy.
+        </p>
+        <p>
+            An analogy of this kind, however, is not likely to have much practical utility; for
+            if the analogy covered by the generalisation, covers the <em>whole</em> of the
+            positive analogy between the instances it is difficult to see to what
+            <em>other</em> instances the generalisation can be applicable.
+            Any instance, about which everything is true which is true of all of a set of
+            instances, must be identical with one of them.
+            Indeed, an argument from perfect analogy can only have practical utility, if, as will
+            be argued later on, there are some distinctions between instances which are
+            <em>irrelevant</em> for the purposes of analogy, and if, in a perfect analogy, the
+            positive analogy, of which we must take account, need cover only those distinctions
+            which are relevant.
+            In this case a generalisation based on perfect analogy might cover instances
+            numerically distinct from those of the original set.
+        </p>
+        <p>
+            The law of the Uniformity of Nature appears to me to amount to an assertion that an
+            analogy which is perfect, except that mere differences of position in time and space
+            are treated as irrelevant, is a valid basis for a generalisation, two total causes
+            being regarded as the <em>same</em> if they only differ in their positions in time or
+            space.
+            This, I think, is the whole of the importance which this law has for the theory of
+            inductive argument.
+            It involves the assertion of a generalised judgment of irrelevance, namely, of the
+            irrelevance of mere position in time and space to generalisations which have no
+            reference to particular positions in time and space.
+            It is in respect of such position in time or space that <sq>nature</sq> is supposed
+            <sq>uniform.</sq>
+            The significance of the law
+            <!-- page 227 (PDF 247) -->
+            and the nature of its justification, if any, are further discussed in
+            <xref ref="ch22" text="custom">Chapter XXII.</xref>
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch19-art-6">
+        <title/>
+        <p>
+            Let us now pass to the type which is next in order of simplicity.
+            We will relax the first condition and no longer assume that the <em>whole</em> of the
+            positive analogy between the instances is covered by the generalisation, though
+            retaining the assumption that our knowledge of the examined instances is complete.
+            We know, that is to say, that there are some respects in which the examined
+            instances are all alike, and yet which are not covered by the generalisation.
+            If <m>\phi_1</m> is the part of the positive analogy between the instances which is
+            <em>not</em> covered by the generalisation, then the probability of this type of
+            argument from analogy can be written<mdash/>
+            <!-- The instances under the A are faint; written a1 ... an as in the formulas of § 7. -->
+            <md>
+                <mrow>g(\phi, f) \Big/ \underset{a_1\ldots a_n}{\mathrm{A}}\,(\phi\phi_1 f).</mrow>
+            </md>
+        </p>
+        <p>
+            The value of this probability turns on the comprehensiveness of <m>\phi_1</m>.
+            There are some characteristics <m>\phi_1</m> common to all the instances, which the
+            generalisation treats as unessential, but the less comprehensive these are the better.
+            <m>\phi_1</m> stands for the characteristics in which all the instances resemble one
+            another outside those covered by the generalisation.
+            To reduce these resemblances between the instances is the same thing as to increase
+            the differences between them.
+            And hence any increase in the Negative Analogy involves a reduction in the
+            comprehensiveness of <m>\phi_1</m>.
+            When, however, our knowledge of the instances is complete, it is not necessary to
+            make separate mention of the negative analogy
+            <m>\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,(\phi')</m> in the above formula.
+            For <m>\phi'</m> simply includes all those functions about the instances, which are
+            not included in <m>\phi\phi_1 f</m>, and of which the contradictories are not included
+            in them; so that in stating <m>\underset{a_1\ldots a_n}{\mathrm{A}}\,(\phi\phi_1 f)</m>,
+            we state by implication <m>\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,(\phi')</m> also.
+        </p>
+        <p>
+            The whole process of strengthening the argument in favour of the generalisation
+            <m>g(\phi, f)</m> by the accumulation of further experience appears to me to consist
+            in making the argument approximate as nearly as possible to the conditions of a
+            perfect analogy, by steadily reducing the comprehensiveness of those resemblances
+            <m>\phi_1</m> between the instances which our generalisation disregards.
+            Thus the advantage of additional instances, derived
+            <!-- page 228 (PDF 248) -->
+            from experience, arises not out of their number as such, but out of their tendency to
+            limit and reduce the comprehensiveness of <m>\phi_1</m>, or, in other words, out of
+            their tendency to increase the negative analogy <m>\phi'</m>, since
+            <m>\phi_1\phi'</m> comprise between them whatever is not covered by <m>\phi f</m>.
+            The more numerous the instances, the less comprehensive are their superfluous
+            resemblances likely to be.
+            But a single additional instance which greatly reduced <m>\phi_1</m> would increase
+            the probability of the argument more than a large number of instances which affected
+            <m>\phi_1</m> less.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch19-art-7">
+        <title/>
+        <p>
+            The nature of the argument examined so far is, then, that the instances all have some
+            characteristics in common which we have ignored in framing our generalisation; but
+            it is still assumed that our knowledge about the examined instances is complete.
+            We will next dispense with this latter assumption, and deal with the case in which
+            our knowledge of the characteristics of the examined instances themselves is or may
+            be incomplete.
+        </p>
+        <p>
+            It is now necessary to take explicit account of the known negative analogy.
+            For when the known positive analogy falls short of the total positive analogy, it is
+            not possible to infer the negative analogy from it.
+            Differences may be known between the instances which cannot be inferred from the
+            known positive analogy.
+            The probability of the argument must, therefore, be written<mdash/>
+            <md>
+                <mrow>g(\phi, f) \Big/ \underset{a_1\ldots a_n}{\mathrm{A}}\,(\phi\phi_1 f)\;\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,(\phi'),</mrow>
+            </md>
+            where <m>\phi\phi_1 f</m> stands for the characteristics in which all <m>n</m>
+            instances <m>a_1 \ldots a_n</m> are <em>known</em> to be alike, and <m>\phi'</m> stands
+            for the characteristics in which they are <em>known</em> to differ.
+        </p>
+        <p>
+            This argument is strengthened by any additional instance or by any additional
+            knowledge about the former instances which diminishes the known superfluous
+            resemblances <m>\phi_1</m> or increases the negative analogy <m>\phi'</m>.
+            The object of the accumulation of further experience is still the same as before,
+            namely, to make the form of the argument approximate more and more closely to that of
+            perfect analogy.
+            Now, however, that our knowledge of the instances is no longer assumed to be
+            complete, we must take account of the mere <em>number <m>n</m></em> of the instances,
+            as well as of our specific knowledge in regard to them; for the more numerous the
+            instances are, the greater the opportunity for the <em>total</em> negative analogy to
+            exceed the <em>known</em> negative analogy.
+            But
+            <!-- page 229 (PDF 249) -->
+            the more complete our knowledge of the instances, the less attention need we pay to
+            their mere number, and the more imperfect our knowledge the greater the stress which
+            must be laid upon the argument from number.
+            This part of the argument will be discussed in detail in the following chapter on
+            Pure Induction.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch19-art-8">
+        <title/>
+        <p>
+            When our knowledge of the instances is incomplete, there may exist analogies which
+            are known to be true of some of the instances and are not known to be false of any.
+            These sub-analogies (see <xref ref="ch19-art-2" text="custom">§ 2</xref>) are not so
+            dangerous as the positive analogies <m>\phi_1</m>, which are known to be true of
+            <em>all</em> the instances, but their existence is, evidently, an element of weakness,
+            which we must endeavour to eliminate by the growth of knowledge and the
+            multiplication of instances.
+            A sub-analogy of this kind between the instances <m>a_r \ldots a_s</m> may be written
+            <m>\underset{a_r\ldots a_s}{\mathrm{A}}\,(\psi_k)</m>; and the formula, if it is to
+            take account of all the relevant information, ought, therefore, to be
+            written<mdash/>
+            <!-- The instances under the A's of this display and of the next are worn away (UNREADABLE: PDF page 249, the subscripts); written a1 ... an and ar ... as as the text defines them. The subscript of psi is also faint; written k as on PDF 250 and 252. The vertical marks around the last A are the halves of braces. -->
+            <md>
+                <mrow>g(\phi, f) \Big/ \underset{a_1\ldots a_n}{\mathrm{A}}\,(\phi\phi_1 f)\;\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,(\phi')\prod\Big\{\underset{a_r\ldots a_s}{\mathrm{A}}\,(\psi_k)\Big\},</mrow>
+            </md>
+            where the terms of <m>\prod\Big\{\underset{a_r\ldots a_s}{\mathrm{A}}\,(\psi_k)\Big\}</m>
+            stand for the various sub-analogies between sub-classes of the instances, which are
+            not included in <m>\phi\phi_1 f</m> or in <m>\phi'</m>.
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="ch19-art-9">
+        <title/>
+        <p>
+            There is now another complexity to be introduced.
+            We must dispense with the assumption that the whole of the analogy covered by the
+            generalisation is known to exist in all the instances.
+            For there may be some instances within our experience, about which our knowledge is
+            incomplete, but which show <em>part</em> of the analogy required by the
+            generalisation and nothing which contradicts it; and such instances afford some
+            support to the generalisation.
+            <!-- The left subscripts of phi and f, and the subscripts of the instances b1 ... bm, in this sentence and in the display after it are too faint to read (UNREADABLE: PDF page 249); written b, as the set of instances is b1 ... bm and as the formula on p. 230 writes the a set with the left subscript a. -->
+            Suppose that <m>{}_b\phi</m> and <m>{}_bf</m> are <em>part</em> of <m>\phi</m> and
+            <m>f</m> respectively, then we may have a set of instances <m>b_1 \ldots b_m</m> which
+            show the following analogies:
+            <md>
+                <mrow>\underset{b_1\ldots b_m}{\mathrm{A}}\,({}_b\phi\,{}_b\phi_1\,{}_bf)\;\underset{b_1\ldots b_m}{\bar{\mathrm{A}}}\,({}_b\phi')\prod\Big\{\underset{b_r\ldots b_s}{\mathrm{A}}\,({}_b\psi_k)\Big\},</mrow>
+            </md>
+            where <m>{}_b\phi_1</m> is the analogy not covered by the generalisation, and so on,
+            as before.
+        </p>
+        <!-- page 230 (PDF 250) -->
+        <p>
+            The formula, therefore, is now as follows:<fn xml:id="ch19-corrected-1">The original prints <m>{}_a\phi^1</m>, an apparent misprint. The negative analogy is written <m>\phi'</m> throughout the chapter, and the corresponding term in the display of § 9 is <m>{}_b\phi'</m>.</fn>
+            <md>
+                <mrow>g(\phi, f) \Big/ \prod_{a, b \ldots}\Big\{\underset{a_1\ldots a_n}{\mathrm{A}}\,({}_a\phi\,{}_a\phi_1\,{}_af)\;\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,({}_a\phi')\Big\}\prod\Big\{\underset{a_r b_s\ldots}{\mathrm{A}}\,(\psi_k)\Big\}.</mrow>
+            </md>
+        </p>
+        <p>
+            In this expression <m>{}_a\phi</m>, <m>{}_af</m> are the whole <em>or</em> part of
+            <m>\phi, f</m>; the product <m>\prod_{a, b \ldots}</m> is composed of the positive and
+            negative analogies for each of the sets of instances <m>a_1 \ldots a_n</m>,
+            <m>b_1 \ldots b_m</m>, etc.; and the product <m>\prod</m> contains the various
+            sub-analogies of different sub-classes of all the instances <m>a_1 \ldots a_n</m>,
+            <m>b_1 \ldots b_m</m>, etc., regarded as <em>one</em> set.<!-- Original: footnote 1, page 230 --><fn xml:id="ch19-fn-230-1">Even if we want to distinguish between the sub-analogies of the <m>a</m> set and the sub-analogies of the <m>b</m> set, this information can be gathered from the product <m>\prod</m>.</fn>
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="ch19-art-10">
+        <title/>
+        <p>
+            This completes our classification of the <em>positive</em> evidence which supports a
+            generalisation; but the probability may also be affected by a consideration of the
+            negative evidence.
+            We have taken account so far of that part of the evidence only which shows the whole
+            or part of the analogy we require, and we have neglected those instances of which
+            <m>\phi</m>, the condition of the generalisation, or <m>f</m>, its conclusion, or part
+            of <m>\phi</m> or of <m>f</m> is <em>known to be false</em>.
+            Suppose that there are instances of which <m>\phi</m> is true and <m>f</m> false, it
+            is clear that the generalisation is ruined.
+            But cases in which we know <em>part</em> of <m>\phi</m> to be true and <m>f</m> to be
+            false, and are ignorant as to the truth or falsity of the rest of <m>\phi</m>, weaken
+            it to some extent.
+            We must take account, therefore, of analogies
+            <md>
+                <mrow>\underset{a_1'\ldots a'_{n'}}{\mathrm{A}}\,({}_{a'}\phi\,{}_{a'}\bar{f}),</mrow>
+            </md>
+            where <m>{}_{a'}\phi</m>, part of <m>\phi</m>, is true of all the set, and
+            <m>{}_{a'}f</m>, part of <m>f</m>,<!-- The page shows a full stop after "part of f", where the sense needs a comma (the tail worn?); read as a comma. --> is false of all the set, while the truth or falsity
+            of some part of <m>\phi</m> and <m>f</m> is unknown.
+            The negative evidence, however, can strengthen as well as weaken the evidence.
+            We deem instances favourably relevant in which <m>\phi</m> and <m>f</m> are both
+            false together.<!-- Original: footnote 2, page 230 --><fn xml:id="ch19-fn-230-2">I am disposed to think that we need not pay attention to instances for which part of <m>\phi</m> is known to be false, and part of <m>f</m> to be true. But the question is a little perplexing.</fn>
+        </p>
+        <p>
+            Our final formula, therefore, must include terms, similar to those in the formula
+            which concludes <xref ref="ch19-art-9" text="custom">§ 9</xref>, not only for sets of
+            instances which show analogies <m>{}_a\phi\,{}_af</m>, where <m>{}_a\phi</m> and
+            <m>{}_af</m> are parts of <m>\phi</m> and <m>f</m>, but also for sets which show
+            analogies <m>{}_a\bar{\phi}\,{}_af</m>,
+            <!-- page 231 (PDF 251) -->
+            or analogies <m>{}_a\bar{\phi}\,{}_a\bar{f}</m>,<!-- The bar over φ is visible; the bar over f is not (UNREADABLE: PDF page 251, faint), and is supplied because the text calls these the contradictories of φ and f. --> where <m>{}_a\phi</m> and <m>{}_af</m> are the whole or part of
+            <m>\phi</m> and <m>f</m>, and <m>\bar{\phi}\,\bar{f}</m><!-- UNREADABLE: PDF page 251, the bars over φ and f here are worn away; supplied, as the text calls them the contradictories. --> are the contradictories of
+            <m>\phi</m> and <m>f</m>.<!-- Original: footnote 1, page 231 --><fn xml:id="ch19-fn-231-1">Where the conclusion <m>f</m> is simple and not complex (see <xref ref="ch19-art-5" text="custom">§ 5</xref>), some of these complications cannot, of course, arise.</fn>
+        </p>
+        <p>
+            It should be added, perhaps, that the theoretical classification of most empirical
+            arguments in daily use is complicated by the account which we reasonably take of
+            generalisations previously established.
+            We often take account indirectly, therefore, of evidence which supports in some degree
+            other generalisations than that which we are concerned to establish or refute at the
+            moment, but the probability of which is relevant to the problem under investigation.
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="ch19-art-11">
+        <title/>
+        <p>
+            The argument will be rendered unnecessarily complex, without much benefit to its
+            theoretical interest, if we deal with the most general case of all.
+            What follows, therefore, will deal with the formula of the third degree of generality,
+            namely<mdash/>
+            <!-- The instances under the A's are worn away (UNREADABLE: PDF page 251, the subscripts); written as in the same formula on p. 229. -->
+            <md>
+                <mrow>g(\phi, f) \Big/ \underset{a_1\ldots a_n}{\mathrm{A}}\,(\phi\phi_1 f)\;\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,(\phi')\prod\Big\{\underset{a_r\ldots a_s}{\mathrm{A}}\,(\psi_k)\Big\}</mrow>
+            </md>
+            in which no <em>partial</em> instances occur, <em>i.e.</em> no instances in which part
+            only of the analogy, required by the generalisation, is known to exist.
+            In this third degree of generality, it will be remembered, our knowledge of the
+            characteristics of the instances is incomplete, there is more analogy between the
+            instances than is covered by the generalisation, and there are some sub-analogies to
+            be reckoned with.
+            In the above formula the incompleteness of our knowledge is implicitly recognised in
+            that <m>\phi\phi_1 f\phi'</m> are not between them entirely comprehensive.
+            It is also supposed that all the evidence we have is positive, no knowledge is
+            assumed, that is to say, of instances characterised by the conjunctions
+            <!-- UNREADABLE: PDF page 251, the three conjunctions: the left subscripts and the bars are worn away. The left subscripts are written a, as the library's OCR shows a mark before each letter; the bars are placed as the sense requires (the three conjunctions other than aφ af), in an order the page cannot confirm. -->
+            <m>{}_a\phi\,{}_a\bar{f}</m>, <m>{}_a\bar{\phi}\,{}_af</m> or
+            <m>{}_a\bar{\phi}\,{}_a\bar{f}</m>, where <m>{}_a\phi</m> and <m>{}_af</m> are part of
+            <m>\phi</m> and <m>f</m>.
+        </p>
+        <p>
+            An argument, therefore, from experience, in which, on the basis of examined
+            instances, we establish a generalisation applicable beyond these instances, can be
+            strengthened, if we restrict our attention to the simpler type of case, by the
+            following means:
+        </p>
+        <p>
+            (1) By reducing the resemblances <m>\phi_1</m> known to be common to all the
+            instances, but ignored as unessential by the generalisation.
+        </p>
+        <p>
+            (2) By increasing the differences <m>\phi'</m> known to exist between the instances.
+        </p>
+        <!-- page 232 (PDF 252) -->
+        <p>
+            (3) By diminishing the sub-analogies or unessential resemblances <m>\psi_k</m> known
+            to be common to some of the instances and not known to be false of any.
+        </p>
+        <p>
+            These results can generally be obtained in two ways, either by increasing the number
+            of our instances or by increasing our knowledge of those we have.
+        </p>
+        <p>
+            The reasons why these methods seem to common sense to strengthen the argument are
+            fairly obvious.
+            The object of (1) is to avoid the possibility that <m>\phi_1</m> as well as
+            <m>\phi</m> is a necessary condition of <m>f</m>.
+            The object of (2) is to avoid the possibility that there may be some resemblances
+            additional to <m>\phi</m>, common to all the instances, which have escaped our notice.
+            The object of (3) is to get rid of indications that the total value of <m>\phi_1</m>
+            may be greater than the known value.
+            When <m>\phi\phi_1 f</m> is the <em>total</em> positive analogy between the instances,
+            so that the known value of <m>\phi_1</m> is its total value, it is (1) which is
+            fundamental; and we need take account of (2) and (3) only when our knowledge of the
+            instances is incomplete.
+            But when our knowledge of the instances is incomplete, so that <m>\phi_1</m> falls
+            short of its total value and we cannot infer <m>\phi'</m> from it, it is better to
+            regard (2) as fundamental; in any case every reduction of <m>\phi_1</m> must increase
+            <m>\phi'</m>.
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="ch19-art-12">
+        <title/>
+        <p>
+            I have now attempted to analyse the various ways in which common practice seems to
+            assume that considerations of Analogy can yield us presumptive evidence in favour of
+            a generalisation.
+        </p>
+        <p>
+            It has been my object, in making a classification of empirical arguments, not so much
+            to put my results in forms closely similar to those in which problems of
+            generalisation commonly present themselves to scientific investigators, as to inquire
+            whether ultimate uniformities of method can be found beneath the innumerable modes,
+            superficially differing from another, in which we do in fact argue.
+        </p>
+        <p>
+            I have not yet attempted to justify this way of arguing.
+            After turning aside to discuss in more detail the method of Pure Induction, I shall
+            make this attempt; or rather I shall try to see <em>what sort</em> of assumptions are
+            capable of justifying empirical reasoning of this kind.
+        </p>
+    </section>
 </chapter>
