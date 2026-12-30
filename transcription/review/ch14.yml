@@ -4,16 +4,9 @@ decisions:
     where: "§ 2, proof of (24), first line of the display ('Then ...')"
     reviewers: [claude]
     severity: meaning
-    verdict: question
-    source: page
-    printed: '(a+b)\bar{a}b/h+(a+b)\bar{a}b/h=(a+b)/h'
-    corrected: '(a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h=(a+b)/h'
-    prints: '$(a+b)\bar{a}b/h+(a+b)\bar{a}b/h$'
-    means: '$(a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h$'
-    reason: 'Writing $\bar{a}b$ for $b$ in IX. puts the contradictory of $\bar{a}b$ in the second term, and the next line, $(a+b)(a+\bar{b})/h$, takes that term as $(a+b)\overline{\bar{a}b}/h$.'
-    note: "zoomed at 300 dpi: both terms print 'āb', with only a speck over the second b and no long bar; IX. with āb for b and the following line both need the long bar. The old 'As printed' comment is taken out. Left as printed: a second reviewer does not read the page so (The full-size photograph shows a long bar over the whole of ā b in the second term, i.e. (a+b)\\overline{\\bar{a}b}/h, the contradictory of āb, as Def. IX needs and as the next line's (a+b)(a+\\bar{b})/h confirms. The print is right; the transcription dropped the outer bar)."
-    reading: 2
-    reader_note: The original prints $(a+b)\bar{a}b/h+(a+b)\bar{a}b/h$, perhaps a misprint for $(a+b)\bar{a}b/h+(a+b)\overline{\bar{a}b}/h$. Writing $\bar{a}b$ for $b$ in IX. puts the contradictory of $\bar{a}b$ in the second term, and the next line, $(a+b)(a+\bar{b})/h$, takes that term as $(a+b)\overline{\bar{a}b}/h$.
+    verdict: fixed
+    cause: misread
+    note: "The second term prints a long bar over the whole of āb. Our misreading, not a slip of the original: the note that said so is taken out. Checked again on the full-size photograph, 2026-12-30."
   - pdf_page: 164
     where: "§ 2, paragraph after (24): 'The argument is valid, since'"
     reviewers: [claude]
@@ -110,14 +103,7 @@ decisions:
     where: "Appendix, Czuber paragraph: '(F denoting the non-occurrence of F)'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
-    source: page
-    printed: '(<m>F</m>'
-    corrected: '(<m>\bar{F}</m>'
-    prints: '"$F$ denoting the non-occurrence of $F$"'
-    means: '"$\bar{F}$ denoting the non-occurrence of $F$"'
-    reason: 'The parenthesis explains the symbol $\bar{F}$ in $W_{\bar{F}}(E)$ just before it.'
-    note: "the page prints F with no bar, which makes the parenthesis say nothing; only F̄ fits, the symbol used in W_F̄(E) just before. Left as printed: a second reviewer does not read the page so (Zoomed in, the photograph shows a bar over this F, as in the subscript of W_{\\bar F}(E) just above, so the page reads F̄ correctly. The transcription dropped the bar; it should be <m>\\bar{F}</m>)."
-    reading: 3
-    reader_note: The original prints "$F$ denoting the non-occurrence of $F$", perhaps a misprint for "$\bar{F}$ denoting the non-occurrence of $F$". The parenthesis explains the symbol $\bar{F}$ in $W_{\bar{F}}(E)$ just before it.
+    verdict: fixed
+    cause: misread
+    note: "The page prints F with a faint bar over it. Our misreading, not a slip of the original: the note that said so is taken out. Checked again on the full-size photograph, 2026-12-30."
 summary: "I checked all 12 findings on the page images. Four are slips of the original, each marked for correction with a CORRECTED comment: the doubled term in the proof of (24), a/h₁ and a/h₂ for a₁/h and a₂/h in art. 7, x/bx in (49), and F for F̄ in the Appendix. I fixed two punctuation marks (PDF 169, 175) and the bar the transcription had added over F without a note. Five findings are rejected (worn comma tails, the faint sum limits, the worn 'Untersuchungen', the hyphen in the page range). One question remains: 'As in (20)' in the proof of (29.1) probably means (29); it has a reader note."

@@ -501,7 +501,7 @@
             <title>16</title>
             <statement>
                 <p>
-                    If <m>h_1/h_2=1</m>, <m>(h_1+\bar{h}_2)/h=1</m>,<fn xml:id="ch13-reading-3">The original prints <m>\bar{h}_1h_2/h=1</m>, perhaps a misprint for <m>\overline{\bar{h}_1h_2}/h=1</m>. The line follows by (1.3) from <m>\bar{h}_1h_2/h=0</m> on the line before, so it must be about the contradictory of <m>\bar{h}_1h_2</m> as a whole. As printed it contradicts that line. <url href="https://github.com/Porism-library/keynes-treatise-probability-1921/issues/21" visual="the question on GitHub">See the question on GitHub</url></fn>
+                    If <m>h_1/h_2=1</m>, <m>(h_1+\bar{h}_2)/h=1</m>,
                 </p>
             </statement>
         </theorem>
@@ -509,7 +509,7 @@
             <md>
                 <mrow>\amp \bar{h}_1/h_2=0 \amp\amp \text{by }<xref ref="ch13-thm-1" text="custom">(1)</xref>\text{.}</mrow>
                 <mrow>\amp \therefore \bar{h}_1h_2/h=0 \amp\amp \text{by }<xref ref="ch13-thm-15" text="custom">(15)</xref>\text{,}</mrow>
-                <mrow>\amp \therefore \bar{h}_1h_2/h=1 \amp\amp \text{by }<xref ref="ch13-thm-1-3" text="custom">(1.3)</xref>\text{,}</mrow>
+                <mrow>\amp \therefore \overline{\bar{h}_1h_2}/h=1 \amp\amp \text{by }<xref ref="ch13-thm-1-3" text="custom">(1.3)</xref>\text{,}</mrow>
                 <mrow>\amp \therefore (h_1+\bar{h}_2)/h=1 \amp\amp \text{by }<xref ref="ch13-thm-12" text="custom">(12)</xref>\text{ and }<xref ref="ch12-ax-iii" text="custom">(iii.)</xref>\text{.}</mrow>
             </md>
         </p>

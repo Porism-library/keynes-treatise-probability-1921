@@ -11,16 +11,9 @@ decisions:
     where: "§ 4, Definition IX, footnote 1 (ch10-fn-120-1)"
     reviewers: [claude]
     severity: meaning
-    verdict: question
-    source: page
-    printed: '<m>b</m> stands for the contradictory of <m>b</m>.'
-    corrected: '<m>\bar{b}</m> stands for the contradictory of <m>b</m>.'
-    prints: '"$b$ stands for the contradictory of $b$"'
-    means: '"$\bar{b}$ stands for the contradictory of $b$"'
-    reason: 'The footnote explains the $\bar{b}$ of Definition IX, $ab/h+a\bar{b}/h=a/h$, and a letter cannot be the contradictory of itself.'
-    note: "Only one correction works: the footnote is attached to the a b̄/h term, and the book's convention (conventions.md) uses the bar for the contradictory. The bar is either missing or broken in the type. Bash, and so ./scan zoom, was denied in this session, so I checked the page only at 150 dpi. The bar in the main text shows there, and none shows in the footnote. This agrees with the reviewer's 300 dpi zoom. Left as printed: a second reviewer does not read the page so (The book has no misprint here. Zoomed in on the full-size photograph, the footnote's first letter is b with a bar over it (the contradictory sign used in Definition IX's a b-bar/h), and the last letter is a plain b. So the page reads 'b-bar stands for the contradictory of b', which is correct. The mistake is in the transcription, which left out the bar: the source should read <m>\\bar{b}</m> stands for the contradictory of <m>b</m>. That is a transcription fix, not a correction to the original)."
-    reading: 1
-    reader_note: The original prints "$b$ stands for the contradictory of $b$", perhaps a misprint for "$\bar{b}$ stands for the contradictory of $b$". The footnote explains the $\bar{b}$ of Definition IX, $ab/h+a\bar{b}/h=a/h$, and a letter cannot be the contradictory of itself.
+    verdict: fixed
+    cause: misread
+    note: "The footnote prints b with a thin bar, set high over the letter. Our misreading, not a slip of the original: the note that said so is taken out. Checked again on the full-size photograph, 2026-12-30."
   - pdf_page: 137
     pdf_pages: [137, 140]
     where: "§ 2 (requiring, relevance, inference, implication); § 4 (addition, multiplication)"
