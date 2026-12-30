@@ -436,7 +436,7 @@
         </p>
         <!-- page 230 (PDF 250) -->
         <p>
-            The formula, therefore, is now as follows:<fn xml:id="ch19-corrected-1">The original prints <m>{}_a\phi^1</m>, an apparent misprint. The negative analogy is written <m>\phi'</m> throughout the chapter, and the corresponding term in the display of § 9 is <m>{}_b\phi'</m>.</fn>
+            The formula, therefore, is now as follows:<fn xml:id="ch19-corrected-1">The original prints <m>{}_a\phi^1</m>, an apparent misprint for <m>{}_a\phi'</m>. The negative analogy is written <m>\phi'</m> throughout the chapter, and the corresponding term in the display of § 9 is <m>{}_b\phi'</m>.</fn>
             <md>
                 <mrow>g(\phi, f) \Big/ \prod_{a, b \ldots}\Big\{\underset{a_1\ldots a_n}{\mathrm{A}}\,({}_a\phi\,{}_a\phi_1\,{}_af)\;\underset{a_1\ldots a_n}{\bar{\mathrm{A}}}\,({}_a\phi')\Big\}\prod\Big\{\underset{a_r b_s\ldots}{\mathrm{A}}\,(\psi_k)\Big\}.</mrow>
             </md>
