@@ -11,7 +11,8 @@ decisions:
     where: "(8), last line of the derivation"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: '\text{by }<xref ref="ch13-thm-5" text="custom">(5)</xref>'
     corrected: '\text{by }<xref ref="ch13-thm-6" text="custom">(6)</xref>'
@@ -46,7 +47,8 @@ decisions:
     where: "(16.2), last sentence"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'This is the converse of <xref ref="ch13-thm-14" text="custom">(14)</xref>.'
     corrected: 'This is the converse of <xref ref="ch13-thm-16" text="custom">(16)</xref>.'
