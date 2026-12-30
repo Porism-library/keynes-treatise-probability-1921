@@ -2,7 +2,1900 @@
 <!-- Original: XVII. Some problems in inverse probability, including averages -->
 <chapter xml:id="ch17" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Some problems in inverse probability, including averages</title>
-    <p>
-        Not yet transcribed (printed pages 186-214).
-    </p>
+    <!-- The printed heading is in capitals: "SOME PROBLEMS IN INVERSE PROBABILITY, INCLUDING
+         AVERAGES". The numbered propositions (56), (57), (58) continue the run of Chapters
+         XIII-XV; here they are problems ("Required the probability of the event E"), so each is
+         a problem block titled with its printed label, and so is each sub-item (56.1), (56.2),
+         ...; the questions (i.)-(iv.) of section 5 are problems too, and the formulae (v.),
+         (vi.) of section 6 propositions. The printed dot " . " between probabilities is written
+         \cdot, as in Chapters XIV-XVI. The sign printed as > or < with a short bar ABOVE it
+         (PDF 208, 209, 211) is the old form of "not less than" / "not greater than"; it is
+         written \geq / \leq.
+         The mathematics of PDF 207-213 and 215-227 is printed very faint in this scan (the
+         survey lists PDF 209-225); on PDF 209, 211, 213 and 221 whole formulas are little more
+         than scattered letters. Where a sign, an exponent or a subscript is not visible, it is
+         supplied from what is visible, from the working before and after, and from the same
+         formula where the chapter repeats it (the summary of section 7 repeats the laws of
+         error of sections 4-6), and a comment says so at each place. Running heads ("CH. XVII
+         FUNDAMENTAL THEOREMS", "A TREATISE ON PROBABILITY PT. II"), page numbers and the
+         signature mark "P" on PDF 229 are left out. -->
+
+    <!-- page 186 (PDF 206) -->
+    <!-- Original: 1. -->
+    <section xml:id="ch17-art-1">
+        <title/>
+        <p>
+            The present chapter deals with <sq>problems</sq><mdash/>that is to say, with
+            applications to particular abstract questions of some of the fundamental theorems
+            demonstrated in <xref ref="ch14" text="custom">Chapter XIV.</xref>
+            It is without philosophical interest and should probably be omitted by most readers.
+            I introduce it here in order to show the analytical power of the method developed
+            above and its advantage in ease and especially in accuracy over other methods which
+            have been
+            employed.<!-- Original: footnote 1, page 186 --><fn xml:id="ch17-fn-186-1">Such examples as these might sometimes be set to test the wits of students. The problems on Probability usually given are simply problems on mathematical combinations. These, on the other hand, are really problems in logic.</fn>
+            § <xref ref="ch17-art-2" text="custom">2</xref> is mainly based upon some problems
+            discussed by Boole.
+            §§ <xref ref="ch17-art-3" text="custom">3</xref><ndash/><xref ref="ch17-art-7" text="custom">7</xref>
+            deal with the fundamental theory connecting averages and laws of error.
+            §§ <xref ref="ch17-art-8" text="custom">8</xref><ndash/><xref ref="ch17-art-11" text="custom">11</xref>
+            treat discursively the Arithmetic Average, the Method of Least Squares, and
+            Weighting.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="ch17-art-2">
+        <title/>
+        <p>
+            In the following paragraph solutions are given of some problems posed by Boole in
+            chapter xx. of his <pubtitle>Laws of Thought</pubtitle>.
+            Boole's own method of solving them is constantly
+            erroneous,<!-- Original: footnote 2, page 186 --><fn xml:id="ch17-fn-186-2">For the reason given in § <xref ref="ch16-art-6" text="custom">6</xref> of <xref ref="ch16" text="custom">Chapter XVI.</xref> The solutions of problems I.<ndash/>VI., for example, in the <pubtitle>Laws of Thought</pubtitle>, chap. xx., are all erroneous.</fn>
+            and the difficulty of his method is so great that I do not know of any one but
+            himself who has ever attempted to use it.
+            The term <sq>cause</sq> is frequently used in these examples where it might have
+            been better to use the term <sq>hypothesis.</sq>
+            For by a <term>possible cause</term> of an event no more is here meant than an
+            antecedent occurrence, the knowledge of which is relevant to our anticipation of the
+            event; it does not mean an antecedent from which the event in question
+            <em>must</em> follow.
+        </p>
+
+        <!-- Original: (56) -->
+        <problem xml:id="ch17-prob-56">
+            <title>56</title>
+            <statement>
+                <p>
+                    The <foreign xml:lang="la">à priori</foreign> probabilities of two causes
+                    <m>A_1</m> and <m>A_2</m> are <m>c_1</m> and <m>c_2</m> respectively.
+                    The probability that if the cause <m>A_1</m>
+                    <!-- page 187 (PDF 207) -->
+                    occur, an event <m>E</m> will accompany it (whether as a consequence of
+                    <m>A_1</m> or not), is <m>p_1</m>, and the probability that <m>E</m> will
+                    accompany <m>A_2</m>, if <m>A_2</m> present itself, is <m>p_2</m>.
+                    Moreover, the event <m>E</m> cannot appear in the absence of both the causes
+                    <m>A_1</m> and <m>A_2</m>.
+                    Required the probability of the event <m>E</m>.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            This problem is of great historical interest and has been called
+            Boole's <sq><term>Challenge Problem</term>.</sq>
+            Boole originally proposed it for solution to mathematicians in 1851 in the
+            <pubtitle>Cambridge and Dublin Mathematical Journal</pubtitle>.
+            A result was given by
+            Cayley<!-- Original: footnote 1, page 187 --><fn xml:id="ch17-fn-187-1"><pubtitle>Phil. Mag.</pubtitle> 4th series, vol. vi.</fn>
+            in the <pubtitle>Philosophical Magazine</pubtitle>, which Boole declared to be
+            erroneous.<!-- Original: footnote 2, page 187 --><fn xml:id="ch17-fn-187-2">Cayley's solution was defended against Boole by Dedekind (<pubtitle>Crelle's Journal</pubtitle>, vol. l. p. 268). The difference arises out of the extreme ambiguity as to the meaning of the terms as employed by Cayley.</fn>
+            He then entered the field with his own
+            solution.<!-- Original: footnote 3, page 187 --><fn xml:id="ch17-fn-187-3"><q>Solution of a Question in the Theory of Probabilities,</q> <pubtitle>Phil. Mag.</pubtitle> 4th series, vol. vii., 1854. This solution is the same as that printed by Boole shortly afterwards in the <pubtitle>Laws of Thought</pubtitle>, pp. 321<ndash/>326. In the <pubtitle>Phil. Mag.</pubtitle> Wilbraham gave as the solution <m>u=c_1p_1+c_2p_2-z</m>, where <m>z</m> is necessarily less than either <m>c_1p_1</m> or <m>c_2p_2</m>. This solution is correct so far as it goes, but is not complete. The problem is also discussed by Macfarlane, <pubtitle>Algebra of Logic</pubtitle>, p. 154.<!-- The footnote is faint; the equals and minus signs of Wilbraham's solution are barely visible and are read from the sense (z is "necessarily less than either c_1p_1 or c_2p_2"). --></fn>
+            <q>Several attempts at its solution,</q> he says, <q>have been forwarded to me, all
+            of them by mathematicians of great eminence, all of them admitting of particular
+            verification, yet differing from each other and from the
+            truth.</q><!-- Original: footnote 4, page 187 --><fn xml:id="ch17-fn-187-4">In proposing the problem Boole had said: <q>The motives which have led me, after much consideration, to adopt, with reference to this question, a course unusual in the present day, and not upon slight grounds to be revived, are the following: First, I propose the question as a test of the sufficiency of received methods. Secondly, I anticipate that its discussion will in some measure add to our knowledge of an important branch of pure analysis.</q> When printing his own solution in the <pubtitle>Laws of Thought</pubtitle>, he adds, that the above <q>led to some interesting private correspondence, but did not elicit a solution.</q></fn>
+            After calculations of considerable length and great difficulty he arrives at the
+            conclusion that <m>u</m> is the probability of the event <m>E</m> where <m>u</m> is
+            that root of the equation
+            <!-- Faint: the two fraction bars, the equals sign and the minus signs before the
+                 second u in each bracket and in (u - c_2p_2) are not visible at 600 dpi;
+                 the letters, brackets and the denominators 1 - u and c_1p_1 c_2p_2 u show,
+                 and the signs are supplied from the pattern of the visible ones. -->
+            <md>
+                <mrow>\frac{[1-c_1(1-p_1)-u][1-c_2(1-p_2)-u]}{1-u}=\frac{(u-c_1p_1)(u-c_2p_2)}{c_1p_1+c_2p_2-u}</mrow>
+            </md>
+            which is not less than <m>c_1p_1</m> and <m>c_2p_2</m> and not greater than
+            <m>1-c_1(1-p_1)</m>, <m>1-c_2(1-p_2)</m>, or <m>c_1p_1+c_2p_2</m>.
+            <!-- Faint: the minus and plus signs of these three limits are barely visible. -->
+        </p>
+        <p>
+            This solution can easily be seen to be wrong.
+            For in the case where <m>A_1</m> and <m>A_2</m> cannot both occur, the solution is
+            <m>u=c_1p_1+c_2p_2</m>; whereas Boole's equations do not reduce to
+            <!-- page 188 (PDF 208) -->
+            this simplified form.
+            The mistake which Boole has made is the one general to his system, referred to in
+            <xref ref="ch16" text="custom">Chapter XVI.</xref>,
+            § <xref ref="ch16-art-6" text="custom">6</xref>.<!-- Original: footnote 1, page 188 --><fn xml:id="ch17-fn-188-1">Boole's error is pointed out and a correct solution given in Mr. McColl's <q>Sixth Article on the Calculus of Equivalent Statements</q> (<pubtitle>Proc. Lond. Math. Soc.</pubtitle> vol. xxviii. p. 562).</fn>
+        </p>
+        <p>
+            The correct solution, which is very simple, can be reached as follows:
+        </p>
+        <p>
+            Let <m>a_1</m>, <m>a_2</m>, <m>e</m> assert the occurrences of the two causes and
+            the event respectively, and let <m>h</m> be the
+            <foreign xml:lang="la">data</foreign> of the problem.
+        </p>
+        <p>
+            Then we have <m>a_1/h=c_1</m>, <m>a_2/h=c_2</m>, <m>e/a_1h=p_1</m>,
+            <m>e/a_2h=p_2</m>: we require <m>e/h</m>.
+            Let <m>e/h=u</m>, and let <m>a_1a_2/eh=z</m>.
+            Since the event cannot occur in the absence of both the causes,
+            <md>
+                <mrow>e/\bar{a}_1\bar{a}_2h=0.</mrow>
+            </md>
+            It follows from this that <m>\bar{a}_1\bar{a}_2/eh=0</m>, unless <m>e/h=0</m>,
+            <em>i.e.</em>
+            <md>
+                <mrow>(a_1+a_2)/eh=1,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>a_1/eh+a_2/eh=1+a_1a_2/eh \qquad \text{by }<xref ref="ch14-thm-24" text="custom">(24)</xref>\text{.}</mrow>
+            </md>
+            Now
+            <md>
+                <mrow>a_1/eh=\frac{c_1p_1}{u}\text{ and }a_2/eh=\frac{c_2p_2}{u}.</mrow>
+            </md>
+            <md>
+                <mrow>\therefore u=\frac{c_1p_1+c_2p_2}{1+z},</mrow>
+            </md>
+            where <m>z</m> is the probability after the event that <em>both</em> the causes were
+            present.
+        </p>
+        <p>
+            If we write <m>ea_1a_2/h=y</m>,
+            <md>
+                <mrow>y=a_1a_2/eh\cdot e/h=uz,</mrow>
+            </md>
+            so that
+            <md>
+                <mrow>u=(c_1p_1+c_2p_2)-y.</mrow>
+            </md>
+            <!-- The displays from a_1/eh + a_2/eh to u = (c_1p_1 + c_2p_2) - y are faint; the
+                 plus and minus signs were read at 336-400 dpi. -->
+        </p>
+        <p>
+            Boole's solution fails by attempting to be independent of <m>y</m> or <m>z</m>.
+        </p>
+
+        <!-- Original: (56.1). -->
+        <problem xml:id="ch17-prob-56-1">
+            <title>56.1</title>
+            <statement>
+                <p>
+                    Suppose that we wish to find limits for the solution which are independent
+                    of <m>y</m> and <m>z</m>: then, since <m>y\geq 0</m>,
+                    <m>u\leq c_1p_1+c_2p_2</m>.
+                    <!-- The two signs are printed as > and < with a short bar above (zoomed at
+                         1000-1200 dpi); written \geq, \leq. The plus sign is faint. The label
+                         is printed "(56.1)." with a full stop. -->
+                </p>
+                <p>
+                    Again
+                    <md>
+                        <mrow>e/h=e\bar{a}_1/h+ea_1/h\leq\bar{a}_1/h+ea_1/h=1-c_1+c_1p_1 \qquad \text{by }<xref ref="ch14-thm-24-2" text="custom">(24.2)</xref>\text{ and }<xref ref="ch13-thm-4" text="custom">(4)</xref>\text{.}</mrow>
+                    </md>
+                    <!-- The equals sign before 1 - c_1 + c_1p_1 is faint and supplied. -->
+                    Similarly <m>e/h\leq 1-c_2+c_2p_2</m>.
+                    From the same equations it appears that <m>e/h\geq c_1p_1</m> and
+                    <m>\geq c_2p_2</m>.
+                    <!-- page 189 (PDF 209) -->
+                    <m>\therefore</m> <m>u</m> lies between
+                    <md>
+                        <mrow>\text{the greatest of }\left\{\begin{array}{l}c_1p_1\\ c_2p_2\end{array}\right.\text{ and the least of }\left\{\begin{array}{l}c_1p_1+c_2p_2\\ 1-c_1(1-p_1)\\ 1-c_2(1-p_2).\end{array}\right.</mrow>
+                    </md>
+                    <!-- Faint: the braces show only as broken vertical strokes, and the signs in
+                         the first and third lines of the second brace are not visible; supplied
+                         from the limits on PDF 207. -->
+                    It will be seen that these numerical limits are the same as the limits
+                    obtained by Boole for the roots of his equations.
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (56.2) -->
+        <problem xml:id="ch17-prob-56-2">
+            <title>56.2</title>
+            <statement>
+                <p>
+                    Suppose that the <foreign xml:lang="la">à priori</foreign> probabilities of
+                    the causes <m>c_1</m> and <m>c_2</m> are to be eliminated.
+                    The only limit we then have is <m>u\leq p_1+p_2</m>.
+                    <!-- Faint: only u, p_1 and p_2 show; the relation sign and the plus are
+                         supplied (u is at most c_1p_1 + c_2p_2, by (56.1)). -->
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (56.3) -->
+        <problem xml:id="ch17-prob-56-3">
+            <title>56.3</title>
+            <statement>
+                <p>
+                    Suppose that one of the <foreign xml:lang="la">à priori</foreign>
+                    probabilities <m>c_2</m> is to be eliminated.
+                    We then have limits <m>c_1p_1\leq u\leq 1-c_1+c_1p_1</m>.
+                    If, therefore, <m>c_1</m> is large, <m>u</m> does not differ widely from
+                    <m>c_1p_1</m>.
+                    <!-- Faint: the relation signs and the minus and plus signs are not visible;
+                         supplied from the limits of (56.1). -->
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (56.4) -->
+        <problem xml:id="ch17-prob-56-4">
+            <title>56.4</title>
+            <statement>
+                <p>
+                    Suppose <m>p_2</m> is to be eliminated.
+                    We then have
+                    <md>
+                        <mrow>c_1p_1\leq u \amp \leq c_1p_1+c_2</mrow>
+                        <mrow>\amp \leq c_1p_1+1-c_1.</mrow>
+                    </md>
+                    <!-- Very faint: only c_1p_1, u (?), c_1p_1, c_2 on the first line and
+                         c_1p_1, 1, c_1 on the second show at 780 dpi; the relation signs and the
+                         plus and minus signs are supplied from the limits of (56.1). -->
+                    If therefore <m>c_1</m> is large or <m>c_2</m> small, <m>u</m> does not
+                    differ widely from <m>c_1p_1</m>.
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (56.5) -->
+        <problem xml:id="ch17-prob-56-5">
+            <title>56.5</title>
+            <statement>
+                <p>
+                    If <m>a_1/a_2h=a_1/h</m>, <em>i.e.</em> if our knowledge of each of the
+                    causes is independent, we have a closer approximation.
+                    For
+                    <md>
+                        <mrow>y=ea_1a_2/h=e/a_1a_2h\cdot a_1/a_2h\cdot a_2/h=e/a_1a_2h\cdot c_1c_2.</mrow>
+                        <mrow>\therefore u=c_1p_1+c_2p_2-c_1c_2\cdot e/a_1a_2h.</mrow>
+                        <mrow>\therefore u\geq c_1p_1+c_2p_2-c_1c_2.</mrow>
+                    </md>
+                    <!-- Very faint (zoomed at 490 dpi): the letters, subscripts and dots show;
+                         every equals, plus and minus sign and the relation sign of the last
+                         line are supplied. The last relation is written \geq because
+                         e/a_1a_2h is at most 1; the page shows only a short stroke. -->
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (57) -->
+        <problem xml:id="ch17-prob-57">
+            <title>57</title>
+            <statement>
+                <p>
+                    We may now generalise <xref ref="ch17-prob-56" text="custom">(56)</xref> and
+                    discuss the case of <m>n</m> causes.
+                    If an event can only happen as a consequence of one <em>or more</em> of
+                    certain causes <m>A_1</m>, <m>A_2</m>, .<nbsp/>.<nbsp/>. <m>A_n</m>, and if
+                    <m>c_1</m> is the <foreign xml:lang="la">à priori</foreign> probability of
+                    the cause <m>A_1</m> and <m>p_1</m> the probability that, if the cause
+                    <m>A_1</m> be known to exist, the event <m>E</m> will occur: required the
+                    probability of <m>E</m>.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            This is Boole's problem VI. (<pubtitle>Laws of Thought</pubtitle>, p. 336).
+            As the result of ten pages of mathematics, he finds the solution to be the root
+            lying between certain limits of an equation of the <m>n^{\text{th}}</m> degree which
+            he cannot solve.
+            I know no other discussion of the problem.
+            The solution is as follows:
+            <md>
+                <mrow xml:id="ch17-eq-i">e/h=e\bar{a}_1/h+ea_1/h=e\bar{a}_1/h+e/a_1h\cdot c_1=e\bar{a}_1/h+c_1p_1 \tag{i.}</mrow>
+            </md>
+            <md>
+                <mrow>e\bar{a}_1/h=e\bar{a}_1\bar{a}_2/h+e\bar{a}_1/a_2h\cdot a_2/h=e\bar{a}_1\bar{a}_2/h+c_2\cdot e\bar{a}_1/a_2h.</mrow>
+            </md>
+            <!-- Both lines are very faint (zoomed at 750-1000 dpi): letters, bars and
+                 subscripts show; the equals and plus signs are supplied. In the first line
+                 the factor after e/a_1h shows only as a letter with subscript 1, read c_1.
+                 The final stop of the second line may be a comma. -->
+            <md>
+                <mrow>e\bar{a}_1/a_2h=e/a_2h-ea_1/a_2h=p_2-\frac{1}{c_2}\cdot ea_1a_2/h.</mrow>
+            </md>
+            <!-- This third line stands apart below the other two and is fainter still (zoomed
+                 at 300 dpi): only e ā_1, a_2, a_2h, a_1 a_2h, p_2, a 1 over a subscript 2, and
+                 a_1 a_2 h. show. The signs, the c of 1/c_2 and the dot are supplied from the
+                 working: e/a_2h = p_2 and ea_1/a_2h = ea_1a_2/h / c_2, which gives the
+                 c_2 . eā_1/a_2h = c_2p_2 - ea_1a_2/h used in the next line. -->
+            <!-- page 190 (PDF 210) -->
+            <md>
+                <mrow>\therefore e/h=e\bar{a}_1\bar{a}_2/h+c_1p_1+c_2p_2-ea_1a_2/h,</mrow>
+                <mrow>e\bar{a}_1\bar{a}_2/h=e\bar{a}_1\bar{a}_2\bar{a}_3/h+e\bar{a}_1\bar{a}_2a_3/h,</mrow>
+            </md>
+            and
+            <md>
+                <mrow>e\bar{a}_1\bar{a}_2a_3/h \amp =e\bar{a}_1\bar{a}_2/a_3h\cdot c_3=c_3\{e/a_3h-e\overline{\bar{a}_1\bar{a}_2}/a_3h\}</mrow>
+                <mrow>\amp =c_3p_3-e\bar{a}_1\bar{a}_2a_3/h,</mrow>
+            </md>
+            <!-- In the brace the second bar shows only above a_2 (zoomed at 1500 dpi), a little
+                 higher than the short bars: read as a long bar over the pair, which the
+                 working requires. The second line prints e ā_1 ā_2 a_3/h with short bars
+                 only; no long bar shows at 780 dpi, though the term must be the same as the
+                 one in the brace times c_3. -->
+            <md>
+                <mrow>\therefore e/h=e\bar{a}_1\bar{a}_2\bar{a}_3/h+c_1p_1+c_2p_2+c_3p_3-e\bar{\bar{a}}_1a_2/h-e\bar{a}_1\bar{a}_2a_3/h.</mrow>
+            </md>
+            <!-- As printed: the first subtracted term has a double bar over a_1 (zoomed at
+                 750 dpi), which comes to the same as the e a_1 a_2/h of the first line above;
+                 the last term shows short bars only (no long bar over ā_1ā_2). -->
+            In general
+            <md>
+                <mrow>e\bar{a}_1\bar{a}_2\dots\bar{a}_{r-1}/h \amp =e\bar{a}_1\bar{a}_2\dots\bar{a}_{r-1}\bar{a}_r/h+e\bar{a}_1\bar{a}_2\dots\bar{a}_{r-1}a_r/h</mrow>
+                <mrow>\amp =e\bar{a}_1\dots\bar{a}_r/h+e\bar{a}_1\dots\bar{a}_{r-1}/a_rh\cdot c_r</mrow>
+                <mrow>\amp =e\bar{a}_1\dots\bar{a}_r/h+c_r\{e/a_rh-e\bar{a}_1\dots\bar{a}_{r-1}/a_rh\}</mrow>
+                <mrow>\amp =e\bar{a}_1\dots\bar{a}_r/h+c_rp_r-e\bar{a}_1\dots\bar{a}_{r-1}a_r/h,</mrow>
+            </md>
+            <!-- As printed: no long bar over ā_1 ... ā_{r-1} shows in the last two lines
+                 (zoomed at 886 dpi), although the working of the next line and of (ii.) has
+                 one there. -->
+            <m>\therefore</m> finally we have
+            <m>e/h=e\bar{a}_1\dots\bar{a}_n/h+\sum\limits_1^n c_rp_r-\sum\limits_2^n e\overline{\bar{a}\dots\bar{a}_{r-1}}a_r/h</m>.
+            <!-- As printed: the first ā of the last term shows no subscript 1 (zoomed at
+                 1147 dpi); the long bar is printed a little to the right of where it should
+                 begin. -->
+        </p>
+        <p>
+            But since the <m>n</m> causes are supposed to be exhaustive
+            <md>
+                <mrow>e\bar{a}_1\dots\bar{a}_n/h=0.</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch17-eq-ii">\therefore e/h=\sum_1^n c_rp_r-\sum_2^n e\overline{\bar{a}_1\dots\bar{a}_{r-1}}a_r/h. \tag{ii.}</mrow>
+            </md>
+            Let
+            <md>
+                <mrow>e\overline{\bar{a}_1\dots\bar{a}_{r-1}}a_r/h=n_r;</mrow>
+            </md>
+            then
+            <md>
+                <mrow xml:id="ch17-eq-iii">e/h=\sum_1^n c_rp_r-\sum_2^n n_r. \tag{iii.}</mrow>
+            </md>
+            <!-- In these two displays the long bar is faint and stands over the dots and
+                 ā_{r-1} (zoomed at 975-1147 dpi). -->
+        </p>
+
+        <!-- Original: (57.1) -->
+        <problem xml:id="ch17-prob-57-1">
+            <title>57.1</title>
+            <statement>
+                <p>
+                    If our knowledge of the several causes is independent, if, that is to say,
+                    our knowledge of the existence of any one of them is not relevant to the
+                    probability of the existence of any other, so that
+                    <m>a_r/a_sh=a_r/h=c_r</m>, then
+                    <md>
+                        <mrow>\overline{e\bar{a}_1\dots\bar{a}_{r-1}}a_r/h \amp =e\overline{\bar{a}_1\dots\bar{a}_{r-1}}/a_rh\cdot c_r</mrow>
+                        <mrow>\amp =c_r\cdot e/\bar{a}_1\dots\bar{a}_{r-1}a_rh\{1-\bar{a}_1\dots\bar{a}_{r-1}/a_rh\}</mrow>
+                        <mrow>\amp =c_r\Bigl[1-\prod_1^{r-1}(1-c_1)\dots(1-c_{r-1})\Bigr]e/\bar{a}_1\dots\bar{a}_{r-1}a_rh.</mrow>
+                    </md>
+                    <!-- As printed (zoomed at 900 dpi): in the first line the long bar begins
+                         over the e, though the working needs it over ā_1 ... ā_{r-1} only (as
+                         in the definition of n_r above); in the second member only a short
+                         raised bar over ā_1 shows, read as the same long bar. In the second and
+                         third lines no long bar shows over the ā's after "e/", where the
+                         working needs one. The product sign has the limits r - 1 and 1 and is
+                         followed by the written-out product (1 - c_1) ... (1 - c_{r-1}), as
+                         printed. -->
+                    Let
+                    <md>
+                        <mrow>e/\bar{a}_1\dots\bar{a}_{r-1}a_rh=m_r.</mrow>
+                    </md>
+                    then
+                    <md>
+                        <mrow>e/h=\sum_{r=1}^{r=n}c_rp_r-\sum_{r=2}^{r=n}c_r\Bigl[1-\prod_{s=1}^{s=r-1}(1-c_s)\Bigr]m_r.</mrow>
+                    </md>
+                    <!-- The equals sign and part of the limits are faint. -->
+                </p>
+                <p>
+                    These results do not look very promising as they stand, but they lead to
+                    some useful approximations on the elimination of <m>m_r</m> and <m>n_r</m>
+                    and to some interesting special cases.
+                </p>
+            </statement>
+        </problem>
+
+        <!-- page 191 (PDF 211) -->
+        <!-- The mathematics of this page is printed very faint; most relation and operation
+             signs, several subscripts and the limits of sums and products are not visible
+             even at 1300 dpi, and are supplied as each comment says. -->
+        <!-- Original: (57.2) -->
+        <problem xml:id="ch17-prob-57-2">
+            <title>57.2</title>
+            <statement>
+                <p>
+                    From equation <xref ref="ch17-eq-i" text="custom">(i.)</xref> it follows
+                    that <m>e/h\geq c_1p_1</m> and <m>e/h\leq 1-c_1(1-p_1)</m>; and from
+                    equation <xref ref="ch17-eq-ii" text="custom">(ii.)</xref> that
+                    <m>e/h\leq \sum\limits^n c_rp_r</m>;
+                    <!-- The first and third relation signs are not visible; the second is the
+                         barred < (written \leq). The subscripts r of the sum and its lower
+                         limit do not show. -->
+                    <m>\therefore</m> <m>e/h</m> lies between
+                    <md>
+                        <mrow>\text{the greatest of }\left\{\begin{array}{l}c_1p_1\\ \vdots\\ c_np_n\end{array}\right.\text{ and the least of }\left\{\begin{array}{l}\sum\limits_1 c_rp_r\\ 1-c_1(1-p_1)\\ \vdots\\ 1-c_n(1-p_n).\end{array}\right.</mrow>
+                    </md>
+                    <!-- Faint: the subscripts n and r, the minus signs and c_1 in the second
+                         line of the second brace are not visible and are supplied from the
+                         lines that show. The sum shows a 1 below and nothing above. -->
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (57.3) -->
+        <problem xml:id="ch17-prob-57-3">
+            <title>57.3</title>
+            <statement>
+                <p>
+                    Further, if the causes are independent it follows from
+                    <xref ref="ch17-prob-57-1" text="custom">(57.1)</xref> that
+                    <md>
+                        <mrow>e/h\geq\sum_1^n c_rp_r-\sum_2^n c_r\Bigl[1-\prod_1^{r-1}(1-c_s)\Bigr].</mrow>
+                    </md>
+                    <!-- Faint: e, the relation sign, the upper limits of the sums, part of the
+                         upper limit of the product and the subscripts are not visible; the sign
+                         is supplied as \geq (m_r is at most 1), and the subscript s from the
+                         last display of (57.1). -->
+                    so that <m>e/h</m> lies between
+                    <md>
+                        <mrow>\text{the greatest of }\left\{\begin{array}{l}\sum\limits_1^n c_rp_r-\sum\limits_2 c_r\Bigl[1-\prod\limits_1^{r-1}(1-c_s)\Bigr]\\ c_1p_1\\ \vdots\\ c_np_n\end{array}\right.\text{ and the least of }\left\{\begin{array}{l}\sum\limits_1 c_rp_r\\ 1-c_1(1-p_1)\\ \vdots\\ 1-c_n(1-p_n).\end{array}\right.</mrow>
+                    </md>
+                    <!-- Faint: the subscripts r and s and the upper limits are supplied from the
+                         display above. -->
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (57.4) -->
+        <problem xml:id="ch17-prob-57-4">
+            <title>57.4</title>
+            <statement>
+                <p>
+                    Now consider the case in which <m>p_1=p_2=\dots=p_n=1</m>, <em>i.e.</em> in
+                    which any of the causes would be sufficient, and in which the causes are
+                    independent.
+                    Then <m>m_r=1</m>; so that
+                    <md>
+                        <mrow>e/h \amp =\sum_{r=1}^{r=n}c_r-\sum_{r=2}^{r=n}c_r\Bigl[1-\prod_1^{r-1}(1-c_s)\Bigr]</mrow>
+                        <mrow>\amp =1-(1-c_1)(1-c_2)\dots(1-c_n).</mrow>
+                    </md>
+                    <!-- Very faint (1300 dpi): the equals and minus signs, the subscript of c
+                         inside the product, part of its upper limit and the last subscript n
+                         are not visible; supplied from (57.1) and from the sense. -->
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (57.5) -->
+        <problem xml:id="ch17-prob-57-5">
+            <title>57.5</title>
+            <statement>
+                <p>
+                    Let <m>c_1</m>, <m>c_2\dots c_n</m> be small quantities so that their
+                    squares and products may be neglected.
+                </p>
+                <p>
+                    Then
+                    <md>
+                        <mrow>e/h=\sum c_rp_r.</mrow>
+                    </md>
+                    <!-- The equals sign is not visible (975 dpi) and is supplied. -->
+                    <em>i.e.</em> the smaller the probabilities of the causes the more do they
+                    approach the condition of being mutually
+                    exclusive.<!-- Original: footnote 1, page 191 --><fn xml:id="ch17-fn-191-1">Boole arrives at this result, <pubtitle>Laws of Thought</pubtitle>, p. 345, but I doubt his proof.</fn>
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (57.6) -->
+        <problem xml:id="ch17-prob-57-6">
+            <title>57.6</title>
+            <statement>
+                <p>
+                    The <foreign xml:lang="la">à posteriori</foreign> probability of a particular
+                    cause <m>a_r</m> after the event has been observed is
+                    <!-- The subscript of a_r in the text is not visible; it is read r from the
+                         display below, where a subscript shows. -->
+                    <md>
+                        <mrow>a_r/eh \amp =\frac{e/a_rh\cdot a_r/h}{e/h}</mrow>
+                        <mrow>\amp =\frac{p_rc_r}{e/h}.</mrow>
+                    </md>
+                    <!-- Faint: the equals signs and fraction bars are not visible; the letters
+                         show. -->
+                </p>
+                <p>
+                    (This is Boole's problem IX., p. 357).
+                </p>
+            </statement>
+        </problem>
+
+        <!-- page 192 (PDF 212) -->
+        <!-- Original: (58) -->
+        <problem xml:id="ch17-prob-58">
+            <title>58</title>
+            <statement>
+                <p>
+                    The probability of the occurrence of a certain natural phenomenon under
+                    given circumstances is <m>p</m>.
+                    There is also a probability <m>a</m> of a <term>permanent cause</term> of the
+                    phenomenon, <em>i.e.</em> of a cause which would always produce the event
+                    under the circumstances supposed.
+                    What is the probability that the phenomenon, being observed <m>n</m> times,
+                    will occur the <m>n+1^{\text{th}}</m>?
+                </p>
+            </statement>
+        </problem>
+        <p>
+            This is Boole's problem X. (<pubtitle>Laws of Thought</pubtitle>, p. 358).
+            Boole arrives by his own method at the same result as that given below.
+            It is necessary first of all to state the assumption somewhat more precisely.
+            If <m>x_r</m> asserts the occurrence of the event at the <m>r^{\text{th}}</m> trial
+            and <m>t</m> the existence of the <sq>permanent cause</sq> we have
+            <md>
+                <mrow>x_r/h=p,\ t/h=a,\ x_r/th=1,</mrow>
+            </md>
+            and we require
+            <md>
+                <mrow>x_{n+1}/x_1\dots x_nh=y_{n+1}.</mrow>
+            </md>
+            It is also assumed that if there is <em>no</em> permanent cause the probability of
+            <m>x_s</m> is not affected by the observations <m>x_r</m>, etc., <em>i.e.</em>
+            <md>
+                <mrow>x_s/x_r\dots x_t\bar{t}h=x_s/\bar{t}h,</mrow>
+            </md>
+            <!-- Original: footnote 1, page 192; the mark stands inside the display, after
+                 "x_s/t̄h," --><fn xml:id="ch17-fn-192-1">This assumption, which is tacitly introduced by Boole, is not generally justifiable. I use it here, as my main purpose is to illustrate a method. The same problem, <em>without</em> this assumption, will be discussed in dealing with Pure Induction.</fn>
+            <md>
+                <mrow>x_s/\bar{t}h=\frac{x_s\bar{t}/h}{\bar{t}/h}=\frac{x_s/h-x_st/h}{\bar{t}/h}=\frac{p-a}{1-a},</mrow>
+            </md>
+            <md>
+                <mrow>x_r/x_1\dots x_{r-1}h \amp =x_rt/x_1\dots x_{r-1}h+x_r\bar{t}/x_1\dots x_{r-1}h</mrow>
+                <mrow>\amp =t/x_1\dots x_{r-1}h+x_r/\bar{t}x_1\dots x_{r-1}h\cdot\bar{t}/x_1\dots x_{r-1}h</mrow>
+                <mrow>\amp =\frac{x_1\dots x_{r-1}t/h}{x_1\dots x_{r-1}/h}+\frac{p-a}{1-a}\cdot\frac{x_1\dots x_{r-1}/\bar{t}h\cdot\bar{t}/h}{x_1\dots x_{r-1}/h}</mrow>
+                <mrow>\amp =\frac{a}{y_1y_2\dots y_{r-1}}+\frac{p-a}{1-a}\,\frac{\left(\frac{p-a}{1-a}\right)^{r-1}(1-a)}{y_1y_2\dots y_{r-1}},</mrow>
+            </md>
+            <em>i.e.</em>
+            <md>
+                <mrow>y_r=\frac{a+(p-a)\left(\frac{p-a}{1-a}\right)^{r-1}}{y_1y_2\dots y_{r-1}}.</mrow>
+            </md>
+            Also
+            <md>
+                <mrow>y_1=p\text{ and }y_2=\frac{a+(p-a)\frac{p-a}{1-a}}{y_1},</mrow>
+            </md>
+            <!-- The displays of this page are faint; the plus and minus signs, the exponents
+                 r - 1 (whose r is barely visible) and the subscripts r - 1 were read at
+                 330-450 dpi, the equals signs before y_2's fraction and in the last line of
+                 the chain being supplied. -->
+            <!-- page 193 (PDF 213) -->
+            <!-- The mathematics of this page is printed very faint: in most displays only
+                 scattered letters show at 600-1500 dpi. The formulas are completed from what is
+                 visible and from the working of PDF 212; each comment says what shows. -->
+            so that
+            <md>
+                <mrow>y_{n+1}=\frac{a+(p-a)\left(\frac{p-a}{1-a}\right)^n}{a+(p-a)\left(\frac{p-a}{1-a}\right)^{n-1}}.</mrow>
+            </md>
+            <!-- Visible: y, the subscript 1, the a's, the (p - a)'s, the fractions p - a over
+                 1 - a and the final stop. The exponents n and n - 1, the subscript n +, the
+                 equals sign, the plus signs and the main fraction bar are supplied from
+                 y_1 y_2 ... y_r = a + (p - a)((p - a)/(1 - a))^{r-1}. -->
+        </p>
+
+        <!-- Original: (58.1) -->
+        <problem xml:id="ch17-prob-58-1">
+            <title>58.1</title>
+            <statement>
+                <p>
+                    If <m>p=a</m>, <m>y_n=1</m>; for if an event can only occur as the result of
+                    a permanent cause, a single occurrence makes future occurrences certain under
+                    similar conditions.
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (58.2) -->
+        <problem xml:id="ch17-prob-58-2">
+            <title>58.2</title>
+            <statement>
+                <p>
+                    <md>
+                        <mrow>y_{n+1}-y_n=\frac{a(p-a)\left(\frac{p-a}{1-a}\right)^{n-2}\left(1-\frac{p-a}{1-a}\right)^2}{\left\{a+(p-a)\left(\frac{p-a}{1-a}\right)^{n-1}\right\}\left\{a+(p-a)\left(\frac{p-a}{1-a}\right)^{n-2}\right\}}</mrow>
+                    </md>
+                    <!-- Visible: y 1 y on the left; in the numerator a(p - a), the fraction
+                         p - a over 1 - a, a 2 above, and 1 - (p - a)/(1 - a) in brackets; in the
+                         denominator two tall brackets (too faint to tell braces from square
+                         brackets) holding a + (p - a)((p - a)/(1 - a)) with exponents ending in
+                         1 and 2. The rest (n +, the minus sign, n -, the exponent 2 of the second
+                         bracket) is supplied from the working. -->
+                    (by easy algebra);
+                    and <m>p</m> is always <m>\gt a</m> and <m>\lt 1</m>.
+                    <!-- The two signs are faint; read > and <. -->
+                </p>
+                <p>
+                    So that <m>(p-a)\left(\frac{p-a}{1-a}\right)^r</m> is positive and decreases
+                    as <m>r</m> increases,
+                    <!-- UNREADABLE: PDF 213, the exponent of (p - a)/(1 - a) in this line does
+                         not show at 1500 dpi; r is supplied from the words "as r increases".
+                         The r of those words is clear. -->
+                    <md>
+                        <mrow>\therefore y_{n+1}\gt y_n.</mrow>
+                    </md>
+                    <!-- Faint: only the y's and the 1 show; the relation sign is supplied from
+                         the sense (the difference is positive). -->
+                    As <m>n</m> increases <m>y_n=1-\epsilon</m>, where
+                    <md>
+                        <mrow>\epsilon=(p-a)\left\{1-\frac{p-a}{1-a}\right\}\frac{\left(\frac{p-a}{1-a}\right)^{n-2}}{a+(p-a)\left(\frac{p-a}{1-a}\right)^{n-2}}.</mrow>
+                    </md>
+                    <!-- Visible: epsilon, (p - a), the tall brackets round 1 and the fraction,
+                         the fractions (p - a)/(1 - a), a + (p - a), and two exponents ending in
+                         2. The equals and minus signs, n - and the fraction bar are supplied
+                         from 1 - y_n with y_n from the display after "so that". -->
+                    so that for any value of <m>\eta</m> however small a value of <m>n</m> can
+                    be found such that <m>\epsilon\lt\eta</m> so long as <m>a</m> is not zero.
+                </p>
+            </statement>
+        </problem>
+
+        <!-- Original: (58.3) -->
+        <problem xml:id="ch17-prob-58-3">
+            <title>58.3</title>
+            <statement>
+                <p>
+                    <m>t_n</m> the <foreign xml:lang="la">à posteriori</foreign> probability of
+                    a permanent cause after <m>n</m> successful observations is
+                    <md>
+                        <mrow>t/x_1\dots x_nh=\frac{x_1\dots x_n/th\cdot t/h}{x_1\dots x_n/h}=\frac{a}{y_1y_2\dots y_n},</mrow>
+                    </md>
+                    <em>i.e.</em>
+                    <md>
+                        <mrow>t_n=\frac{a}{a+(p-a)\left(\frac{p-a}{1-a}\right)^{n-1}}.</mrow>
+                    </md>
+                    <md>
+                        <mrow>t_n=1-\epsilon',\text{ where }\epsilon'=\frac{(p-a)\left(\frac{p-a}{1-a}\right)^{n-1}}{a+(p-a)\left(\frac{p-a}{1-a}\right)^{n-1}}.</mrow>
+                    </md>
+                    <!-- Visible: t/x_1 ... h, x_1 ... /th . t/h, x_1 ... h, a over y_1y_2 ...;
+                         t, a over a + (p - a)((p - a)/(1 - a)); t 1 epsilon', where epsilon',
+                         (p - a)((p - a)/(1 - a)) over a + (p - a). The subscripts n, the
+                         exponents n - 1, the equals signs and the fraction bars are supplied
+                         from the working. -->
+                    <!-- page 194 (PDF 214) -->
+                    So that <m>t_n</m> approaches the limit unity as <m>n</m> increases, so long
+                    as <m>a</m> is not zero.
+                </p>
+            </statement>
+        </problem>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="ch17-art-3">
+        <title/>
+        <p>
+            The following is a common type of statistical
+            problem.<!-- Original: footnote 1, page 194 --><fn xml:id="ch17-fn-194-1">The substance of §§ <xref ref="ch17-art-3" text="custom">3</xref><ndash/><xref ref="ch17-art-7" text="custom">7</xref> has been printed in the <pubtitle>Journal of the Royal Statistical Society</pubtitle>, vol. lxxiv. p. 323 (February 1911).</fn>
+            We are given a series of measurements, or observations, or estimates of the true
+            value of a given quantity; and we wish to determine what function of these
+            measurements will yield us the <em>most probable</em> value of the quantity, on the
+            basis of this evidence.
+            The problem is not determinate unless we have some good ground for making an
+            assumption as to how likely we are in each case to make errors of given magnitudes.
+            But such an assumption, with or without justification, is frequently made.
+        </p>
+        <p>
+            The functions of the original measurements which we commonly employ, in order to
+            yield us approximations to the most probable value of the quantity measured, are the
+            various kinds of means or averages<mdash/>the arithmetic mean, for example, or the
+            median.
+            The relation, which we assume, between errors of different magnitudes and the
+            probabilities that we have made errors of those magnitudes, is called a
+            <term>law of error</term>.
+            Corresponding to each law of error which we might assume, there is some function of
+            the measurements which represents the most probable value of the quantity.
+            The object of the following paragraphs is to discover what laws of error, if we
+            assume them, correspond to each of the simple types of average, and to discover this
+            by means of a systematic method.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="ch17-art-4">
+        <title/>
+        <p>
+            Let us assume that the real value of the quantity is either <m>b_1</m>,
+            .<nbsp/>.<nbsp/>. <m>b_r</m> .<nbsp/>.<nbsp/>. <m>b_n</m>, and let <m>a_r</m>
+            represent the conclusion that the value is, in fact, <m>b_r</m>.
+            Further let <m>x_r</m> represent the evidence that a measurement has been made of
+            magnitude <m>y_r</m>.
+        </p>
+        <p>
+            If a measurement <m>y_p</m> has been made, what is the probability that the real
+            value is <m>b_s</m>?
+            The application of the theorem of inverse probability yields the following result:
+            <md>
+                <mrow>a_s/x_ph=\frac{x_p/a_sh\cdot a_s/h}{\sum\limits_{r=1}^{r=n}x_p/a_rh\cdot a_r/h}</mrow>
+            </md>
+            (the number of possible values of the quantity being <m>n</m>), where <m>h</m>
+            stands for any other relevant evidence which we may have, in addition to the fact
+            that a measurement <m>x_p</m> has been made.
+        </p>
+        <p>
+            Next, let us suppose that a number of measurements <m>y_1\dots y_m</m>
+            <!-- page 195 (PDF 215) -->
+            have been made: what is now the probability that the real value is <m>b_s</m>?
+            We require the value of <m>a_s/x_1x_2\dots x_mh</m>.
+            As before,
+            <md>
+                <mrow>a_s/x_1x_2\dots x_mh=\frac{x_1\dots x_m/a_sh\cdot a_s/h}{\sum\limits_{r=1}^{r=n}x_1\dots x_m/a_rh\cdot a_r/h}.</mrow>
+            </md>
+            <!-- Faint: the equals sign, the subscripts m, s, r and the limits of the sum are
+                 not visible (487 dpi); only a 1 under the sum shows in the page image. They are
+                 supplied from the display on PDF 214 and the sentence before. -->
+        </p>
+        <p>
+            At this point we must introduce the simplifying assumption that, if we knew the real
+            value of the quantity, the different measurements of it would be
+            <em>independent</em>, in the sense that a knowledge of what errors have actually been
+            made in some of the measurements would not affect in any way our estimate of what
+            errors are likely to be made in the others.
+            We assume, in fact, that <m>x_r/x_p\dots x_sa_rh=x_r/a_rh</m>.
+            This assumption is exceedingly important.
+            It is tantamount to the assumption that our law of error is unchanged throughout the
+            series of observations in question.
+            The general evidence <m>h</m>, that is to say, which justifies our assumption of the
+            particular law of error which we do assume, is of such a character that a knowledge
+            of the actual errors made in a number of measurements, not more numerous than those
+            in question, are absolutely or approximately irrelevant to the question of what form
+            of law we ought to assume.
+            The law of error which we assume will be based, presumably, on an experience of the
+            relative frequency with which errors of different magnitudes have been made under
+            analogous circumstances in the past.
+            The above assumption will <em>not</em> be justified if the additional experience,
+            which a knowledge of the errors in the new measurements would supply, is sufficiently
+            comprehensive, relatively to our former experience, to be capable of modifying our
+            assumption as to the shape of the law of error, or if it suggests that the
+            circumstances, in which the measurements are being carried out, are not so closely
+            analogous as was originally supposed.
+        </p>
+        <p>
+            With this assumption, <em>i.e.</em> that <m>x_1</m>, etc., are independent of one
+            another relatively to evidence <m>a_rh</m>, etc., it follows from the ordinary rule
+            for the multiplication of independent probabilities that
+            <md>
+                <mrow>x_1\dots x_m/a_sh=\prod_{q=1}^{q=m}x_q/a_sh.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>a_s/x_1x_2\dots x_mh=\frac{a_s/h\cdot\prod\limits_{q=1}^{q=m}x_q/a_sh}{\sum\limits_{r=1}^{r=n}\left\{\prod\limits_{q=1}^{q=m}x_q/a_rh\cdot a_r/h\right\}}.</mrow>
+            </md>
+            <!-- Faint (590 dpi): the equals signs, the subscripts and the limits are not
+                 visible, except a 1 under each product and under the sum; the limits are
+                 supplied as on PDF 216 (q = 1 to q = m) and PDF 214 (r = 1 to r = n). The
+                 tall brackets in the denominator show only as two vertical strokes; written
+                 as braces. -->
+        </p>
+        <!-- page 196 (PDF 216) -->
+        <p>
+            The <em>most probable</em> value of the quantity under measurement, given the
+            <m>m</m> measurements <m>y_1</m>, etc.<mdash/>which is our
+            <foreign xml:lang="la">quaesitum</foreign><mdash/>is therefore that value which
+            makes the above expression a maximum.
+            Since the denominator is the same for all values of <m>b_s</m>, we must find the
+            value which makes the numerator a maximum.
+            Let us assume that <m>a_1/h=a_2/h=\dots=a_n/h</m>.
+            We assume, that is to say, that we have no reason
+            <foreign xml:lang="la">à priori</foreign> (<em>i.e.</em> before any measurements have
+            been made) for thinking any one of the possible values of the quantity more likely
+            than any other.
+            We require, therefore, the value of <m>b_s</m>, which makes the expression
+            <m>\prod\limits_{q=1}^{q=m}x_q/a_sh</m> a maximum.
+            Let us denote this value by <m>y</m>.
+        </p>
+        <p>
+            We can make no further progress without a further assumption.
+            Let us assume that <m>x_q/a_sh</m><mdash/>namely, the probability of a measurement
+            <m>y_q</m> assuming the real value to be <m>b_s</m><mdash/>is an algebraic function
+            <m>f</m> of <m>y_q</m> and <m>b_s</m>, the same function for all values of
+            <m>y_q</m> and <m>b_s</m> within the limits of the
+            problem.<!-- Original: footnote 1, page 196 --><fn xml:id="ch17-fn-196-1">Gauss, in obtaining the normal law of error, made, in effect, the more special assumption that <m>x_q/a_sh</m> is a function of <m>e_q</m> only, where <m>e_q</m> is the error and <m>e_q=b_s-y_q</m>. We shall find in the sequel that all symmetrical laws of error, such that positive and negative errors of the same absolute magnitude are equally likely, satisfy this condition<mdash/>the normal law, for example, and the simplest median law. But other laws, such as those which lead to the geometric mean, do not satisfy it.</fn>
+            We assume, that is to say, <m>x_q/a_sh=f(y_q,b_s)</m>, and we have to find the value
+            of <m>b_s</m>, namely <m>y</m>, which makes <m>\prod\limits_{q=1}^{q=m}f(y_q,y)</m> a
+            maximum.
+            Equating to zero the differential coefficient of this expression with respect to
+            <m>y</m>, we have
+            <m>\sum\limits_{q=1}^{q=m}\dfrac{f'(y_q,y)}{f(y_q,y)}=0</m>,<!-- Original: footnote 2, page 196 --><fn xml:id="ch17-fn-196-2">Since none of the measurements actually made can be impossible, none of the expressions <m>f(y_q,y)</m> can vanish.</fn>
+            where <m>f'=\dfrac{df}{dy}</m>.
+            This equation may be written for brevity in the form
+            <m>\sum\dfrac{f'_q}{f_q}=0</m>.
+        </p>
+        <p>
+            If we solve this equation for <m>y</m>, the result gives us the value of the quantity
+            under observation, which is most probable relatively to the measurements we have
+            made.
+        </p>
+        <p>
+            The act of differentiation assumes that the possible values of <m>y</m> are so
+            numerous and so uniformly distributed within the range in question, that we may,
+            without sensible error, regard them as continuous.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="ch17-art-5">
+        <title/>
+        <p>
+            This completes the <em>prolegomena</em> of the inquiry.
+            We are
+            <!-- page 197 (PDF 217) -->
+            now in a position to discover what laws of error correspond to given assumptions
+            respecting the algebraic relation between the measurements and the most probable
+            value of the quantity, and <foreign xml:lang="la">vice versa</foreign>.
+            For the law of error determines the form of <m>f(y_q,y)</m>.
+            And the form of <m>f(y_q,y)</m> determines the algebraic relation
+            <m>\sum\dfrac{f'_q}{f_q}=0</m> between the measurements and the most probable value.
+            It may be well to repeat that <m>f(y_q,y)</m> denotes the probability to us that an
+            observer will make a measurement <m>y_q</m> in observing a quantity whose true value
+            we know to be <m>y</m>.
+            A law of error tells us what this probability is for all possible values of
+            <m>y_q</m> and <m>y</m> within the limits of the problem.
+            <!-- The subscripts q on this page are faint; the relation sign of the sum is
+                 barely visible. -->
+        </p>
+
+        <!-- Original: (i.) -->
+        <problem xml:id="ch17-prob-i">
+            <title>i</title>
+            <statement>
+                <p>
+                    If the most probable value of the quantity is equal to the arithmetic mean
+                    of the measurements, what law of error does this imply?
+                </p>
+            </statement>
+        </problem>
+        <p>
+            <md>
+                <mrow>\sum\frac{f'_q}{f_q}=0\text{ must be equivalent to }\sum(y-y_q)=0,\text{ since the}</mrow>
+                <mrow>\text{most probable value }y\text{ must equal }\frac{1}{m}\sum_{q=1}^{q=m}y_q.</mrow>
+            </md>
+            <md>
+                <mrow>\therefore\frac{f'_q}{f_q}=\phi''(y)(y-y_q)\text{ where }\phi''(y)\text{ is some function which}</mrow>
+                <mrow>\text{is not zero and is independent of }y_q.</mrow>
+            </md>
+            Integrating,
+            <md>
+                <mrow>\log f_q \amp =\int\phi''(y)(y-y_q)dy+\psi(y_q)\text{ where }\psi(y_q)\text{ is some function}</mrow>
+                <mrow>\amp \phantom{{}={}}\text{independent of }y.</mrow>
+                <mrow>\amp =\phi'(y)(y-y_q)-\phi(y)+\psi(y_q).</mrow>
+            </md>
+            So that
+            <md>
+                <mrow>f_q=e^{\phi'(y)(y-y_q)-\phi(y)+\psi(y_q)}.</mrow>
+            </md>
+            <!-- These displays are faint: the equals signs of the first line, of log f_q and
+                 of the last two lines, the plus before psi and most subscripts q are not
+                 visible; the limits of the sum show as marks above and below. The exponent of
+                 the last display is barely visible and is read from the line above it and from
+                 (5) of section 7 (PDF 224). -->
+        </p>
+        <p>
+            Any law of error of this type, therefore, leads to the arithmetic mean of the
+            measurements as the most probable value of the quantity measured.
+        </p>
+        <p>
+            If we put <m>\phi(y)=-k^2y^2</m> and <m>\psi(y_q)=-k^2y_q^2+\log A</m>, we obtain
+            <m>f_q=Ae^{-k^2(y-y_q)^2}</m>, the form normally assumed.
+            <!-- Faint: the equals signs and the exponent of f_q are barely visible; read with
+                 (3) of section 7 (PDF 224). -->
+        </p>
+        <p>
+            <m>=Ae^{-k^2z_q^2}</m>, where <m>z_q</m> is the absolute magnitude of the error in
+            the measurement <m>y_q</m>.
+        </p>
+        <p>
+            This is, clearly, only one amongst a number of possible solutions.
+            But with one additional assumption we can prove that this is the only law of error
+            which leads to the arithmetic mean.
+            <!-- page 198 (PDF 218) -->
+            Let us assume that negative and positive errors of the same absolute amount are
+            equally likely.
+        </p>
+        <p>
+            In this case <m>f_q</m> must be of the form <m>Be^{\theta(y-y_q)^2}</m>,
+            <md>
+                <mrow>\therefore\phi'(y)(y-y_q)-\phi(y)+\psi(y_q)=\theta(y-y_q)^2.</mrow>
+            </md>
+            Differentiating with respect to <m>y</m>,
+            <md>
+                <mrow>\phi''(y)=2\frac{d}{d(y-y_q)^2}\theta(y-y_q)^2.</mrow>
+            </md>
+            But <m>\phi''(y)</m> is, by hypothesis, independent of <m>y_q</m>.
+            <md>
+                <mrow>\therefore\frac{d}{d(y-y_q)^2}\theta(y-y_q)^2=-k^2\text{ where }k\text{ is constant; integrating,}</mrow>
+            </md>
+            <m>\theta(y-y_q)^2=-k^2(y-y_q)^2+\log C</m> and we have
+            <m>f_q=Ae^{-k^2(y-y_q)^2}</m> (where <m>A=BC</m>).
+        </p>
+
+        <!-- Original: (ii.) -->
+        <problem xml:id="ch17-prob-ii">
+            <title>ii</title>
+            <statement>
+                <p>
+                    What is the law of error, if the geometric mean of the measurements leads to
+                    the most probable value of the quantity?
+                </p>
+            </statement>
+        </problem>
+        <p>
+            In this case <m>\sum\dfrac{f'_q}{f_q}=0</m> must be equivalent to
+            <m>\prod\limits_{q=1}^{q=m}y_q=y^m</m>, <em>i.e.</em> to
+            <md>
+                <mrow>\sum\log\frac{y_q}{y}=0.</mrow>
+            </md>
+            Proceeding as before, we find that the law of error is
+            <md>
+                <mrow>f_q=Ae^{\phi'(y)\log\frac{y_q}{y}+\int\frac{\phi'(y)}{y}dy+\psi(y_q)}.</mrow>
+            </md>
+            There is no solution of this which satisfies the condition that negative and
+            positive errors of the same absolute magnitude are equally likely.
+            For we must have
+            <md>
+                <mrow>\phi'(y)\log\frac{y_q}{y}+\int\frac{\phi'(y)}{y}dy+\psi(y_q)=\phi(y-y_q)^2</mrow>
+                <mrow>\text{or }\phi''(y)\log\frac{y_q}{y}=\frac{d}{dy}\phi(y-y_q)^2,</mrow>
+            </md>
+            <!-- The function on the right of both lines is printed as phi (looped, the same
+                 letter as in phi'(y); zoomed at 1000 dpi), not as the theta of the
+                 corresponding step for the arithmetic mean above. Kept as printed. -->
+            which is impossible.
+        </p>
+        <p>
+            The simplest law of error, which leads to the geometric mean, seems to be obtained
+            by putting <m>\phi'(y)=-ky</m>, <m>\psi(y_q)=0</m>.
+            This gives <m>f_q=A\left(\dfrac{y}{y_q}\right)^{ky}e^{-ky}</m>.
+            <!-- The minus sign of -ky and the equals signs are faint. -->
+        </p>
+        <p>
+            A law of error, which leads to the geometric mean of the observations as the most
+            probable value of the quantity, has been previously discussed by Sir Donald McAlister
+            (<pubtitle>Proceedings of the Royal Society</pubtitle>, vol. xxix. (1879) p. 365).
+            His investigation depends upon the obvious fact that, if the geometric mean of the
+            <!-- page 199 (PDF 219) -->
+            observations yields the most probable value of the quantity, the arithmetic mean of
+            the logarithms of the observations must yield the most probable value of the
+            logarithm of the quantity.
+            Hence, if we suppose that the logarithms of the observations obey the normal law of
+            error (which leads to their arithmetic mean as the most probable value of the
+            logarithms of the quantity), we can by substitution find a law of error for the
+            observations themselves which must lead to the geometric mean of them as the most
+            probable value of the quantity itself.
+        </p>
+        <p>
+            If, as before, the observations are denoted by <m>y_q</m>, etc., and the quantity by
+            <m>y</m>, let their logarithms be denoted by <m>l_q</m>, etc., and by <m>l</m>.
+            Then, if <m>l_q</m>, etc., obey the normal law of error,
+            <m>f(l_q,l)=Ae^{-k^2(l_q-l)^2}</m>.
+            Hence the law of error for <m>y_q</m>, etc., is determined by
+            <md>
+                <mrow>f(y_q,y) \amp =Ae^{-k^2(\log y_q-\log y)^2}</mrow>
+                <mrow>\amp =Ae^{-k^2\left(\log\frac{y_q}{y}\right)^2}.</mrow>
+            </md>
+            <!-- Faint: the equals signs, the k^2 of both exponents (only the 2 shows) and the
+                 subscripts are supplied from f(l_q,l) in the line above. -->
+            and the most probable value of <m>y</m> must, clearly, be the geometric mean of
+            <m>y_q</m>, etc.
+        </p>
+        <p>
+            This is the law of error which was arrived at by Sir Donald McAlister.
+            It can easily be shown that it is a special case of the generalised form which I
+            have given above of all laws of error leading to the geometric mean.
+            For if we put <m>\psi(y_q)=-k^2(\log y_q)^2</m>, and <m>\phi'(y)=2k^2\log y</m>, we
+            have
+            <md>
+                <mrow>f_q \amp =Ae^{2k^2\log y\log\frac{y_q}{y}+\int\frac{2k^2\log y}{y}dy-k^2(\log y_q)^2}</mrow>
+                <mrow>\amp =Ae^{2k^2\log y\log y_q-2k^2(\log y)^2+k^2(\log y)^2-k^2(\log y_q)^2}</mrow>
+                <mrow>\amp =Ae^{-k^2\left(\log\frac{y_q}{y}\right)^2}.</mrow>
+            </md>
+            <!-- Very faint (487 dpi): only fragments of the exponents show (2 log y log y_q/y,
+                 an integral of 2 log y over y, 2(log y_q)^2; 2 log y log, 2(log y)^2 +
+                 2(log y)^2, (log y_q)^2; 2(log y_q/y)^2). The k's, the signs and the
+                 subscripts are supplied from the general form of (ii.) with the stated phi'
+                 and psi, which gives exactly these terms. -->
+        </p>
+        <p>
+            A similar result has been obtained by Professor J. C.
+            Kapteyn.<!-- Original: footnote 1, page 199 --><fn xml:id="ch17-fn-199-1"><pubtitle>Skew Frequency Curves</pubtitle>, p. 22, published by the Astronomical Laboratory at Groningen (1903).<!-- The footnote is very faint; the words and the date are read with the library's OCR ("Groninyen (l'.M>:{)"). --></fn>
+            But he is investigating frequency curves, not laws of error, and this result is
+            merely incidental to his main discussion.
+            His method, however, is not unlike a more generalised form of Sir Donald
+            McAlister's.
+            In order to discover the frequency curve of certain quantities <m>y</m>, he supposes
+            that there are certain other quantities <m>z</m>, functions of the quantities
+            <m>y</m>, which are given by <m>z=F(y)</m>, and that the frequency curve of these
+            quantities <m>z</m> is <em>normal</em>.
+            By this device he is enabled in the investigation of a type of skew frequency curve,
+            which is likely to be met with often, to utilise certain statistical constants
+            corresponding to
+            <!-- page 200 (PDF 220) -->
+            those which have been already calculated for the normal curve.
+        </p>
+        <p>
+            In fact the main advantage both of Sir Donald McAlister's law of error and of
+            Professor Kapteyn's frequency curves lies in the possibility of adapting without
+            much trouble to unsymmetrical phenomena numerous expressions which have been already
+            calculated for the normal law of error and the normal curve of
+            frequency.<!-- Original: footnote 1, page 200 --><fn xml:id="ch17-fn-200-1">It may be added that Professor Kapteyn's monograph brings forward considerations which would be extremely valuable in determining the types of phenomena to which geometric laws of error are likely to be applicable.</fn>
+        </p>
+        <p>
+            This method of proceeding from arithmetic to geometric laws of error is clearly
+            capable of generalisation.
+            We have dealt with the geometric law which can be derived from the normal arithmetic
+            law.
+            Similarly if we start from the simplest geometric law of error, namely,
+            <m>f_q=A\left(\dfrac{y}{y_q}\right)^{k^2y}e^{-k^2y}</m>, we can easily find, by
+            writing <m>\log y=l</m> and <m>\log y_q=l_q</m>, the corresponding arithmetic law,
+            namely, <m>f_q=Ae^{k^2e^l(l-l_q)-k^2e^l}</m>, which is obtained from the generalised
+            arithmetic law by putting <m>\phi(l)=k^2e^l</m> and <m>\psi(l_q)=0</m>.
+            And, in general, corresponding to the arithmetic law
+            <md>
+                <mrow>f_q=Ae^{\phi'(y)(y-y_q)-\phi(y)+\psi(y_q)},</mrow>
+            </md>
+            we have the geometric law
+            <md>
+                <mrow>f_q=Ae^{\phi_1'(z)\log\frac{z_q}{z}+\int\frac{\phi_1'(z)}{z}dz+\psi_1(z_q)},</mrow>
+            </md>
+            <!-- Faint: the z's and the fraction z_q over z are barely visible; read with the
+                 line below, which is clear. -->
+            where
+            <md>
+                <mrow>y=\log z,\ y_q=\log z_q,\ \int\frac{\phi_1'(z)}{z}dz=\phi(\log z)\text{ and }\psi_1(z_q)=\psi(\log z_q).</mrow>
+            </md>
+        </p>
+
+        <!-- Original: (iii.) -->
+        <problem xml:id="ch17-prob-iii">
+            <title>iii</title>
+            <statement>
+                <p>
+                    What law of error does the harmonic mean imply?
+                </p>
+            </statement>
+        </problem>
+        <p>
+            In this case, <m>\sum\dfrac{f'_q}{f_q}=0</m> must be equivalent to
+            <m>\sum\left(\dfrac{1}{y_q}-\dfrac{1}{y}\right)=0</m>.
+        </p>
+        <p>
+            Proceeding as before, we find that
+            <m>f_q=Ae^{\phi'(y)\left[\frac{1}{y_q}-\frac{1}{y}\right]-\int\frac{\phi'(y)}{y^2}dy+\psi(y_q)}</m>.
+            A simple form of this is obtained by putting <m>\phi'(y)=-k^2y^2</m> and
+            <m>\psi(y_q)=-k^2y_q</m>.
+            Then <m>f_q=Ae^{-\frac{k^2}{y_q}(y-y_q)^2}=Ae^{-\frac{k^2z_q^2}{y_q}}</m>.
+            <!-- Faint: the minus sign before the first k^2/y_q is not visible (847 dpi); it is
+                 supplied from the second exponent, where it shows, and from (11) of section 7.
+                 The exponent of the first f_q is small and faint; read at 590 dpi. -->
+            With this law, positive and negative errors of the same absolute magnitude are not
+            equally likely.
+        </p>
+
+        <!-- Original: (iv.) -->
+        <problem xml:id="ch17-prob-iv">
+            <title>iv</title>
+            <statement>
+                <p>
+                    If the most probable value of the quantity is equal to the median of the
+                    measurements, what is the law of error?
+                </p>
+            </statement>
+        </problem>
+        <p>
+            The <term>median</term> is usually defined as the measurement which
+            <!-- page 201 (PDF 221) -->
+            occupies the middle position when the measurements are ranged in order of
+            magnitude.
+            If the number of measurements <m>m</m> is odd, the most probable value of the
+            quantity is the <m>\dfrac{m+1}{2}</m>th, and, if the number is even, all values
+            between the <m>\dfrac{m}{2}</m>th and the <m>\left(\dfrac{m}{2}+1\right)</m>th are
+            equally probable amongst themselves and more probable than any other.
+            For the present purpose, however, it is necessary to make use of another property of
+            the median, which was known to Fechner (who first introduced the median into use) but
+            which seldom receives as much attention as it deserves.
+            <em>If <m>y</m> is the median of a number of magnitudes, the sum of the absolute
+            differences</em> (i.e. <em>the difference always reckoned positive</em>)
+            <em>between <m>y</m> and each of the magnitudes is a minimum.</em>
+            <!-- The statement is in italic, with "(i.e." upright. -->
+            The median <m>y</m> of <m>y_1\,y_2\dots y_m</m> is found, that is to say, by making
+            <m>\sum\limits_1|y_q-y|</m> a minimum where <m>|y_q-y|</m> is the difference always
+            reckoned positive between <m>y_q</m> and <m>y</m>.
+            <!-- The sum shows a 1 below and nothing above; the bars of the second |y_q - y|
+                 are faint and are read from the first. -->
+        </p>
+        <p>
+            We can now return to the investigation of the law of error corresponding to the
+            median.
+        </p>
+        <p>
+            Write <m>|y-y_q|=z_q</m>.
+            Then since <m>\sum z_q</m> is to be a minimum we must have
+            <m>\sum\dfrac{y-y_q}{z_q}=0</m>.
+            Whence, proceeding as before, we have
+            <md>
+                <mrow>f_q=Ae^{\int\frac{y-y_q}{z_q}\phi''(y)dy+\psi(y_q)}.</mrow>
+            </md>
+            <!-- Very faint (650-1500 dpi). In "Write |y - y_q| = z_q" only y - y and z show;
+                 the bars, the subscript q and the equals sign are supplied (z_q is "the
+                 absolute amount of the error always reckoned positive" below). In the display
+                 only f, Ae, an integral sign, a fraction bar, phi(.), a plus sign and psi( )
+                 show; the rest is supplied from the working (the next display puts
+                 phi''(y) = -k^2) and from the corresponding laws of sections 4-5. The general
+                 form (12) of section 7 is printed with phi(y)(y - y_q)/z_q in the exponent and
+                 no integral sign. -->
+            The simplest case of this is obtained by putting
+            <md>
+                <mrow>\phi''(y)=-k^2,</mrow>
+                <mrow>\psi(y_q)=\frac{y-y_q}{z_q}k^2y_q.</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>f_q=Ae^{-k^2\frac{(y-y_q)^2}{z_q}}=Ae^{-k^2z_q}.</mrow>
+            </md>
+            <!-- Very faint (780 dpi): only f, A e, a 2 in the first exponent, A e and a 2 in the
+                 second show; the exponents are supplied from the two lines above and from (4)
+                 of section 7, f_q = Ae^{-k^2 z_q}. -->
+        </p>
+        <p>
+            This satisfies the additional condition that positive and negative errors of equal
+            magnitude are equally likely.
+            Thus in this important respect the median is as satisfactory as the arithmetic mean,
+            and the law of error which leads to it is as simple.
+            It also resembles the normal law in that it is a function of the error
+            <em>only</em>, and not of the magnitude of the measurement as well.
+        </p>
+        <p>
+            The median law of error, <m>f_q=Ae^{-k^2z_q}</m>, where <m>z_q</m> is the absolute
+            amount of the error always reckoned positive, is of some historical
+            <!-- The formula and z_q are very faint (650 dpi); read with (4) of section 7. -->
+            <!-- page 202 (PDF 222) -->
+            interest, because it was the earliest law of error to be formulated.
+            The first attempt to bring the doctrine of averages into definite relation with the
+            theory of probability and with laws of error was published by Laplace in 1774 in a
+            memoir <q><foreign xml:lang="fr">sur la probabilité des causes par les
+            événemens.</foreign></q><!-- Original: footnote 1, page 202 --><fn xml:id="ch17-fn-202-1"><pubtitle>Mémoires présentés à l'Académie des Sciences</pubtitle>, vol. vi.</fn>
+            This memoir was not subsequently incorporated in his
+            <pubtitle>Théorie analytique</pubtitle>, and does not represent his more mature view.
+            In the <pubtitle>Théorie</pubtitle> he drops altogether the law tentatively adopted
+            in the memoir, and lays down the main lines of investigation for the next hundred
+            years by the introduction of the <em>normal</em> law of error.
+            The popularity of the normal law, with the arithmetic mean and the method of least
+            squares as its corollaries, has been very largely due to its overwhelming
+            advantages, in comparison with all other laws of error, for the purposes of
+            mathematical development and manipulation.
+            And in addition to these technical advantages, it is probably applicable as a first
+            approximation to a larger and more manageable group of phenomena than any other
+            single law.
+            So powerful a hold indeed did the normal law obtain on the minds of statisticians,
+            that until quite recent times only a few pioneers have seriously considered the
+            possibility of preferring in certain circumstances other means to the arithmetic and
+            other laws of error to the normal.
+            Laplace's earlier memoir fell, therefore, out of remembrance.
+            But it remains interesting, if only for the fact that a law of error there makes its
+            appearance for the first time.
+        </p>
+        <p>
+            Laplace sets himself the problem in a somewhat simplified form:
+            <q><foreign xml:lang="fr">Déterminer le milieu que l'on doit prendre entre trois
+            observations données d'un même phénomène.</foreign></q>
+            He begins by assuming a law of error <m>z=\phi(y)</m>, where <m>z</m> is the
+            probability of an error <m>y</m>; and finally, by means of a number of somewhat
+            arbitrary assumptions, arrives at the result
+            <m>\phi(z)=\dfrac{m}{2}e^{-my}</m>.
+            <!-- As printed: phi(z), although the law was introduced as z = phi(y). The minus
+                 sign of the exponent is faint. -->
+            If this formula is to follow from his arguments, <m>y</m> must denote the
+            <em>absolute</em> error, always taken positive.
+            It is not unlikely that Laplace was led to this result by considerations other than
+            those by which he attempts to justify it.
+        </p>
+        <p>
+            Laplace, however, did not notice that his law of error led to the median.
+            For, instead of finding the most probable value, which would have led him straight to
+            it, he seeks the <q><term>mean of error</term></q><mdash/>the value, that is to say,
+            which the true value is as likely
+            <!-- page 203 (PDF 223) -->
+            to fall short of as to exceed.
+            This value is, for the median law, laborious to find and awkward in the result.
+            Laplace works it out correctly for the case where the observations are no more than
+            three.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="ch17-art-6">
+        <title/>
+        <p>
+            I do not think that it is possible to find by this method a law of error which leads
+            to the mode.
+            But the following general formulae are easily obtained:
+        </p>
+
+        <!-- Original: (v.) -->
+        <proposition xml:id="ch17-prop-v">
+            <title>v</title>
+            <statement>
+                <p>
+                    If <m>\sum\theta(y_q,y)=0</m> is the law of relation between the measurements
+                    and the most probable value of the quantity, then the law of error
+                    <m>f(y_q,y)</m> is given by
+                    <m>f_q=Ae^{\int\theta(y_q,y)\phi''(y)dy+\psi(y_q)}</m>.
+                    Since <m>f_q</m> lies between 0 and 1,
+                    <m>\int\theta(y_q,y)\phi''(y)dy+\psi(y_q)+\log A</m> must be negative for all
+                    values of <m>y_q</m> and <m>y</m> that are physically possible: and, since the
+                    values of <m>y_q</m> are between them exhaustive,
+                    <md>
+                        <mrow>\sum Ae^{\int\theta(y_q,y)\phi''(y)dy+\psi(y_q)}=1,</mrow>
+                    </md>
+                    where the summation is for all terms that can be formed by giving <m>y_q</m>
+                    every value <foreign xml:lang="la">à priori</foreign> possible.
+                    <!-- Faint: the exponents of f_q and of the display show only theta( , ),
+                         phi( ), a plus sign and psi( ); they are read from the clear
+                         "theta(y_q,y)phi''(y)dy + psi(y_q)" on the next line and from (1) of
+                         section 7 (where the factors are printed in the other order). The equals
+                         signs and the plus before log A are supplied. -->
+                </p>
+            </statement>
+        </proposition>
+
+        <!-- Original: (vi.) -->
+        <proposition xml:id="ch17-prop-vi">
+            <title>vi</title>
+            <statement>
+                <p>
+                    The most general form of the law of error, when it is assumed that positive
+                    and negative errors of the same magnitude are equally probable, is
+                    <m>Ae^{-k^2f(y-y_q)^2}</m>, where the most probable value of the quantity is
+                    given by the equation
+                    <md>
+                        <mrow>\sum(y-y_q)f'(y-y_q)^2=0,\text{ where }f'(y-y_q)^2=\frac{d}{d(y-y_q)^2}f(y-y_q)^2.</mrow>
+                    </md>
+                    <!-- Faint: the minus signs, the subscripts q and the equals signs are
+                         supplied from (2) of section 7, where the same equation is clear. -->
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            The arithmetic mean is a special case of this obtained by putting
+            <m>f(y-y_q)^2=(y-y_q)^2</m>; and the median is a special case obtained by putting
+            <m>f(y-y_q)^2=+\sqrt{(y-y_q)^2}</m>.
+            <!-- The radical is printed short, before the bracket; it is read as covering
+                 (y - y_q)^2, which the median (|y - y_q|) requires. -->
+        </p>
+        <p>
+            We can obtain other special cases by putting
+            <md>
+                <mrow>f(y-y_q)^2=(y-y_q)^4,</mrow>
+            </md>
+            when the law of error is <m>Ae^{-k^2(y-y_q)^4}</m> and the most probable values are
+            the roots of <m>my^3-3y^2\sum y_q+3y\sum y_q^2-\sum y_q^3=0</m>; and by putting
+            <m>f(y-y_q)^2=\log(y-y_q)^2</m>, when the law of error is
+            <m>\dfrac{A}{(y-y_q)^{2k^2}}</m> and the most probable values the roots of
+            <m>\sum\dfrac{1}{y-y_q}=0</m>.
+            In all these cases the law is a function of the error only.
+            <!-- Faint (414-1300 dpi): in the display only f(y - y_q) and (y - y )^4 show; in
+                 the cubic only m y, 3y Sigma y, 3y Sigma y and Sigma y with the 0; in the log
+                 case f(y - y ), log(y - y ) and A over (y - y_q). The exponents, subscripts and
+                 signs are supplied from the stated substitutions (f = z^4 gives
+                 Sigma (y - y_q)^3 = 0, and f = log z^2 gives Sigma 1/(y - y_q) = 0).
+                 UNREADABLE: PDF 223, the exponent of (y - y_q) in A/(y - y_q)^{2k^2}: there is
+                 room for one, but nothing shows at 1300 dpi; 2k^2 is supplied from
+                 e^{-k^2 log (y - y_q)^2}. -->
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="ch17-art-7">
+        <title/>
+        <p>
+            These results may be summarised thus.
+            We have assumed:
+            <ol marker="(a)">
+                <li xml:id="ch17-assum-a">
+                    That we have no reason, before making measurements, for
+                    <!-- page 204 (PDF 224) -->
+                    supposing that the quantity we measure is more likely to have any one of its
+                    possible values than any other.
+                </li>
+                <li xml:id="ch17-assum-b">
+                    That the errors are independent, in the sense that a <em>knowledge</em> of how
+                    great an error has been made in one case does not affect our expectation of
+                    the probable magnitude of the error in the next.
+                </li>
+                <li xml:id="ch17-assum-c">
+                    That the probability of a measurement of given magnitude, when in addition to
+                    the <foreign xml:lang="la">à priori</foreign> evidence the real value of the
+                    quantity is supposed known, is an algebraic function of this given magnitude
+                    of the measurement and of the real value of the quantity.
+                </li>
+                <li xml:id="ch17-assum-d">
+                    That we may regard the series of possible values as continuous, without
+                    sensible error.
+                </li>
+                <li xml:id="ch17-assum-e">
+                    That the <foreign xml:lang="la">à priori</foreign> evidence permits us to
+                    assume a law of error of the type specified in
+                    <xref ref="ch17-assum-c" text="custom">(c)</xref>; <em>i.e.</em> that the
+                    algebraic function referred to in
+                    <xref ref="ch17-assum-c" text="custom">(c)</xref> is known to us
+                    <foreign xml:lang="la">à priori</foreign>.
+                </li>
+            </ol>
+        </p>
+        <p>
+            Subject to these assumptions, we have reached the following conclusions:
+            <ol marker="(1)">
+                <li xml:id="ch17-concl-1">
+                    <p>
+                        The most general form of the law of error is
+                        <md>
+                            <mrow>f_q=Ae^{\int\phi''(y)\theta(y_q,y)dy+\psi(y_q)}.</mrow>
+                        </md>
+                        leading to the equation <m>\sum\theta(y_q,y)=0</m>, connecting the most
+                        probable value and the actual measurements, where <m>y</m> is the most
+                        probable value and <m>y_q</m>, etc., the measurements.
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-2">
+                    <p>
+                        Assuming that positive and negative errors of the same absolute magnitude
+                        are equally likely, the most general form is
+                        <m>f_q=Ae^{-k^2f(y-y_q)^2}</m>, leading to the equation
+                        <m>\sum(y-y_q)f'(y-y_q)^2=0</m>, where <m>f'z=\dfrac{d}{dz}fz</m>.
+                        Of the special cases to which this form gives rise, the most interesting
+                        were
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-3">
+                    <p>
+                        <m>f_q=Ae^{-k^2(y-y_q)^2}=Ae^{-k^2z_q^2}</m>, where
+                        <m>z_q=|y-y_q|</m>, leading to the arithmetic mean of the measurements as
+                        the most probable value of the quantity; and
+                        <!-- The bars of |y - y_q| are faint: the page shows the spacing for
+                             them and z_q is "the absolute magnitude of the error" (PDF 217). -->
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-4">
+                    <p>
+                        <m>f_q=Ae^{-k^2z_q}</m>, leading to the median.
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-5">
+                    <p>
+                        The most general form leading to the arithmetic mean is
+                        <m>f_q=Ae^{\phi'(y)(y-y_q)-\phi(y)+\psi(y_q)}</m>, with the special cases
+                        <xref ref="ch17-concl-3" text="custom">(3)</xref>, and
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-6">
+                    <p>
+                        <m>f_q=Ae^{k^2e^y(y-y_q)-k^2e^y}</m>.
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-7">
+                    <p>
+                        The most general form leading to the geometric mean is
+                        <m>f_q=Ae^{\phi'(y)\log\frac{y_q}{y}+\int\frac{\phi'(y)}{y}dy+\psi(y_q)}</m>,
+                        with the special cases:
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-8">
+                    <!-- page 205 (PDF 225) -->
+                    <p>
+                        <m>f_q=A\left(\dfrac{y}{y_q}\right)^{k^2y}e^{-k^2y}</m>, and
+                        <!-- Very faint (650 dpi): only A, y over y, two 2's and "and" show; read
+                             as the simplest geometric law of PDF 220. -->
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-9">
+                    <p>
+                        <m>f_q=Ae^{-k^2\left(\log\frac{y_q}{y}\right)^2}</m>.
+                        <!-- Very faint: only f, Ae, a minus, (log ) and the exponent 2 show; read
+                             as McAlister's law of PDF 219. -->
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-10">
+                    <p>
+                        The most general form leading to the harmonic mean is
+                        <m>f_q=Ae^{\phi'(y)\left[\frac{1}{y_q}-\frac{1}{y}\right]-\int\frac{\phi'(y)}{y^2}+\psi(y_q)}</m>,
+                        with the special case
+                        <!-- As printed: no dy after the integral here, unlike the same law on
+                             PDF 220. -->
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-11">
+                    <p>
+                        <m>f_q=Ae^{-\frac{k^2}{y_q}(y-y_q)^2}=Ae^{-\frac{k^2z_q^2}{y_q}}</m>.
+                        <!-- Very faint (557 dpi): only f, Ae, (y - )^2 in the first exponent,
+                             Ae and 2 ... 2 in the second show; read as the harmonic law of
+                             PDF 220. -->
+                    </p>
+                </li>
+                <li xml:id="ch17-concl-12">
+                    <p>
+                        The most general form leading to the median is
+                        <md>
+                            <mrow>f_q=Ae^{\phi'(y)\frac{y-y_q}{z_q}+\psi(y_q)}.</mrow>
+                        </md>
+                        <!-- Faint (750 dpi): phi( ), the fraction (y - y_q) over z_q, a plus and
+                             psi( ) show. The prime on phi does not show; phi'(y) is written,
+                             the integral of phi''(y) times the constant (y - y_q)/z_q in the law
+                             of PDF 221. -->
+                        with the special case <xref ref="ch17-concl-4" text="custom">(4)</xref>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            In each of these expressions, <m>f_q</m> is the probability of a measurement
+            <m>y_q</m>, given that the true value is <m>y</m>.
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="ch17-art-8">
+        <title/>
+        <p>
+            The doctrine of Means and the allied theory of Least Squares comprise so extensive a
+            subject-matter that they cannot be adequately treated except in a volume primarily
+            devoted to them.
+            As, however, they are one of the important practical applications of the theory of
+            probability, I am unwilling to pass them by entirely; and the following discursive
+            observations, chiefly relating to the Normal Law of Error, will serve, taken in
+            conjunction with the paragraphs immediately preceding, to illustrate the connection
+            between the theories of this treatise and the general treatment of averages.
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="ch17-art-9">
+        <title/>
+        <p>
+            <em>The Claims of the Arithmetic Average.</em><mdash/>By definition the
+            <term>arithmetic average</term> of a number of quantities is nothing more than their
+            arithmetic sum divided by their number.
+            But the utility of an average generally consists in our supposed right to substitute,
+            in certain cases, this single measure for the varying measures of which it is a
+            function.
+            Sometimes this requires no justification; the word <q>average</q> is in these cases
+            used for the sake of shortness, and merely to summarise a set of facts: as, for
+            instance, when we say that the birth-rate in England is greater than the birth-rate
+            in France.
+        </p>
+        <p>
+            But there are other cases in which the average makes a more substantial claim to add
+            to our knowledge.
+            After a number of examiners of equal capacity have given varying marks to a candidate
+            for the same paper, it may be thought fair to allow the candidate the average of the
+            different marks allotted: and in general if several estimates of a magnitude have
+            been made,
+            <!-- page 206 (PDF 226) -->
+            between the accuracy of which we have no reason to discriminate, we often think it
+            reasonable to act as if the true magnitude were the average of the several
+            measurements.
+            Perhaps De Witt, in his report on Annuities to the States General in
+            1671,<!-- Original: footnote 1, page 206 --><fn xml:id="ch17-fn-206-1"><pubtitle>De vardye van de lif-renten na proportie van de losrenten.</pubtitle> The Hague, 1671.<!-- The word read "lif" shows no dot over the i at 1500 dpi (the Dutch spelling of the time is "lyf"); kept as it shows. --></fn>
+            was the first to use it scientifically.
+            But as Leibniz points out: <q>Our peasants have made use of it for a long time
+            according to their natural mathematics.
+            For example, when some inheritance or land is to be sold, they form three bodies of
+            appraisers; these bodies are called <foreign xml:lang="nds">Schurzen</foreign> in Low
+            Saxon, and each body makes an estimate of the property in question.
+            Suppose, then, that the first estimates its value to be 1000 crowns, the second,
+            1400, the third, 1500; the sum of these three estimates is taken, viz. 3900, and
+            because they were three bodies, the third, <em>i.e.</em> 1300, is taken as the mean
+            value asked for.
+            This is the axiom: <foreign xml:lang="la">aequalibus aequalia</foreign>, equal
+            suppositions must have equal
+            consideration.</q><!-- Original: footnote 2, page 206 --><fn xml:id="ch17-fn-206-2"><pubtitle>Nouveaux Essais</pubtitle>. Engl. transl. p. 540.</fn>
+        </p>
+        <p>
+            But this is a very inadequate axiom.
+            Equal suppositions would have equal consideration, if the three estimates had been
+            multiplied together instead of being added.
+            The truth is that at all times the arithmetic mean has had <em>simplicity</em> to
+            recommend it.
+            It is always easier to add than to multiply.
+            But simplicity is a dangerous criterion: <q><foreign xml:lang="fr">La nature,</foreign></q>
+            says Fresnel, <q><foreign xml:lang="fr">ne s'est pas embarassée des difficultés
+            d'analyse, elle n'a évité que la complication des moyens.</foreign></q>
+        </p>
+        <p>
+            With Laplace and Gauss there began a series of attempts to <em>prove</em> the worth of
+            the arithmetic mean.
+            It was discovered that its use involved the assumption of a particular type of law of
+            error for the <foreign xml:lang="la">à priori</foreign> probabilities of given errors.
+            It was also found that the assumption of this law led on to a more complicated rule,
+            known as the <term>Method of Least Squares</term>, for combining the results of
+            observations which contain more than one doubtful quantity.
+            In spite of a popular belief that, whilst the Arithmetic Mean is intuitively obvious,
+            the Method of Least Squares depends upon doubtful and arbitrary assumptions, it can be
+            demonstrated that the two stand and fall
+            together.<!-- Original: footnote 3, page 206 --><fn xml:id="ch17-fn-206-3">Venn (<pubtitle>Logic of Chance</pubtitle>, p. 40) thinks that the Normal Law of Error and the Method of Least Squares <q>are not only totally distinct things, but they have scarcely even any necessary connection with each other. The Law of Error is the statement of a physical fact. .<nbsp/>.<nbsp/>. The Method of Least Squares, on the other hand, is not a law at all in the scientific sense of the term. It is simply a rule or direction. .<nbsp/>.<nbsp/>.</q></fn>
+        </p>
+        <!-- page 207 (PDF 227) -->
+        <p>
+            The analytical theorems of Laplace and Gauss are complicated, but the special
+            assumptions upon which they are based are easily
+            stated.<!-- Original: footnote 1, page 207 --><fn xml:id="ch17-fn-207-1">For an account of the three principal methods of arriving at the Method of Least Squares and the Arithmetic Mean, see Ellis, <pubtitle>Least Squares</pubtitle>. Gauss's first method is in the <pubtitle>Theoria Motus</pubtitle>, and his second in the <pubtitle>Theoria Combinationis Observationum</pubtitle>. Laplace's investigations are in chap. iv. of the second Book of the <pubtitle>Théorie analytique</pubtitle>. Laplace's method was improved by Poisson in the <pubtitle>Connaissance des temps</pubtitle> for 1827 and 1832.<!-- The first and last lines of this footnote are very faint; "Ellis, Least Squares. Gauss's" and "Connaissance des temps" are read with the library's OCR and the visible letter shapes. --></fn>
+            Gauss supposes (<em>a</em>) that the probability of a given error is a function of the
+            error only and not also of the magnitude of the observation, (<em>b</em>) that the
+            errors are so small that their cubes and higher powers may be neglected.
+            Assumption (<em>a</em>) is
+            arbitrary,<!-- Original: footnote 2, page 207 --><fn xml:id="ch17-fn-207-2">It does not follow, as G. Hagen argues (<pubtitle>Grundzüge der Wahrscheinlichkeitsrechnung</pubtitle>, p. 29), that, because a larger error is less probable than a smaller, <em>therefore</em> the probability of a given error is a function of its magnitude only.<!-- The title is very faint here; it is read as on PDF 234, where it is clear. --></fn>
+            and Gauss did not state it explicitly.
+            These two assumptions, together with certain others, lead us to the result.
+            For let <m>\phi(z)</m> be the law of error where <m>z</m> is the error, and let us
+            assume, as it always is assumed in these proofs, that <m>\phi(z)</m> can be expanded
+            by Maclaurin's Theorem.
+            Then
+            <m>\phi(z)=\phi(0)+z\phi'(0)+\dfrac{z^2}{2!}\phi''(0)+\dfrac{z^3}{3!}\phi'''(0)+\dots</m><fn xml:id="ch17-corrected-1">The original prints <m>\phi(x)</m>, an apparent misprint. The law of error was just introduced as <m>\phi(z)</m>, and the expansion on the right is in powers of <m>z</m>.</fn>
+            <!-- The plus signs and the equals sign are faint. -->
+            It is also supposed that positive and negative errors are equally probable,
+            <em>i.e.</em> <m>\phi(z)=\phi(-z)</m>, so that <m>\phi'(0)</m> and
+            <m>\phi'''(0)</m> vanish.
+            Since we may neglect <m>z^4</m> in comparison with <m>z^2</m>,
+            <m>\phi(z)=\phi(0)+\frac{1}{2}z^2\phi''(0)</m>.
+            But (neglecting <m>z^4</m> and higher powers)
+            <m>a+bz^2=ae^{\frac{b}{a}z^2}</m>, so that <m>\phi(z)=ae^{\frac{b}{a}z^2}</m>.
+            <!-- Faint (696 dpi): the equals and plus signs and the exponents show only in part
+                 (a mark and a 2 above each e); the exponent b z^2/a is supplied from
+                 a + bz^2 = a(1 + (b/a)z^2), the approximation the sentence describes. -->
+        </p>
+        <p>
+            Gauss's proof looks much more complicated than this, but he obtains the form
+            <m>ae^{\frac{b}{a}z^2}</m> by neglecting higher powers of <m>z</m>, so that this
+            expression is really equivalent to <m>a+bz^2</m>.
+            <!-- Faint: the exponent shows only as a small a with marks above; read as in the
+                 line before. -->
+            By this approximation he has reduced all the possible laws to an equivalent
+            form.<!-- Original: footnote 3, page 207 --><fn xml:id="ch17-fn-207-3">This is pointed out by Bertrand, <pubtitle>Calcul des probabilités</pubtitle>, p. 267.</fn>
+            It is true, therefore, that the normal law of error is, to the second power of the
+            error, equivalent to any law of error, <em>which is a function of the error only, and
+            for which positive and negative errors are equally probable</em>.
+            Laplace also introduces assumptions equivalent to these.
+        </p>
+        <p>
+            While mathematicians have endeavoured to establish the normal law of error and the
+            arithmetic mean as a law of logic,
+            <!-- page 208 (PDF 228) -->
+            others have claimed for it the testimony of experience and have deemed it a law of
+            nature.<!-- Original: footnote 1, page 208 --><fn xml:id="ch17-fn-208-1">This is, of course, a very common point of view indeed. Cf. Bertrand, <foreign xml:lang="la">op. cit.</foreign> p. 183: <q><foreign xml:lang="fr">Malgré les objections précédentes, la formule de Gauss doit être adoptée. L'observation la confirme: cela doit suffire dans les applications.</foreign></q></fn>
+        </p>
+        <p>
+            That this cannot be so, is evident.
+            For suppose that <m>x_1x_2\dots x_n</m> are a set of observations of an unknown
+            quantity <m>x</m>.
+            Then, by this principle, <m>x=\dfrac{1}{n}\sum x_r</m> gives the most probable value
+            of <m>x</m>.
+            But suppose we had wished to determine <m>x^2</m>, our observations, assuming that we
+            can multiply correctly, would be <m>x_1^2</m>, <m>x_2^2\dots x_n^2</m>, and the most
+            probable value of <m>x^2=\dfrac{1}{n}\sum x_r^2</m>.
+            But <m>\left(\dfrac{1}{n}\sum x_r\right)^2\neq\dfrac{1}{n}\sum x_r^2</m>.
+            And in general, <m>\dfrac{1}{n}\sum f(x_r)\neq f\left(\dfrac{1}{n}\sum x_r\right)</m>.
+            <!-- The not-equal sign is printed in the old form, an equals sign crossed by a
+                 short vertical stroke; written \neq. -->
+            Nor is this a consideration which can safely be ignored in practice.
+            For our <q>observations</q> are often the result of some manipulation, and the
+            particular shape in which we get them is not necessarily fixed for us.
+            It is not easy to say what the <em>direct</em> observation is.
+            In particular if any such law of sensation, as that enunciated by Fechner, is true
+            (<em>i.e.</em> that sensation varies as the logarithm of the stimulus), the
+            arithmetic mean must break down as a <em>practical</em> rule in all cases where human
+            sensation is part of the instrument by means of which the observations are
+            recorded.<!-- Original: footnote 2, page 208 --><fn xml:id="ch17-fn-208-2">This was noticed by Galton.</fn>
+        </p>
+        <p>
+            Apart, however, from theoretical refutations, statisticians now recognise that the
+            arithmetic mean and the normal law of error can only be applied to certain special
+            classes of phenomena.
+            Quetelet<!-- Original: footnote 3, page 208 --><fn xml:id="ch17-fn-208-3">E.g. <pubtitle>Letters on the Theory of Probabilities</pubtitle>, p. 114.</fn>
+            was, I think, the first to point this out.
+            In England, Galton drew attention to the fact many years ago, and Professor
+            Pearson<!-- Original: footnote 4, page 208 --><fn xml:id="ch17-fn-208-4">On <q>Errors of Judgment, etc.,</q> <pubtitle>Phil. Trans.</pubtitle> A, vol. cxcviii. pp. 235<ndash/>299. The following quotation is from his memoir <pubtitle>On the General Theory of Skew Correlation and Nonlinear Regression</pubtitle>, where further references are given.</fn>
+            has shown <q>that the Gaussian-Laplace normal distribution is very far from being a
+            general law of frequency distribution either for errors of observation or for the
+            distribution of deviations from type such as occur in organic populations.
+            .<nbsp/>.<nbsp/>. It is not even approximately correct, for example, in the
+            distribution of barometric variations, of grades of fertility and incidence of
+            disease.</q>
+        </p>
+        <!-- page 209 (PDF 229) -->
+        <p>
+            The Arithmetic Mean occupies, therefore, no unique position: and it is worth while,
+            from the point of view of probability, to discuss the properties of other possible
+            means and laws of error, as, for example, on the lines indicated in the earlier part
+            of this chapter.
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="ch17-art-10">
+        <title/>
+        <p>
+            <em>The Method of Least Squares.</em><mdash/>The problem, to which this method is
+            applied, is no more than the application of the same considerations, as those which
+            we have just been discussing, to cases where the relation between the observed
+            measurements and the quantity whose most probable value we require, involves more
+            than one unknown.
+            <!-- The dash after the heading is faint (the library's OCR reads "Squares. — The");
+                 it is kept, as after the headings of sections 9, 11 and 12. -->
+        </p>
+        <p>
+            Owing to the surprising character of its conclusions, if they could be accepted as
+            universally valid, and to the obscurity of the mathematical fabric that has been
+            reared on and about it, this method has been surrounded by an unnecessary air of
+            mystery.
+            It is true that in recent times scepticism has grown at the expense of mystery.
+            It is also true that just views have been held by individuals for sixty years past,
+            notably by Leslie Ellis.
+            But the old mistakes are not always corrected in the current text-books, and even so
+            useful and generally used a treatise on Least Squares, as Professor Mansfield
+            Merriman's, opens with a series of very fallacious statements.
+            <!-- The mark after "Merriman's" shows as a full stop; read as a comma, whose tail
+                 this copy often loses ("opens" follows in lower case). -->
+        </p>
+        <p>
+            The controversial side of the Method of Least Squares is purely logical; in the later
+            developments there is much elaborate mathematics of whose correctness no one is in
+            doubt.
+            What it is important to state with the utmost possible clearness is the precise
+            assumptions on which the mathematics is based; when these assumptions have been set
+            forth, it remains to determine their applicability in particular cases.
+        </p>
+        <p>
+            In dealing with averages we supposed ourselves to be presented with a number of
+            direct observations of some quantity which it is desired to determine.
+            But it is obvious that direct observations will be in many cases either impracticable
+            or inconvenient; and our natural course will be to measure certain other quantities
+            which we know to bear fixed and invariable relations to the unknowns we wish to
+            determine.
+            In surveying, for instance, or in astronomy, we constantly prefer to take
+            measurements of angles or distances in which we are not interested for their own
+            sakes, but which bear known geometrical relationships to the set of ultimate
+            unknowns.
+        </p>
+        <!-- page 210 (PDF 230) -->
+        <p>
+            If we wish to determine the most probable values of a set of unknowns <m>x_1</m>,
+            <m>x_2</m>, <m>x_3\dots x_r</m>, instead of obtaining a number of sets of direct
+            observations of each, we may obtain a number of equations of observation of the
+            following type:
+            <md>
+                <mrow>a_1x_1+a_2x_2+\dots+a_rx_r \amp =V_1,</mrow>
+                <mrow>b_1x_1+b_2x_2+\dots+b_rx_r \amp =V_2,</mrow>
+                <mrow>\cdot\qquad\cdot\qquad\cdot\qquad\cdot \amp \qquad\cdot</mrow>
+                <mrow>k_1x_1+k_2x_2+\dots+k_rx_r \amp =V_n,</mrow>
+            </md>
+            where <m>V_1</m>, etc., are the quantities <em>directly</em> observed, and the
+            <m>a</m>'s, <m>b</m>'s, etc., are supposed known (<m>n\gt r</m>).
+        </p>
+        <p>
+            We have in such a case <m>n</m> equations to determine <m>r</m> unknowns, and since
+            the observations are likely to be inexact, there may be no precise solution
+            whatever.
+            In these circumstances we wish to know the most probable set of values of the
+            <m>x</m>'s warranted by these observations.
+        </p>
+        <p>
+            The problem is precisely similar in kind to that dealt with by averages and differs
+            only in the degree of its complexity.
+            It is the problem of finding the most probable solution of such a set of discrepant
+            equations of observation that the Method of Least Squares claims to solve.
+        </p>
+        <p>
+            By 1750 the astronomers were obtaining such equations of observation in the course of
+            their investigations, and the question arose as to the proper manner of their
+            solution.
+            Boscovich in Italy, Mayer and Lambert in Germany, Laplace in France, Euler in Russia,
+            and Simpson in England proposed different methods of solution.
+            Simpson, in 1757, was the first to introduce, by way of simplification, the
+            assumption or axiom that positive and negative errors are equally
+            probable.<!-- Original: footnote 1, page 210 --><fn xml:id="ch17-fn-210-1">See Merriman's <pubtitle>Method of Least Squares</pubtitle>, p. 181, for an historical sketch, from which the above is taken. In 1877 Merriman published in the <pubtitle>Transactions of the Connecticut Academy</pubtitle> a list of writings relating to the Method of Least Squares and the theory of accidental errors of observation, which comprised 408 titles<mdash/>classified as 313 memoirs, 72 books, 23 parts of books.</fn>
+            The Method of Least Squares was first definitely stated by Legendre in 1805, who
+            proposed it as an advantageous method of adjusting observations.
+            This was soon followed by the <sq>proofs</sq> of Laplace and Gauss.
+            But it is easily shown that these proofs involve the normal law of error
+            <m>y=ke^{-h^2x^2}</m>, and the theory of Least Squares simply develops the
+            mathematical results of applying to equations of observation, which involve more than
+            one unknown, that law
+            <!-- page 211 (PDF 231) -->
+            of error which leads to the Arithmetic Mean in the case of a single unknown.
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="ch17-art-11">
+        <title/>
+        <p>
+            <em>The Weighting of Averages.</em><mdash/>It is necessary to recur to the
+            distinction made at the beginning of § <xref ref="ch17-art-9" text="custom">9</xref>
+            between the two types to which our average, or, as it is generally termed in social
+            inquiries, our <term>index number</term>, may belong.
+            The average or index number may simply summarise a set of facts and give us the
+            actual value of a composite quantity, as, for example, the index number of the cost
+            of living.
+            In such cases the composite quantity, in which we are interested, need not contain
+            precisely the same number of units of each of the elementary quantities of which it
+            is composed, so that the <sq><term>weights</term>,</sq> which denote the numbers of
+            each elementary quantity appropriate to the composite quantity, are part of the
+            definition of the composite quantity, and can no more be dispensed with than the
+            magnitudes of the elementary quantities themselves.
+            Nor in such cases is the rejection of discordant observations permissible; if, that
+            is to say, some of the elementary quantities are subject to much wider variation, or
+            to variations of a different type than the majority, that is no reason for rejecting
+            them.
+        </p>
+        <p>
+            On the other hand, the individual items, out of which the average is composed, may
+            each be <em>indications</em> or approximate estimates of some <em>one single</em>
+            quantity; and the average, instead of representing the measure of a composite
+            quantity, may be selected as furnishing the most probable value of the single
+            quantity, given, as evidence of its magnitude, the values of the various terms which
+            make up the average.
+        </p>
+        <p>
+            If this is the character of our average, the problem of weighting depends upon what
+            we know about the individual observations or samples or indications, out of which our
+            average is to be built up.
+            The units in question may be <em>known</em> to differ in respects relevant to the
+            probable value of the <foreign xml:lang="la">quaesitum</foreign>.
+            Thus there may be reasons, quite apart from the actual results of the individual
+            observations or samples, for trusting some of them more than others.
+            Our knowledge may indicate to us, in fact, that the constants of the laws of error
+            appropriate to the several instances, even if the type of the law can be assumed to
+            be constant, should be varied according to the data we possess about each.
+            It may also indicate to us that the condition of <em>independence</em> between the
+            instances, which the method of averages
+            <!-- page 212 (PDF 232) -->
+            presumes, is imperfectly satisfied, and consequently that our mode of combining the
+            instances in an average must be modified accordingly.
+        </p>
+        <p>
+            Some modern statisticians, who, really influenced perhaps by practical
+            considerations, have been inclined to deprecate the importance of weighting on
+            theoretical grounds, have not always been quite clear what kind of average they
+            supposed themselves to be dealing with.
+            In particular, discussions of the question of weighting in connection with index
+            numbers of the value of money have suffered from this confusion.
+            It has not been clear whether such index numbers really represent measures of a
+            composite quantity or whether they are probable estimates of the value of a single
+            quantity formed by combining a number of independent approximations towards the value
+            of this quantity.
+            The original Jevonian conception of an index number of the value of money was
+            decidedly of the latter type.
+            Modern work on the subject has been increasingly dominated by the other conception.
+            A discussion of where the truth lies would lead me too far into the field of a
+            subject-matter alien to that of this treatise.
+        </p>
+        <p>
+            Theoretical arguments against weighting have sometimes been based on the fact that to
+            weight the items of the average in an irrelevant manner, or, as it is generally
+            expressed, in a random manner, is not likely, provided the variations between the
+            weights are small compared with the variations between the items, to affect the
+            result very much.
+            But why should any one wish to weight an average <q>at random</q>?
+            Such observations overlook the real meaning and significance of weights.
+            They are probably inspired by the fact that a superficial treatment of statistics
+            would sometimes lead to the introduction of weights which are irrelevant.
+            In drawing a conclusion, for example, from the vital statistics of various towns, the
+            figures of population for the different towns may or may not be relevant to our
+            conclusion.
+            It depends on the character of the argument.
+            If they are relevant, it may be right to employ them as weights.
+            If they are irrelevant, it must be wrong and unnecessary to do so.
+            The fact that wheat is a more important article of consumption than pins
+            <em>may</em>, on certain assumptions, be irrelevant to the usefulness of variations
+            in the price of each article as indications of variation in the value of money.
+            With other assumptions, it may be
+            <!-- page 213 (PDF 233) -->
+            extremely relevant.
+            Or again, we may know that observations with a particular instrument tend to be too
+            large and must, therefore, be weighted down.
+            It is contrary both to theory and to common sense to suppose that the possession of
+            information as to the relative reliability of different statistics is not useful.
+            There is no place, therefore, in my judgment, for a <em>generalised</em> argument as
+            to the propriety or impropriety of weighting an average.
+        </p>
+        <p>
+            It should be added that, where we seek to build up an index number of a conception,
+            which is quantitative but is not itself numerically measurable in any defined or
+            unambiguous sense, by combining a number of numerical quantities, which, while they do
+            not measure our <foreign xml:lang="la">quaesitum</foreign> are nevertheless
+            indications of its quantitative variations and tend to fluctuate in the same sense,
+            as, for example, by means of what are sometimes called
+            <term>economic barometers</term> of the state of business, or the prosperity of the
+            country or the like, some very confusing questions can arise both as to what sort of
+            a thing our resulting index really is, and as to the mode of compilation appropriate
+            to it.
+        </p>
+        <p>
+            These confusing questions always arise when, instead of measuring a quantity
+            directly, we seek an index to fluctuations in its magnitude by combining in an
+            average the fluctuations of a series of magnitudes, which are, each of them in a
+            different way, to some extent (but only to some extent), correlated with fluctuations
+            in our <foreign xml:lang="la">quaesitum</foreign>.
+            I must not burden this book with a discussion of the problems of Index Numbers.
+            But I venture to think that they would be sooner cleared up if the natures and
+            purposes of differing index numbers were more sharply distinguished<mdash/>those,
+            namely, which are simply descriptive of a composite commodity, those which seek to
+            combine results differing from one another in a way analogous to the variations of an
+            instrument of precision, and those which combine results, not of the
+            <foreign xml:lang="la">quaesitum</foreign> itself, but of various other quantities,
+            variations in which are partly due to variations in the
+            <foreign xml:lang="la">quaesitum</foreign>, but which we well know to be also due to
+            other distinguishable influences.
+            Index numbers of the third type are often treated by methods and arguments only
+            appropriate to those of the second type.
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="ch17-art-12">
+        <title/>
+        <p>
+            <em>The Rejection of Discordant Observations.</em><mdash/>This differs from the
+            problem just discussed, because we have supposed so far that our system of weighting
+            is determined by data which we
+            <!-- page 214 (PDF 234) -->
+            possess prior to and apart from our knowledge of the actual magnitude of the items of
+            our average.
+            The principle of the rejection of discordant observations comes in when it is argued
+            that, if one or more of our observations show great discrepancies from the results of
+            the greater number, these ought to be partly or entirely neglected in striking the
+            average, even if there is no reason, except their discrepancy from the rest, for
+            attributing less weight to them than to the others.
+            By some this practice has been thought to be in accordance with the dictates of
+            common sense; by others it is denounced as savouring even of
+            forgery.<!-- Original: footnote 1, page 214 --><fn xml:id="ch17-fn-214-1"><foreign xml:lang="la">E.g.</foreign> G. Hagen's <pubtitle>Grundzüge der Wahrscheinlichkeitsrechnung</pubtitle>, p. 63: <q><foreign xml:lang="de">Die Täuschung, die man durch Verschweigen von Messungen begeht, lässt sich eben so wenig entschuldigen, als wenn man Messungen fälschen oder fingiren wollte.</foreign></q></fn>
+        </p>
+        <p>
+            This controversy, like so many others in Probability, is due to a failure to
+            understand the meaning of <sq>independence.</sq>
+            The mathematics of the orthodox theory of Averages and Least Squares depend, as we
+            have seen, upon the assumption that the observations are <sq>independent</sq>; but
+            this has sometimes been interpreted to mean a <em>physical</em> independence.
+            In point of fact, the theory requires that the observations shall be independent, in
+            the sense that a <em>knowledge</em> of the result of some does not affect the
+            probability that the others, when known, involve given errors.
+        </p>
+        <p>
+            Clearly there may be initial data in relation to which this supposition is entirely
+            or approximately accurate.
+            But in many cases the assumption will be inadmissible.
+            A knowledge of the results of a number of observations may lead us to modify our
+            opinion as to the relative reliabilities of others.
+        </p>
+        <p>
+            The question, whether or not discordant observations should be specially weighted
+            down, turns, therefore, upon the nature of the preliminary data by which we have been
+            guided in initially adopting a particular law of error as appropriate to the
+            observations.
+            If the observations are, relevant to these data, strictly <sq>independent,</sq> in
+            the sense required for probability, then rejection is not permissible.
+            But if this condition is not fulfilled, a bias against discordant observations may be
+            well justified.
+        </p>
+    </section>
 </chapter>
